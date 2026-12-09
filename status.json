@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:55:23+00:00",
+ "generated_at": "2026-12-09T16:05:30+00:00",
  "last_run": {
   "at": "test",
   "made": [],
@@ -10,8 +10,8 @@
  "todos": [
   {
    "level": "info",
-   "text": "Submit the YouTube API audit so scheduled uploads can go public automatically.",
-   "link": "https://support.google.com/youtube/contact/yt_api_form"
+   "text": "YouTube API audit submitted 9 Dec 2026. Watch chesspuzzles501@gmail.com for Google's reply; until approved, make each new video public in YouTube Studio.",
+   "link": "https://studio.youtube.com/"
   }
  ],
  "queue": [],
@@ -25,7 +25,7 @@
     "id": "SGiXTfNhS8c",
     "title": "Brilliancy!! | Puzzle 164 | Chess Quest",
     "published": "2024-12-16T01:00:17Z",
-    "views": 6078,
+    "views": 6082,
     "likes": 168,
     "comments": 6,
     "privacy": "public",
@@ -45,7 +45,7 @@
     "id": "XCiVTBXO28Q",
     "title": "YOUNGEST WORLD CHAMPION!!!!",
     "published": "2024-12-12T13:56:43Z",
-    "views": 5056,
+    "views": 5058,
     "likes": 56,
     "comments": 4,
     "privacy": "public",
@@ -175,7 +175,7 @@
     "id": "_lvzMB1vhEM",
     "title": "Ding's Showstopper | Daily Puzzle 27-04-2023 | Chess Quest",
     "published": "2023-04-27T17:00:15Z",
-    "views": 87,
+    "views": 95,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
