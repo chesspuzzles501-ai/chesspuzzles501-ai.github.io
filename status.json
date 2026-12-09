@@ -1,0 +1,610 @@
+{
+ "generated_at": "2026-12-09T11:29:29+00:00",
+ "last_run": {
+  "at": "test",
+  "made": [],
+  "uploaded": [],
+  "errors": []
+ },
+ "history": [
+  {
+   "at": "test",
+   "ok": true,
+   "made": [],
+   "uploaded": [],
+   "errors": []
+  }
+ ],
+ "todos": [
+  {
+   "level": "info",
+   "text": "Submit the YouTube API audit so scheduled uploads can go public automatically.",
+   "link": "https://support.google.com/youtube/contact/yt_api_form"
+  }
+ ],
+ "queue": [],
+ "channel": {
+  "title": "Chess Quest",
+  "subscribers": 385,
+  "views": 504333,
+  "videos": 250,
+  "recent": [
+   {
+    "id": "SGiXTfNhS8c",
+    "title": "Brilliancy!! | Puzzle 164 | Chess Quest",
+    "published": "2024-12-16T01:00:17Z",
+    "views": 6078,
+    "likes": 168,
+    "comments": 6,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "rIammEJsHfY",
+    "title": "Suffocate | Puzzle 163 | Chess Quest",
+    "published": "2024-12-15T17:30:06Z",
+    "views": 2169,
+    "likes": 21,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "XCiVTBXO28Q",
+    "title": "YOUNGEST WORLD CHAMPION!!!!",
+    "published": "2024-12-12T13:56:43Z",
+    "views": 5056,
+    "likes": 56,
+    "comments": 4,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "6YWSCqGLQhw",
+    "title": "Make Space | Puzzle 162 | Chess Quest",
+    "published": "2023-05-04T01:00:02Z",
+    "views": 1353,
+    "likes": 30,
+    "comments": 3,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "MJbsLp4Kds8",
+    "title": "Double Attack | Puzzle 161 | Chess Quest",
+    "published": "2023-05-03T18:30:29Z",
+    "views": 241,
+    "likes": 5,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "szUgzvedlvc",
+    "title": "Sentenced | Puzzle 160 | Chess Quest",
+    "published": "2023-05-03T17:00:25Z",
+    "views": 232,
+    "likes": 4,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "SpZvQFRBZHs",
+    "title": "What if? | Puzzle 159 | Chess Quest",
+    "published": "2023-05-03T15:00:26Z",
+    "views": 403,
+    "likes": 9,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "4FSz-mlpbjg",
+    "title": "Hunt Him Down | Puzzle 158 | Chess Quest",
+    "published": "2023-05-03T13:00:04Z",
+    "views": 51,
+    "likes": 1,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "sYmNT57jOII",
+    "title": "Grab All You Can | Puzzle 157 | Chess Quest",
+    "published": "2023-05-03T11:00:46Z",
+    "views": 8095,
+    "likes": 111,
+    "comments": 15,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "6ezE-HqwKOg",
+    "title": "Puzzle 156 | Chess Quest",
+    "published": "2023-04-30T06:00:02Z",
+    "views": 1470,
+    "likes": 28,
+    "comments": 1,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "nRIVwhDKLHk",
+    "title": "Four Points Up | Puzzle 155 | Chess Quest",
+    "published": "2023-04-29T09:00:35Z",
+    "views": 1082,
+    "likes": 14,
+    "comments": 1,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "RWE2Xy_VLAs",
+    "title": "Back Rank | Puzzle 154 | Chess Quest",
+    "published": "2023-04-29T05:00:09Z",
+    "views": 1786,
+    "likes": 32,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "QMvcx22i5TQ",
+    "title": "WCC Rest Day : Tactical Shot, Careful Finish | Daily Puzzle 28-04-2023 | Chess Quest",
+    "published": "2023-04-29T02:00:16Z",
+    "views": 2204,
+    "likes": 34,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "ixYfCgknySk",
+    "title": "King far Away | Puzzle 153 | Chess Quest",
+    "published": "2023-04-28T10:00:36Z",
+    "views": 1393,
+    "likes": 18,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "u814CpV4s0k",
+    "title": "Take my Queen | Puzzle 152 | Chess Quest",
+    "published": "2023-04-28T06:00:14Z",
+    "views": 1485,
+    "likes": 39,
+    "comments": 2,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "_lvzMB1vhEM",
+    "title": "Ding's Showstopper | Daily Puzzle 27-04-2023 | Chess Quest",
+    "published": "2023-04-27T17:00:15Z",
+    "views": 87,
+    "likes": 1,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "UM27TOdcV3U",
+    "title": "Oops | Puzzle 151 | Chess Quest",
+    "published": "2023-04-27T13:00:22Z",
+    "views": 1351,
+    "likes": 22,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "YqHTt_HcFdM",
+    "title": "Nowhere to Run | Puzzle 150 | Chess Quest",
+    "published": "2023-04-27T09:00:21Z",
+    "views": 2066,
+    "likes": 48,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "jSkZ72los9U",
+    "title": "Mate in 5 with Nepo | Daily Puzzle 26-04-2023 | Chess Quest",
+    "published": "2023-04-27T07:00:23Z",
+    "views": 1298,
+    "likes": 26,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "tpMRdwTqZ3o",
+    "title": "Forcing Moves | Puzzle 149 | Chess Quest",
+    "published": "2023-04-26T15:00:50Z",
+    "views": 1242,
+    "likes": 19,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "G9CPl5SjPQw",
+    "title": "All Guns Blazing | Puzzle 148 | Chess Quest",
+    "published": "2023-04-26T13:00:14Z",
+    "views": 1634,
+    "likes": 10,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "an_4eLFRdIg",
+    "title": "WCC Rest Day : A Light Touch | Daily Puzzle 25-04-2023 | Chess Quest",
+    "published": "2023-04-26T10:00:04Z",
+    "views": 1224,
+    "likes": 26,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "z06kE2zylas",
+    "title": "Endgame | Puzzle 147 | Chess Quest",
+    "published": "2023-04-26T04:00:32Z",
+    "views": 1453,
+    "likes": 27,
+    "comments": 4,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "LyzbZr4Ebug",
+    "title": "Puzzle 146 | Chess Quest",
+    "published": "2023-04-26T01:00:07Z",
+    "views": 1707,
+    "likes": 28,
+    "comments": 4,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "Tv3_JI7exAM",
+    "title": "Ian Misses, Then Finds Forced Mate | Daily Puzzle 24-04-2023 | Chess Quest",
+    "published": "2023-04-25T18:00:18Z",
+    "views": 60,
+    "likes": 1,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "mlkI_I2mkJ4",
+    "title": "Crazy Knights | Puzzle 145 | Chess Quest",
+    "published": "2023-04-25T10:00:34Z",
+    "views": 276,
+    "likes": 2,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "nG-dErxVOjQ",
+    "title": "Correct Moment | Puzzle 144 | Chess Quest",
+    "published": "2023-04-25T08:00:15Z",
+    "views": 1434,
+    "likes": 37,
+    "comments": 4,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "8qkmEgVjg5s",
+    "title": "What if Magnus Didn't Allow Mate? | Daily Puzzle 23-04-2023 | Chess Quest",
+    "published": "2023-04-25T06:00:03Z",
+    "views": 1253,
+    "likes": 29,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "D9NXA1mg2oo",
+    "title": "Removing the Defender| Puzzle 143 | Chess Quest",
+    "published": "2023-04-25T04:00:05Z",
+    "views": 6717,
+    "likes": 127,
+    "comments": 10,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "iKQ0rAlfEzs",
+    "title": "Double Check | Puzzle 142 | Chess Quest",
+    "published": "2023-04-25T02:00:25Z",
+    "views": 5369,
+    "likes": 99,
+    "comments": 5,
+    "privacy": "public",
+    "publish_at": null
+   }
+  ]
+ },
+ "snapshot": {
+  "backlog": [
+   {
+    "video": "Puzzle 165.mp4",
+    "location": "Drive (chesspuzzles501) › Chess Puzzle",
+    "status": "Not uploaded",
+    "confidence": "Confirmed"
+   },
+   {
+    "video": "Puzzle 166.mp4",
+    "location": "Drive (chesspuzzles501) › Chess Puzzle",
+    "status": "Not uploaded",
+    "confidence": "Confirmed"
+   },
+   {
+    "video": "Puzzle 167.mp4",
+    "location": "Drive (chesspuzzles501) › Chess Puzzle",
+    "status": "Not uploaded",
+    "confidence": "Confirmed"
+   },
+   {
+    "video": "Puzzle 168.mp4",
+    "location": "Drive (chesspuzzles501) › Chess Puzzle",
+    "status": "Not uploaded",
+    "confidence": "Confirmed"
+   },
+   {
+    "video": "Chess.com 28-03-2023.mp4",
+    "location": "Drive (chesspuzzles501) › Chess.com Daily Puzzles",
+    "status": "Not uploaded",
+    "confidence": "Confirmed"
+   },
+   {
+    "video": "Chess.com 29-04-2023.mp4",
+    "location": "Drive (chesspuzzles501) › Chess.com Daily Puzzles",
+    "status": "Not uploaded",
+    "confidence": "Confirmed"
+   },
+   {
+    "video": "CHESS ADDICT (1) - Trim.mp4",
+    "location": "Drive (chesspuzzles501) › Clips",
+    "status": "No match on YouTube",
+    "confidence": "Likely"
+   },
+   {
+    "video": "CHESS ADDICT (1) - Trim2.mp4",
+    "location": "Drive (chesspuzzles501) › Clips",
+    "status": "No match on YouTube",
+    "confidence": "Likely"
+   },
+   {
+    "video": "Draw.mp4",
+    "location": "Drive (chesspuzzles501) › Clips",
+    "status": "May be \"He couldn't get through\"",
+    "confidence": "Unclear"
+   }
+  ],
+  "buckets": [
+   {
+    "range": "Under 100",
+    "shorts": 16
+   },
+   {
+    "range": "100–499",
+    "shorts": 25
+   },
+   {
+    "range": "500–999",
+    "shorts": 10
+   },
+   {
+    "range": "1K–4.9K",
+    "shorts": 161
+   },
+   {
+    "range": "5K+",
+    "shorts": 35
+   }
+  ],
+  "by_format": [
+   {
+    "format": "Magnus story clips",
+    "shorts": 4,
+    "avg_views": 7295
+   },
+   {
+    "format": "Dec 2024 comeback (Gukesh era)",
+    "shorts": 3,
+    "avg_views": 4434
+   },
+   {
+    "format": "Puzzle with a hook title",
+    "shorts": 83,
+    "avg_views": 2559
+   },
+   {
+    "format": "Puzzle with a number only",
+    "shorts": 81,
+    "avg_views": 1932
+   },
+   {
+    "format": "Chess.com daily puzzle",
+    "shorts": 79,
+    "avg_views": 1322
+   }
+  ],
+  "by_month": [
+   {
+    "month": "Feb 2023",
+    "uploads": 56,
+    "views": 93502,
+    "avg_views": 1670
+   },
+   {
+    "month": "Mar 2023",
+    "uploads": 92,
+    "views": 189481,
+    "avg_views": 2060
+   },
+   {
+    "month": "Apr 2023",
+    "uploads": 90,
+    "views": 195840,
+    "avg_views": 2176
+   },
+   {
+    "month": "May 2023",
+    "uploads": 6,
+    "views": 10375,
+    "avg_views": 1729
+   },
+   {
+    "month": "Jun 2023 – Nov 2024",
+    "uploads": 0,
+    "views": 0,
+    "avg_views": 0
+   },
+   {
+    "month": "Dec 2024",
+    "uploads": 3,
+    "views": 13303,
+    "avg_views": 4434
+   },
+   {
+    "month": "Jan 2025 – Dec 2026",
+    "uploads": 0,
+    "views": 0,
+    "avg_views": 0
+   }
+  ],
+  "inventory": [
+   {
+    "place": "YouTube › Shorts",
+    "files": 247,
+    "what": "Puzzles 1–164, 79 chess.com daily puzzles, 4 Magnus/Gukesh clips"
+   },
+   {
+    "place": "YouTube › Long videos",
+    "files": 2,
+    "what": "Magnus on Toxic Chat (349 views), Blank Video (24 views, 1 hour, public)"
+   },
+   {
+    "place": "Drive chesspuzzles501 › Chess Puzzle",
+    "files": 182,
+    "what": "Puzzle 2–168 finished videos + 15 raw Bandicam recordings"
+   },
+   {
+    "place": "Drive chesspuzzles501 › Chess.com Daily Puzzles",
+    "files": 81,
+    "what": "One video per day, 8 Feb – 29 Apr 2023"
+   },
+   {
+    "place": "Drive chesspuzzles501 › Clips",
+    "files": 6,
+    "what": "Toxic Chat, Magnus Wins in 0 Moves, Endgame, Draw, 2× CHESS ADDICT trims"
+   },
+   {
+    "place": "Drive chesspuzzles501 › Computers › Bandicam",
+    "files": 42,
+    "what": "PC backup: 32 raw recordings + 10 screenshots (Feb–May 2023)"
+   },
+   {
+    "place": "Drive chesspuzzles501 › chess puzzles (Sheet)",
+    "files": 1,
+    "what": "Unfinished upload-automation log, 13 rows, Jun 2025"
+   },
+   {
+    "place": "Drive pagrawal501",
+    "files": 1,
+    "what": "Gukesh Win 1.mp4 (source of YOUNGEST WORLD CHAMPION)"
+   },
+   {
+    "place": "PC › Documents › Bandicam",
+    "files": 55,
+    "what": "36 raw recordings + 19 screenshots; the 4 Dec 2024 recordings exist only here"
+   }
+  ],
+  "kpis": [
+   {
+    "subscribers": 385,
+    "shorts": 247,
+    "long_videos": 2,
+    "shorts_views": 502501,
+    "avg_views": 2034,
+    "median_views": 1369,
+    "views_last_28d": 36,
+    "shorts_5k_plus": 35,
+    "shorts_under_100": 16,
+    "unuploaded_confirmed": 6,
+    "unuploaded_likely": 9,
+    "raw_recordings_local": 36
+   }
+  ],
+  "top_shorts": [
+   {
+    "rank": 1,
+    "title": "Winning Material | Puzzle 127",
+    "views": 22147
+   },
+   {
+    "rank": 2,
+    "title": "He couldn't get through | Magnus Carlsen",
+    "views": 21799
+   },
+   {
+    "rank": 3,
+    "title": "King on the last rank | Puzzle 89",
+    "views": 8648
+   },
+   {
+    "rank": 4,
+    "title": "Grab All You Can | Puzzle 157",
+    "views": 8095
+   },
+   {
+    "rank": 5,
+    "title": "Removing the Defender | Puzzle 143",
+    "views": 6717
+   },
+   {
+    "rank": 6,
+    "title": "Undefendable | Puzzle 102",
+    "views": 6351
+   },
+   {
+    "rank": 7,
+    "title": "Brilliancy!! | Puzzle 164",
+    "views": 6078
+   },
+   {
+    "rank": 8,
+    "title": "Chess Puzzle 35",
+    "views": 5979
+   },
+   {
+    "rank": 9,
+    "title": "Bigger Threat | Puzzle 112",
+    "views": 5899
+   },
+   {
+    "rank": 10,
+    "title": "Passed Pawn | Puzzle 108",
+    "views": 5862
+   }
+  ]
+ },
+ "next_puzzle_number": null,
+ "schedule": {
+  "regular": [
+   "10:00",
+   "19:30"
+  ],
+  "daily": [
+   "15:00"
+  ]
+ }
+}
