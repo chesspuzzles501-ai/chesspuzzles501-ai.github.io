@@ -1,20 +1,12 @@
 {
- "generated_at": "2026-12-09T11:29:29+00:00",
+ "generated_at": "2026-12-09T11:43:38+00:00",
  "last_run": {
   "at": "test",
   "made": [],
   "uploaded": [],
   "errors": []
  },
- "history": [
-  {
-   "at": "test",
-   "ok": true,
-   "made": [],
-   "uploaded": [],
-   "errors": []
-  }
- ],
+ "history": [],
  "todos": [
   {
    "level": "info",
