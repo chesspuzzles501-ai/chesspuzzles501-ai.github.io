@@ -1,20 +1,72 @@
 {
- "generated_at": "2026-12-10T04:14:03+00:00",
+ "generated_at": "2026-12-10T04:42:59+00:00",
  "last_run": {
-  "at": "2026-12-10T04:13:09+00:00",
+  "at": "2026-12-10T04:40:21+00:00",
   "made": [
-   "No Escape | Puzzle 169 | Chess Quest",
-   "Pure Magic | Puzzle 170 | Chess Quest",
-   "End It Now | Daily Puzzle 09-12-2026 | Chess Quest"
+   "The Final Blow | Puzzle 171 | Chess Quest",
+   "Ice Cold Endgame | Puzzle 172 | Chess Quest",
+   "Plan the Attack | Puzzle 173 | Chess Quest",
+   "Can You See It? | Puzzle 174 | Chess Quest",
+   "Precision Needed | Puzzle 175 | Chess Quest",
+   "Strike Now | Puzzle 176 | Chess Quest",
+   "The Long Road | Puzzle 177 | Chess Quest",
+   "Outsmart Them | Puzzle 178 | Chess Quest",
+   "Blink and Win | Puzzle 179 | Chess Quest",
+   "Hidden Gem | Puzzle 180 | Chess Quest",
+   "Nowhere to Run | Puzzle 181 | Chess Quest",
+   "Masterplan | Puzzle 182 | Chess Quest"
   ],
   "uploaded": [
-   "No Escape | Puzzle 169 | Chess Quest → 2026-12-10T19:30:00+05:30",
-   "Pure Magic | Puzzle 170 | Chess Quest → 2026-12-11T10:00:00+05:30",
-   "End It Now | Daily Puzzle 09-12-2026 | Chess Quest → 2026-12-10T15:00:00+05:30"
+   "The Final Blow | Puzzle 171 | Chess Quest → 2026-12-11T19:30:00+05:30",
+   "Ice Cold Endgame | Puzzle 172 | Chess Quest → 2026-12-12T10:00:00+05:30",
+   "Plan the Attack | Puzzle 173 | Chess Quest → 2026-12-12T19:30:00+05:30",
+   "Can You See It? | Puzzle 174 | Chess Quest → 2026-12-13T10:00:00+05:30",
+   "Precision Needed | Puzzle 175 | Chess Quest → 2026-12-13T19:30:00+05:30",
+   "Strike Now | Puzzle 176 | Chess Quest → 2026-12-14T10:00:00+05:30",
+   "The Long Road | Puzzle 177 | Chess Quest → 2026-12-14T19:30:00+05:30",
+   "Outsmart Them | Puzzle 178 | Chess Quest → 2026-12-15T10:00:00+05:30",
+   "Blink and Win | Puzzle 179 | Chess Quest → 2026-12-15T19:30:00+05:30",
+   "Hidden Gem | Puzzle 180 | Chess Quest → 2026-12-16T10:00:00+05:30",
+   "Nowhere to Run | Puzzle 181 | Chess Quest → 2026-12-16T19:30:00+05:30",
+   "Masterplan | Puzzle 182 | Chess Quest → 2026-12-17T10:00:00+05:30"
   ],
-  "errors": []
+  "errors": [],
+  "runway_days": 7.0
  },
  "history": [
+  {
+   "at": "2026-12-10T04:40:21+00:00",
+   "ok": true,
+   "made": [
+    "The Final Blow | Puzzle 171 | Chess Quest",
+    "Ice Cold Endgame | Puzzle 172 | Chess Quest",
+    "Plan the Attack | Puzzle 173 | Chess Quest",
+    "Can You See It? | Puzzle 174 | Chess Quest",
+    "Precision Needed | Puzzle 175 | Chess Quest",
+    "Strike Now | Puzzle 176 | Chess Quest",
+    "The Long Road | Puzzle 177 | Chess Quest",
+    "Outsmart Them | Puzzle 178 | Chess Quest",
+    "Blink and Win | Puzzle 179 | Chess Quest",
+    "Hidden Gem | Puzzle 180 | Chess Quest",
+    "Nowhere to Run | Puzzle 181 | Chess Quest",
+    "Masterplan | Puzzle 182 | Chess Quest"
+   ],
+   "uploaded": [
+    "The Final Blow | Puzzle 171 | Chess Quest → 2026-12-11T19:30:00+05:30",
+    "Ice Cold Endgame | Puzzle 172 | Chess Quest → 2026-12-12T10:00:00+05:30",
+    "Plan the Attack | Puzzle 173 | Chess Quest → 2026-12-12T19:30:00+05:30",
+    "Can You See It? | Puzzle 174 | Chess Quest → 2026-12-13T10:00:00+05:30",
+    "Precision Needed | Puzzle 175 | Chess Quest → 2026-12-13T19:30:00+05:30",
+    "Strike Now | Puzzle 176 | Chess Quest → 2026-12-14T10:00:00+05:30",
+    "The Long Road | Puzzle 177 | Chess Quest → 2026-12-14T19:30:00+05:30",
+    "Outsmart Them | Puzzle 178 | Chess Quest → 2026-12-15T10:00:00+05:30",
+    "Blink and Win | Puzzle 179 | Chess Quest → 2026-12-15T19:30:00+05:30",
+    "Hidden Gem | Puzzle 180 | Chess Quest → 2026-12-16T10:00:00+05:30",
+    "Nowhere to Run | Puzzle 181 | Chess Quest → 2026-12-16T19:30:00+05:30",
+    "Masterplan | Puzzle 182 | Chess Quest → 2026-12-17T10:00:00+05:30"
+   ],
+   "errors": []
+  },
   {
    "at": "2026-12-10T04:13:09+00:00",
    "ok": true,
@@ -45,7 +97,11 @@
    "status": "scheduled",
    "publish_at": "2026-12-10T19:30:00+05:30",
    "video_id": "o4C13yXJV5c",
-   "created": "2026-12-10T04:13:24.840431+00:00"
+   "created": "2026-12-10T04:13:24.840431+00:00",
+   "number": 169,
+   "hook": "No Escape",
+   "fen": "8/8/2p1q2k/p1p1p3/PpP1Ppr1/1P1P4/4QP1K/6R1 b - - 1 1",
+   "rating": 1402
   },
   {
    "kind": "puzzle",
@@ -53,7 +109,11 @@
    "status": "scheduled",
    "publish_at": "2026-12-11T10:00:00+05:30",
    "video_id": "21GdNJMue30",
-   "created": "2026-12-10T04:13:38.429307+00:00"
+   "created": "2026-12-10T04:13:38.429307+00:00",
+   "number": 170,
+   "hook": "Pure Magic",
+   "fen": "8/1b6/1p1p4/p1p1r1kp/P1R1P3/1P2K1P1/2P5/3R4 b - - 1 1",
+   "rating": 1541
   },
   {
    "kind": "daily",
@@ -61,15 +121,263 @@
    "status": "scheduled",
    "publish_at": "2026-12-10T15:00:00+05:30",
    "video_id": "UhMBsiZdmB4",
-   "created": "2026-12-10T04:13:56.038589+00:00"
+   "created": "2026-12-10T04:13:56.038589+00:00",
+   "number": null,
+   "hook": "End It Now",
+   "fen": "4q2b/7k/2r1p1np/p2pP3/1p1P2Qp/1P1BPR1P/6PK/8 w - - 0 27",
+   "rating": null
+  },
+  {
+   "kind": "puzzle",
+   "title": "The Final Blow | Puzzle 171 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-11T19:30:00+05:30",
+   "video_id": "IOhxFeA1pR8",
+   "created": "2026-12-10T04:40:37.475633+00:00",
+   "number": 171,
+   "hook": "The Final Blow",
+   "fen": "8/6pk/7p/P3p3/1R2PnK1/2R2P1P/1P2r3/8 b - - 1 1",
+   "rating": 1387
+  },
+  {
+   "kind": "puzzle",
+   "title": "Ice Cold Endgame | Puzzle 172 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-12T10:00:00+05:30",
+   "video_id": "Y5wbCmV_ijE",
+   "created": "2026-12-10T04:40:50.893548+00:00",
+   "number": 172,
+   "hook": "Ice Cold Endgame",
+   "fen": "1q4k1/1r4Pp/p2p3B/3P4/3p3P/PPp5/2P5/1K1R1R2 b - - 1 1",
+   "rating": 1426
+  },
+  {
+   "kind": "puzzle",
+   "title": "Plan the Attack | Puzzle 173 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-12T19:30:00+05:30",
+   "video_id": "Y1rpManVMV0",
+   "created": "2026-12-10T04:41:01.472834+00:00",
+   "number": 173,
+   "hook": "Plan the Attack",
+   "fen": "3r2rk/1p4pp/4Pp2/4bP2/p3p2Q/P1P3R1/1P2q2P/1K4R1 w - - 0 1",
+   "rating": 1394
+  },
+  {
+   "kind": "puzzle",
+   "title": "Can You See It? | Puzzle 174 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-13T10:00:00+05:30",
+   "video_id": "uMoNVp2lUxw",
+   "created": "2026-12-10T04:41:11.666490+00:00",
+   "number": 174,
+   "hook": "Can You See It?",
+   "fen": "1r6/1b6/1k6/1Pr5/P1Q1p3/7P/5PP1/6K1 w - - 1 1",
+   "rating": 1641
+  },
+  {
+   "kind": "puzzle",
+   "title": "Precision Needed | Puzzle 175 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-13T19:30:00+05:30",
+   "video_id": "E7Ex7XY9etA",
+   "created": "2026-12-10T04:41:22.688291+00:00",
+   "number": 175,
+   "hook": "Precision Needed",
+   "fen": "1R3rk1/P1Q2pp1/7p/8/5n1P/5P2/3p2PK/4qR2 b - - 1 1",
+   "rating": 1411
+  },
+  {
+   "kind": "puzzle",
+   "title": "Strike Now | Puzzle 176 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-14T10:00:00+05:30",
+   "video_id": "3onn6tDRzrc",
+   "created": "2026-12-10T04:41:37.048000+00:00",
+   "number": 176,
+   "hook": "Strike Now",
+   "fen": "rnb1k2r/pp2qppp/4p3/3n4/8/2N2N2/PPQ1PPPP/R3KB1R w KQkq - 0 1",
+   "rating": 1578
+  },
+  {
+   "kind": "puzzle",
+   "title": "The Long Road | Puzzle 177 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-14T19:30:00+05:30",
+   "video_id": "IWn0rlIgQ74",
+   "created": "2026-12-10T04:41:48.599624+00:00",
+   "number": 177,
+   "hook": "The Long Road",
+   "fen": "4r1k1/pp4pp/2p5/3p4/8/1PP1rQq1/P5B1/R4RK1 w - - 0 1",
+   "rating": 1286
+  },
+  {
+   "kind": "puzzle",
+   "title": "Outsmart Them | Puzzle 178 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-15T10:00:00+05:30",
+   "video_id": "0bL-spY1cSI",
+   "created": "2026-12-10T04:42:00.738394+00:00",
+   "number": 178,
+   "hook": "Outsmart Them",
+   "fen": "r4rk1/2p3pp/p1p5/2N1p3/3q4/1P1Pn2P/1PP2QP1/R4RK1 w - - 1 1",
+   "rating": 1436
+  },
+  {
+   "kind": "puzzle",
+   "title": "Blink and Win | Puzzle 179 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-15T19:30:00+05:30",
+   "video_id": "aNUl5_2fKR8",
+   "created": "2026-12-10T04:42:08.218037+00:00",
+   "number": 179,
+   "hook": "Blink and Win",
+   "fen": "r3kb1r/pp2pppp/2p2n2/q7/PnpP1B2/4P3/1PRNNPPP/3QKB1R b Kkq - 0 1",
+   "rating": 1349
+  },
+  {
+   "kind": "puzzle",
+   "title": "Hidden Gem | Puzzle 180 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-16T10:00:00+05:30",
+   "video_id": "_ica4SA9YsA",
+   "created": "2026-12-10T04:42:16.847053+00:00",
+   "number": 180,
+   "hook": "Hidden Gem",
+   "fen": "8/1k6/7K/1P4p1/5p2/8/6PP/8 b - - 0 1",
+   "rating": 1391
+  },
+  {
+   "kind": "puzzle",
+   "title": "Nowhere to Run | Puzzle 181 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-16T19:30:00+05:30",
+   "video_id": "gUePpkJcZPc",
+   "created": "2026-12-10T04:42:25.822133+00:00",
+   "number": 181,
+   "hook": "Nowhere to Run",
+   "fen": "8/p7/p3kp2/6p1/4bP2/P1Q3K1/2P2P1P/4r3 b - - 1 1",
+   "rating": 1457
+  },
+  {
+   "kind": "puzzle",
+   "title": "Masterplan | Puzzle 182 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-17T10:00:00+05:30",
+   "video_id": "nCWcHyOJqIc",
+   "created": "2026-12-10T04:42:36.081340+00:00",
+   "number": 182,
+   "hook": "Masterplan",
+   "fen": "5Q2/2p1n3/2pkP3/8/N1KPb3/1P4r1/P2b4/8 w - - 0 1",
+   "rating": 1445
   }
  ],
  "channel": {
   "title": "Chess Quest",
   "subscribers": 386,
-  "views": 504333,
+  "views": 504353,
   "videos": 250,
   "recent": [
+   {
+    "id": "IWn0rlIgQ74",
+    "title": "The Long Road | Puzzle 177 | Chess Quest",
+    "published": "2026-12-10T04:42:47Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-14T14:00:00Z"
+   },
+   {
+    "id": "3onn6tDRzrc",
+    "title": "Strike Now | Puzzle 176 | Chess Quest",
+    "published": "2026-12-10T04:42:45Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-14T04:30:00Z"
+   },
+   {
+    "id": "E7Ex7XY9etA",
+    "title": "Precision Needed | Puzzle 175 | Chess Quest",
+    "published": "2026-12-10T04:42:44Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-13T14:00:00Z"
+   },
+   {
+    "id": "uMoNVp2lUxw",
+    "title": "Can You See It? | Puzzle 174 | Chess Quest",
+    "published": "2026-12-10T04:42:42Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-13T04:30:00Z"
+   },
+   {
+    "id": "Y1rpManVMV0",
+    "title": "Plan the Attack | Puzzle 173 | Chess Quest",
+    "published": "2026-12-10T04:42:40Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-12T14:00:00Z"
+   },
+   {
+    "id": "Y5wbCmV_ijE",
+    "title": "Ice Cold Endgame | Puzzle 172 | Chess Quest",
+    "published": "2026-12-10T04:42:38Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-12T04:30:00Z"
+   },
+   {
+    "id": "IOhxFeA1pR8",
+    "title": "The Final Blow | Puzzle 171 | Chess Quest",
+    "published": "2026-12-10T04:42:37Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-11T14:00:00Z"
+   },
+   {
+    "id": "UhMBsiZdmB4",
+    "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
+    "published": "2026-12-10T04:14:01Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-10T09:30:00Z"
+   },
+   {
+    "id": "21GdNJMue30",
+    "title": "Pure Magic | Puzzle 170 | Chess Quest",
+    "published": "2026-12-10T04:13:59Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-11T04:30:00Z"
+   },
+   {
+    "id": "o4C13yXJV5c",
+    "title": "No Escape | Puzzle 169 | Chess Quest",
+    "published": "2026-12-10T04:13:57Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-10T14:00:00Z"
+   },
    {
     "id": "SGiXTfNhS8c",
     "title": "Brilliancy!! | Puzzle 164 | Chess Quest",
@@ -269,106 +577,96 @@
     "comments": 0,
     "privacy": "public",
     "publish_at": null
+   }
+  ]
+ },
+ "goal": {
+  "now": {
+   "t": "2026-12-10T04:42+00:00",
+   "subs": 386,
+   "views": 504353,
+   "videos": 250
+  },
+  "tracked_days": 0.7,
+  "d1": {
+   "views": 20,
+   "subs": 1,
+   "days": 0.7
+  },
+  "d7": {
+   "views": 20,
+   "subs": 1,
+   "days": 0.7
+  },
+  "d28": {
+   "views": 20,
+   "subs": 1,
+   "days": 0.7
+  },
+  "d90": {
+   "views": 20,
+   "subs": 1,
+   "days": 0.7
+  },
+  "series": [
+   {
+    "t": "2026-12-09",
+    "subs": 385,
+    "views": 504333
+   }
+  ],
+  "targets": {
+   "updated": "2026-12-10",
+   "tiers": [
+    {
+     "name": "Fan funding + Shopping",
+     "what": "Super Thanks, memberships and shopping",
+     "subs": 500,
+     "shorts_views_90d": 3000000,
+     "watch_hours_12m": 3000
+    },
+    {
+     "name": "Ad revenue",
+     "what": "Share of Shorts and video ad money",
+     "subs": 1000,
+     "shorts_views_90d": 10000000,
+     "watch_hours_12m": 4000
+    }
+   ],
+   "note": "From 1 Feb 2027, new channels need 1,000 subs plus 20M Shorts views in 90 days (or 8,000 watch hours) for ad revenue. Fan funding stays at 500 subs + 3M. Check YouTube Studio > Earn for the exact rules."
+  },
+  "plan": [
+   {
+    "text": "Post 3 Shorts every day (automatic)",
+    "done": true
    },
    {
-    "id": "G9CPl5SjPQw",
-    "title": "All Guns Blazing | Puzzle 148 | Chess Quest",
-    "published": "2023-04-26T13:00:14Z",
-    "views": 1634,
-    "likes": 10,
-    "comments": 0,
-    "privacy": "public",
-    "publish_at": null
+    "text": "Make sure new Shorts actually go public on time",
+    "done": false
    },
    {
-    "id": "an_4eLFRdIg",
-    "title": "WCC Rest Day : A Light Touch | Daily Puzzle 25-04-2023 | Chess Quest",
-    "published": "2023-04-26T10:00:04Z",
-    "views": 1224,
-    "likes": 26,
-    "comments": 0,
-    "privacy": "public",
-    "publish_at": null
+    "text": "Replace the weakest format (chess.com daily, ~1.3K avg views) with a test format",
+    "done": false
    },
    {
-    "id": "z06kE2zylas",
-    "title": "Endgame | Puzzle 147 | Chess Quest",
-    "published": "2023-04-26T04:00:32Z",
-    "views": 1453,
-    "likes": 27,
-    "comments": 4,
-    "privacy": "public",
-    "publish_at": null
+    "text": "Bring back the best format: famous-player story Shorts (~7.3K avg), with original commentary",
+    "done": false
    },
    {
-    "id": "LyzbZr4Ebug",
-    "title": "Puzzle 146 | Chess Quest",
-    "published": "2023-04-26T01:00:07Z",
-    "views": 1707,
-    "likes": 28,
-    "comments": 4,
-    "privacy": "public",
-    "publish_at": null
+    "text": "Reply to every comment within a day and pin a question on each new Short",
+    "done": false
    },
    {
-    "id": "Tv3_JI7exAM",
-    "title": "Ian Misses, Then Finds Forced Mate | Daily Puzzle 24-04-2023 | Chess Quest",
-    "published": "2023-04-25T18:00:18Z",
-    "views": 60,
-    "likes": 1,
-    "comments": 0,
-    "privacy": "public",
-    "publish_at": null
+    "text": "Weekly long compilation video to build watch hours",
+    "done": false
    },
    {
-    "id": "mlkI_I2mkJ4",
-    "title": "Crazy Knights | Puzzle 145 | Chess Quest",
-    "published": "2023-04-25T10:00:34Z",
-    "views": 276,
-    "likes": 2,
-    "comments": 0,
-    "privacy": "public",
-    "publish_at": null
+    "text": "Add a free chess.com affiliate link to descriptions for early income",
+    "done": false
    },
    {
-    "id": "nG-dErxVOjQ",
-    "title": "Correct Moment | Puzzle 144 | Chess Quest",
-    "published": "2023-04-25T08:00:15Z",
-    "views": 1434,
-    "likes": 37,
-    "comments": 4,
-    "privacy": "public",
-    "publish_at": null
-   },
-   {
-    "id": "8qkmEgVjg5s",
-    "title": "What if Magnus Didn't Allow Mate? | Daily Puzzle 23-04-2023 | Chess Quest",
-    "published": "2023-04-25T06:00:03Z",
-    "views": 1253,
-    "likes": 29,
-    "comments": 0,
-    "privacy": "public",
-    "publish_at": null
-   },
-   {
-    "id": "D9NXA1mg2oo",
-    "title": "Removing the Defender| Puzzle 143 | Chess Quest",
-    "published": "2023-04-25T04:00:05Z",
-    "views": 6717,
-    "likes": 127,
-    "comments": 10,
-    "privacy": "public",
-    "publish_at": null
-   },
-   {
-    "id": "iKQ0rAlfEzs",
-    "title": "Double Check | Puzzle 142 | Chess Quest",
-    "published": "2023-04-25T02:00:25Z",
-    "views": 5369,
-    "likes": 99,
-    "comments": 5,
-    "privacy": "public",
-    "publish_at": null
+    "text": "Apply in YouTube Studio > Earn as soon as a tier is reached",
+    "done": false
    }
   ]
  },
@@ -638,7 +936,7 @@
    }
   ]
  },
- "next_puzzle_number": 171,
+ "next_puzzle_number": 183,
  "schedule": {
   "regular": [
    "10:00",
