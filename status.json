@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:24:48+00:00",
+ "generated_at": "2026-12-10T16:07:50+00:00",
  "last_run": {
   "at": "2026-12-10T13:23:35+00:00",
   "made": [
@@ -277,8 +277,18 @@
   "title": "Chess Quest",
   "subscribers": 386,
   "views": 504353,
-  "videos": 251,
+  "videos": 252,
   "recent": [
+   {
+    "id": "o4C13yXJV5c",
+    "title": "No Escape | Puzzle 169 | Chess Quest",
+    "published": "2026-12-10T14:00:17Z",
+    "views": 763,
+    "likes": 6,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
    {
     "id": "7EL3tBY7rDI",
     "title": "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest",
@@ -293,8 +303,8 @@
     "id": "UhMBsiZdmB4",
     "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
     "published": "2026-12-10T09:30:27Z",
-    "views": 1197,
-    "likes": 7,
+    "views": 1810,
+    "likes": 6,
     "comments": 2,
     "privacy": "public",
     "publish_at": null
@@ -428,16 +438,6 @@
     "comments": 0,
     "privacy": "private",
     "publish_at": "2026-12-11T04:30:00Z"
-   },
-   {
-    "id": "o4C13yXJV5c",
-    "title": "No Escape | Puzzle 169 | Chess Quest",
-    "published": "2026-12-10T04:13:57Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "privacy": "private",
-    "publish_at": "2026-12-10T14:00:00Z"
    },
    {
     "id": "SGiXTfNhS8c",
@@ -583,31 +583,31 @@
  },
  "goal": {
   "now": {
-   "t": "2026-12-10T13:24+00:00",
+   "t": "2026-12-10T16:07+00:00",
    "subs": 386,
    "views": 504353,
-   "videos": 251
+   "videos": 252
   },
-  "tracked_days": 1.06,
+  "tracked_days": 1.18,
   "d1": {
    "views": 20,
    "subs": 0,
-   "days": 0.66
+   "days": 0.77
   },
   "d7": {
    "views": 20,
    "subs": 1,
-   "days": 1.06
+   "days": 1.18
   },
   "d28": {
    "views": 20,
    "subs": 1,
-   "days": 1.06
+   "days": 1.18
   },
   "d90": {
    "views": 20,
    "subs": 1,
-   "days": 1.06
+   "days": 1.18
   },
   "series": [
    {
