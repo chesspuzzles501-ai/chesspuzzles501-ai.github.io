@@ -175,6 +175,19 @@ main{padding:12px 14px 110px;min-height:100vh}
 .upd button{border:0;border-radius:12px;padding:9px 14px;font-weight:800;font-size:13.5px;background:#8ec0ff;color:#0b1a2b}
 .upd button:disabled{opacity:.5}
 .upd .bar{height:5px;border-radius:3px;background:rgba(255,255,255,.12);margin-top:7px;overflow:hidden}.upd .bar i{display:block;height:100%;background:#8ec0ff;transition:width .2s}
+.dayhead{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:16px 2px 8px}
+.dayhead:first-child{margin-top:2px}
+.btns{display:flex;gap:6px;margin-top:8px}
+.btns a{font-size:12px;font-weight:700;padding:6px 11px;border-radius:99px;background:#1b2a14;color:var(--acc2);display:inline-flex;align-items:center;gap:5px}
+.btns a.sec2{background:var(--card);color:var(--mut)}
+.btns a svg{width:13px;height:13px}
+.hook{font-size:12.5px;color:var(--gold);font-weight:700}
+.runway{display:flex;gap:4px;margin-top:12px}
+.runway div{flex:1;text-align:center;font-size:10.5px;color:var(--dim)}
+.runway div i{display:block;height:28px;border-radius:7px;background:var(--card2);margin-bottom:4px;position:relative;overflow:hidden}
+.runway div i b{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,#9bd162,#4f7d2e)}
+.runway div.full i b{background:linear-gradient(180deg,#9bd162,#4f7d2e)}
+.bigline{display:flex;align-items:baseline;gap:8px}.bigline b{font-size:30px;font-weight:800}.bigline span{color:var(--mut)}
 .foot{text-align:center;color:var(--dim);font-size:12px;margin:6px 0 0}
 
 /* skeleton + offline */
@@ -350,7 +363,16 @@ function render(s, offline) {
   const now = Date.now();
   const sched = q.filter(i => i.status === 'scheduled' && valid(i.publish_at));
   const upcoming = sched.filter(i => new Date(i.publish_at) > now).sort((a, b) => a.publish_at.localeCompare(b.publish_at));
-  const subs = ch?.subscribers ?? K.subscribers, ms = milestone(subs || 0);
+  const runway = upcoming.length ? Math.max(0, (new Date(upcoming[upcoming.length - 1].publish_at) - now) / 864e5) : 0;
+  const perDay = Object.values(s.schedule || {}).reduce((a, v) => a + v.length, 0) || 3;
+  const strip = [...Array(7)].map((_, d) => { const dk = istDay(now + d * 864e5);
+    const c = upcoming.filter(i => istDay(new Date(i.publish_at).getTime()) === dk).length;
+    const lab = d === 0 ? 'Today' : new Date(now + d * 864e5).toLocaleDateString('en-IN', {timeZone: 'Asia/Kolkata', weekday: 'short'});
+    return `<div><i><b style="height:${Math.min(100, c / perDay * 100)}%"></b></i>${lab}<br>${c}</div>`; }).join('');
+  const subs = ch?.subscribers ?? K.subscribers;
+  const tier1 = ((s.goal && s.goal.targets && s.goal.targets.tiers) || [])[0]?.subs || 500;
+  const tgt = subs >= tier1 ? milestone(subs).next : tier1;
+  const ms = {next: tgt, pct: Math.min(1, (subs || 0) / tgt)};
   const C = 2 * Math.PI * 38;
 
   // today's slots
@@ -396,14 +418,14 @@ function render(s, offline) {
     <div class="hero anim">
       <div class="brand"><div class="logo"><svg style="color:#fff"><use href="#knight"/></svg></div><div><b>${esc(ch?.title || 'Chess Quest')}</b><small>Daily chess puzzle Shorts</small></div></div>
       <div class="main">
-        <div><div class="big" data-count="${subs || 0}">0</div><div class="lbl">subscribers</div></div>
+        <div><div class="big" data-count="${subs || 0}">0</div><div class="lbl">subscribers</div><div class="lbl" style="font-size:12px;color:#d9e6c8">${subs < tier1 ? n(tier1) + ' unlocks earning (tier 1)' : 'Next milestone ' + n(ms.next)}</div></div>
         <div class="ring"><svg viewBox="0 0 92 92"><circle class="bgc" cx="46" cy="46" r="38"/><circle class="fgc" cx="46" cy="46" r="38" stroke-dasharray="${C}" stroke-dashoffset="${firstPaint ? C : C * (1 - ms.pct)}" data-off="${C * (1 - ms.pct)}"/></svg>
-          <div><b>${Math.round(ms.pct * 100)}%</b><small>to ${n(ms.next)}</small></div></div>
+          <div><b>${n(Math.max(0, ms.next - (subs || 0)))}</b><small>more to<br>${n(ms.next)}</small></div></div>
       </div>
       <div class="row3">
         <div class="mini"><b data-count="${ch?.views ?? 0}" data-fmt="c">0</b><span>views</span></div>
         <div class="mini"><b data-count="${ch?.videos ?? 0}">0</b><span>videos</span></div>
-        <div class="mini"><b>${upcoming.length}</b><span>queued</span></div>
+        <div class="mini"><b>${runway.toFixed(1)}</b><span>days ready</span></div>
       </div>
     </div>
     ${(() => { const g = goalCalc(s); if (!g || !g.tier) return ''; return `
@@ -421,13 +443,29 @@ function render(s, offline) {
   const pill = i => i.status === 'scheduled' ? (new Date(i.publish_at) < now ? '<span class="pill pub">Publish time passed</span>' : '<span class="pill ok">Scheduled</span>')
                   : i.status === 'ready' ? '<span class="pill wait">Waiting to upload</span>' : `<span class="pill">${esc(i.status)}</span>`;
   const hist = (s.history || []).slice(-30);
+  const qs = [...q].filter(i => !valid(i.publish_at) || new Date(i.publish_at) > now - 864e5)
+    .sort((a, b) => (a.publish_at || '9').localeCompare(b.publish_at || '9'));
+  let lastDay = '';
+  const dayName = dk => dk === istDay(now) ? 'Today' : dk === istDay(now + 864e5) ? 'Tomorrow'
+    : new Date(dk + 'T12:00:00+05:30').toLocaleDateString('en-IN', {weekday: 'long', day: 'numeric', month: 'short'});
+  const qItems = qs.map(i => {
+    const dk = valid(i.publish_at) ? istDay(new Date(i.publish_at).getTime()) : 'later';
+    const head = dk !== lastDay ? `<div class="dayhead">${dk === 'later' ? 'Not uploaded yet' : dayName(dk)}</div>` : '';
+    lastDay = dk;
+    const time = valid(i.publish_at) ? new Date(i.publish_at).toLocaleTimeString('en-IN', {timeZone: 'Asia/Kolkata', hour: 'numeric', minute: '2-digit'}) : '';
+    return head + `<div class="pz">${board(i.fen)}
+        <div class="t"><div>${esc(String(i.title).replace(/\s*\|\s*Chess Quest\s*$/, ''))}</div>
+        <small>${esc(time)}${i.kind === 'daily' ? ' · chess.com daily' : ' · Lichess'}${i.rating ? ' · ★ ' + esc(i.rating) : ''}</small>
+        ${pill(i)}
+        ${i.video_id ? `<div class="btns"><a href="https://www.youtube.com/shorts/${esc(i.video_id)}">${icon('i-play')} Watch</a><a class="sec2" href="https://studio.youtube.com/video/${esc(i.video_id)}/edit">Edit in Studio</a></div>` : ''}</div></div>`;
+  }).join('');
   $('queue').innerHTML = `
-    <div class="top anim"><h1>Video queue</h1><span class="chip">${q.length} item${q.length === 1 ? '' : 's'}</span></div>
-    <div class="card anim"><h2>Up next</h2>${[...q].sort((a, b) => (a.publish_at || '9') .localeCompare(b.publish_at || '9')).filter(i => !valid(i.publish_at) || new Date(i.publish_at) > now - 864e5).slice(0, 30).map(i => `
-      <a class="pz" ${i.video_id ? `href="https://youtube.com/shorts/${esc(i.video_id)}"` : ''}>${board(i.fen)}
-        <div class="t"><div>${esc(i.title)}</div>
-        <small>${esc(i.publish_at ? when(i.publish_at) : 'Not uploaded yet')}${i.rating ? ' · ★ ' + esc(i.rating) : ''}</small>${pill(i)}</div></a>`).join('')
-      || `<div class="empty"><svg style="width:46px;height:46px;color:var(--dim)"><use href="#knight"/></svg><br>The queue is empty.<br><small>Tomorrow's run at 6:00 AM IST fills it with 3 new puzzles.</small></div>`}</div>
+    <div class="top anim"><h1>Video queue</h1><span class="chip">${upcoming.length} scheduled</span></div>
+    <div class="card anim"><h2>${icon('i-queue')} Runway <em>target 7 days</em></h2>
+      <div class="bigline"><b>${runway.toFixed(1)}</b><span>days of videos scheduled ahead</span></div>
+      <div class="runway">${strip}</div>
+      <p class="hint">Each bar is one day: ${perDay} slots. The puzzle slots are filled a week ahead. The chess.com daily can only be made on its day, so it is added each morning.</p></div>
+    <div class="anim">${qItems || `<div class="card empty"><svg style="width:46px;height:46px;color:var(--dim)"><use href="#knight"/></svg><br>The queue is empty.<br><small>The next daily run fills a full week.</small></div>`}</div>
     <div class="card anim"><h2>Daily slots <em>IST</em></h2>
       <div class="tl">${slots.map(sl => `<div class="slot"><div class="t">${sl.t}</div><div class="k">${sl.k === 'Daily' ? 'chess.com Daily' : 'Lichess puzzle'}</div></div>`).join('')}</div></div>
     <div class="card anim"><h2>Run streak <em>last ${hist.length || 0}</em></h2>
