@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Chess Quest</title>
+<style>
+:root{
+  --bg:#0b0d12;--bg2:#10131a;--card:#161a22;--card2:#1d222c;--line:#262c38;
+  --fg:#f1f4f8;--mut:#8f99a8;--dim:#5d6676;
+  --acc:#81b64c;--acc2:#a6d97a;--accd:#2c4a1a;--gold:#f0c24b;--warn:#e9a23b;--err:#ef5f56;--info:#5ea2f0;
+  --r:20px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 Roboto,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overscroll-behavior-y:contain}
+b,.num{font-variant-numeric:tabular-nums}
+a{color:inherit;text-decoration:none}
+main{padding:12px 14px 110px;min-height:100vh}
+.sec{display:none}.sec.on{display:block}
+.sec.on .anim{animation:up .45s cubic-bezier(.2,.8,.2,1) both}
+.sec.on .anim:nth-child(2){animation-delay:.05s}.sec.on .anim:nth-child(3){animation-delay:.1s}
+.sec.on .anim:nth-child(4){animation-delay:.15s}.sec.on .anim:nth-child(5){animation-delay:.2s}
+.sec.on .anim:nth-child(6){animation-delay:.25s}.sec.on .anim:nth-child(n+7){animation-delay:.3s}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(129,182,76,.55)}60%{box-shadow:0 0 0 7px rgba(129,182,76,0)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes shimmer{to{background-position:-200% 0}}
+
+/* top bar */
+.top{display:flex;align-items:center;gap:10px;padding:6px 4px 12px}
+.top h1{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:0;flex:1;font-weight:600}
+.chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;padding:6px 11px;border-radius:99px;background:var(--card2);color:var(--mut)}
+.chip i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.chip.ok{color:var(--acc2);background:#1b2a14}.chip.ok i{animation:pulse 2s infinite;background:var(--acc)}
+.chip.act{color:#f6c977;background:#33270f}.chip.bad{color:#ff9b94;background:#3a1817}
+.iconbtn{width:36px;height:36px;border-radius:12px;border:0;background:var(--card2);color:var(--fg);display:grid;place-items:center}
+.iconbtn svg{width:18px;height:18px}.iconbtn.spin svg{animation:spin .8s linear infinite}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-radius:26px;padding:20px 20px 18px;margin-bottom:14px;
+  background:radial-gradient(120% 90% at 100% 0%,#3c6a22 0%,rgba(60,106,34,0) 60%),linear-gradient(160deg,#1f2a17 0%,#141a12 55%,#11151b 100%)}
+.hero:before{content:"";position:absolute;inset:0;opacity:.07;pointer-events:none;
+  background:conic-gradient(#fff 25%,transparent 0 50%,#fff 0 75%,transparent 0) 0 0/28px 28px;
+  -webkit-mask:linear-gradient(200deg,#000 0%,transparent 55%);mask:linear-gradient(200deg,#000 0%,transparent 55%)}
+.hero .brand{display:flex;align-items:center;gap:10px;position:relative}
+.logo{width:40px;height:40px;border-radius:13px;background:linear-gradient(145deg,#9bd162,#5f9433);display:grid;place-items:center;box-shadow:0 6px 18px rgba(129,182,76,.35)}
+.logo svg{width:24px;height:24px}
+.brand b{font-size:18px;display:block;line-height:1.1}.brand small{color:#b9c6ad;font-size:12.5px}
+.hero .main{display:flex;align-items:center;gap:16px;margin-top:18px;position:relative}
+.hero .big{font-size:46px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.hero .lbl{color:#b9c6ad;font-size:13px;margin-top:4px}
+.ring{position:relative;width:92px;height:92px;flex:none;margin-left:auto}
+.ring svg{width:92px;height:92px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:8;stroke-linecap:round}
+.ring .bgc{stroke:rgba(255,255,255,.09)}.ring .fgc{stroke:url(#gold);transition:stroke-dashoffset 1.4s cubic-bezier(.2,.8,.2,1)}
+.ring div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.ring div b{font-size:17px}.ring div small{font-size:10.5px;color:#b9c6ad;line-height:1.1}
+.hero .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px;position:relative}
+.mini{background:rgba(0,0,0,.22);border-radius:14px;padding:9px 11px}
+.mini b{font-size:16px;display:block}.mini span{font-size:11.5px;color:#b9c6ad}
+
+/* cards */
+.card{background:var(--card);border-radius:var(--r);padding:16px;margin-bottom:12px;border:1px solid rgba(255,255,255,.03)}
+.card h2{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--mut);margin:0 0 12px;font-weight:600;display:flex;align-items:center;gap:8px}
+.card h2 svg{width:15px;height:15px;flex:none}
+.card h2 em{margin-left:auto;font-style:normal;letter-spacing:0;text-transform:none;font-size:12px;color:var(--dim);font-weight:500}
+.empty{color:var(--mut);text-align:center;padding:14px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.tile{background:var(--card);border-radius:18px;padding:14px;border:1px solid rgba(255,255,255,.03)}
+.tile .ic{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;margin-bottom:10px}
+.tile .ic svg{width:16px;height:16px}
+.tile b{font-size:22px;display:block;line-height:1.15}.tile span{color:var(--mut);font-size:12.5px}
+
+/* countdown */
+.next{display:flex;gap:14px;align-items:center}
+.next .clock{font-size:34px;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums;line-height:1}
+.next .clock small{font-size:14px;color:var(--mut);font-weight:600;margin:0 4px 0 1px}
+.next .what{color:var(--mut);font-size:13px;margin-top:6px}
+
+/* timeline */
+.tl{display:flex;gap:8px}
+.slot{flex:1;background:var(--card2);border-radius:16px;padding:11px 10px;position:relative;overflow:hidden}
+.slot .t{font-size:17px;font-weight:700}.slot .k{font-size:11.5px;color:var(--mut)}
+.slot .st{margin-top:8px;font-size:11.5px;font-weight:700;display:flex;align-items:center;gap:5px}
+.slot .st i{width:7px;height:7px;border-radius:50%;background:currentColor}
+.slot.done{background:linear-gradient(160deg,#22361a,#1a2415)}.slot.done .st{color:var(--acc2)}
+.slot.sched .st{color:var(--info)}.slot.wait .st{color:var(--mut)}.slot.miss .st{color:var(--err)}
+.slot.now{outline:2px solid rgba(129,182,76,.6)}
+
+/* todos */
+.todo{display:flex;gap:12px;padding:12px;border-radius:14px;background:var(--card2);margin-top:8px}
+.todo:first-of-type{margin-top:0}
+.todo .ti{width:32px;height:32px;border-radius:10px;flex:none;display:grid;place-items:center}
+.todo .ti svg{width:16px;height:16px}
+.todo.error .ti{background:#3a1817;color:var(--err)}.todo.action .ti{background:#33270f;color:var(--warn)}.todo.info .ti{background:#162638;color:var(--info)}
+.todo a{display:inline-flex;margin-top:8px;font-size:13px;font-weight:700;color:var(--acc2);background:#1b2a14;padding:5px 11px;border-radius:99px}
+.allclear{display:flex;gap:12px;align-items:center}
+.allclear .ti{width:40px;height:40px;border-radius:13px;background:#1b2a14;color:var(--acc2);display:grid;place-items:center}
+
+/* run */
+.stats3{display:flex;gap:8px;margin-top:10px}
+.stats3 div{flex:1;background:var(--card2);border-radius:12px;padding:8px 10px}
+.stats3 b{font-size:18px;display:block}.stats3 span{font-size:11.5px;color:var(--mut)}
+.lines{margin:10px 0 0;padding:0;list-style:none;font-size:13.5px}
+.lines li{padding:6px 0;border-top:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.streak{display:flex;flex-wrap:wrap;gap:5px}
+.streak i{width:16px;height:16px;border-radius:5px;background:var(--card2)}
+.streak i.ok{background:var(--acc)}.streak i.bad{background:var(--err)}
+
+/* queue */
+.pz{display:flex;gap:12px;align-items:center;padding:10px;border-radius:16px;background:var(--card2);margin-top:8px}
+.pz:first-of-type{margin-top:0}
+.pz svg.board{width:74px;height:74px;border-radius:9px;flex:none;box-shadow:0 4px 12px rgba(0,0,0,.35)}
+.pz .ph{width:74px;height:74px;border-radius:9px;flex:none;display:grid;place-items:center;background:#262c38;color:var(--mut)}
+.pz .ph svg{width:30px;height:30px}
+.pz .t{flex:1;min-width:0}
+.pz .t div{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pz .t small{color:var(--mut);display:block;margin-top:2px}
+.pill{display:inline-block;font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--card);color:var(--mut);margin-top:6px}
+.pill.ok{background:#1b2a14;color:var(--acc2)}.pill.wait{background:#33270f;color:#f6c977}.pill.bad{background:#3a1817;color:#ff9b94}.pill.pub{background:#162638;color:#8ec0ff}
+
+/* chart */
+.chart{display:flex;align-items:flex-end;gap:3px;height:130px;margin-top:4px}
+.chart div{flex:1;border-radius:4px 4px 2px 2px;background:linear-gradient(180deg,#81b64c,#3f6424);min-height:3px;transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.8,.2,1) both}
+.chart div.best{background:linear-gradient(180deg,#ffd76a,#b8871d)}
+@keyframes grow{from{transform:scaleY(0)}}
+.axis{display:flex;justify-content:space-between;color:var(--dim);font-size:11px;margin-top:6px}
+.best-card{display:flex;gap:14px;align-items:center}
+.medal{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;flex:none;background:linear-gradient(145deg,#ffd76a,#b8871d);color:#3b2a00}
+.medal svg{width:24px;height:24px}
+.vrow{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.vrow:first-of-type{border-top:0}
+.vrow .t{flex:1;min-width:0}.vrow .t div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px}
+.vrow small{color:var(--mut);font-size:12px}
+.vrow .bar{height:4px;border-radius:3px;background:var(--card2);margin-top:6px;overflow:hidden}
+.vrow .bar i{display:block;height:100%;background:var(--acc);border-radius:3px}
+.vrow b{font-size:14px}
+
+/* snapshot */
+.podium{display:flex;align-items:flex-end;gap:8px;margin-top:4px}
+.podium div{flex:1;text-align:center}
+.podium .blk{border-radius:14px 14px 6px 6px;display:grid;place-items:center;font-size:22px;font-weight:800;color:rgba(0,0,0,.55)}
+.podium .p1 .blk{height:96px;background:linear-gradient(180deg,#ffd76a,#b8871d)}
+.podium .p2 .blk{height:72px;background:linear-gradient(180deg,#e3e8ef,#9aa4b2)}
+.podium .p3 .blk{height:56px;background:linear-gradient(180deg,#e7a76c,#9b5d2a)}
+.podium b{display:block;font-size:15px;margin-bottom:2px}
+.podium small{display:block;color:var(--mut);font-size:11px;line-height:1.25;height:2.5em;overflow:hidden;margin-bottom:6px}
+.hbar{display:flex;align-items:center;gap:10px;margin:9px 0;font-size:13px}
+.hbar span{width:86px;flex:none;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hbar div{flex:1;height:10px;border-radius:6px;background:var(--card2);overflow:hidden}
+.hbar div i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#4f7d2e,#9bd162);transform-origin:left;animation:growx .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes growx{from{transform:scaleX(0)}}
+.hbar em{font-style:normal;width:56px;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.hbar.stack{flex-wrap:wrap;row-gap:5px;margin:12px 0}.hbar.stack span{width:100%;color:var(--fg);white-space:normal;overflow:visible;font-size:13px}
+.prog{margin:12px 0 4px}.prog .l{display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px}
+.prog .l b{font-size:13px}.prog .l span{color:var(--mut)}
+.prog .tr{height:12px;border-radius:7px;background:var(--card2);overflow:hidden}
+.prog .tr i{display:block;height:100%;border-radius:7px;background:linear-gradient(90deg,#b8871d,#ffd76a);transform-origin:left;animation:growx 1s cubic-bezier(.2,.8,.2,1) both}
+.prog .tr i.g{background:linear-gradient(90deg,#4f7d2e,#9bd162)}
+.goalhead{display:flex;align-items:center;gap:12px}
+.goalhead .medal{width:42px;height:42px;border-radius:14px}
+.tiertag{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--gold)}
+.pace{display:flex;gap:8px;margin-top:12px}
+.pace div{flex:1;background:var(--card2);border-radius:12px;padding:9px 10px}
+.pace b{display:block;font-size:17px}.pace span{font-size:11.5px;color:var(--mut)}
+.hint{font-size:12.5px;color:var(--mut);margin:10px 0 0;line-height:1.5}
+.check{display:flex;gap:11px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+.check:first-of-type{border-top:0}
+.check i{width:22px;height:22px;border-radius:7px;flex:none;border:2px solid var(--dim);display:grid;place-items:center;margin-top:1px}
+.check.done i{background:var(--acc);border-color:var(--acc);color:#0b0d12}.check.done i svg{width:14px;height:14px}
+.check.done span{color:var(--mut);text-decoration:line-through}
+.upd{display:flex;align-items:center;gap:12px;border-radius:18px;padding:12px 14px;margin-bottom:12px;background:linear-gradient(135deg,#1d3a5c,#162638);border:1px solid #2b4f78}
+.upd .ti{width:36px;height:36px;border-radius:12px;background:#2b4f78;color:#cfe5ff;display:grid;place-items:center;flex:none}.upd .ti svg{width:18px;height:18px}
+.upd div.t{flex:1;font-size:13.5px}.upd b{display:block;font-size:14.5px}
+.upd button{border:0;border-radius:12px;padding:9px 14px;font-weight:800;font-size:13.5px;background:#8ec0ff;color:#0b1a2b}
+.upd button:disabled{opacity:.5}
+.upd .bar{height:5px;border-radius:3px;background:rgba(255,255,255,.12);margin-top:7px;overflow:hidden}.upd .bar i{display:block;height:100%;background:#8ec0ff;transition:width .2s}
+.foot{text-align:center;color:var(--dim);font-size:12px;margin:6px 0 0}
+
+/* skeleton + offline */
+.sk{height:120px;border-radius:var(--r);margin-bottom:12px;background:linear-gradient(90deg,#161a22 0%,#1f242e 50%,#161a22 100%) 0 0/200% 100%;animation:shimmer 1.3s linear infinite}
+.banner{background:#2a2316;color:#f6c977;border-radius:14px;padding:10px 14px;font-size:13px;margin-bottom:12px}
+
+/* pull to refresh */
+#ptr{position:fixed;left:50%;top:10px;width:40px;height:40px;margin-left:-20px;border-radius:50%;background:var(--card2);display:grid;place-items:center;z-index:20;transform:translateY(-70px);box-shadow:0 6px 20px rgba(0,0,0,.45);transition:transform .2s}
+#ptr svg{width:20px;height:20px;color:var(--acc)}#ptr.go svg{animation:spin .8s linear infinite}
+
+/* nav */
+nav{position:fixed;bottom:12px;left:12px;right:12px;display:flex;background:rgba(22,26,34,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:24px;padding:6px;z-index:10;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+nav button{flex:1;background:none;border:0;color:var(--dim);padding:8px 0 7px;font-size:11px;font-weight:600;border-radius:18px;display:flex;flex-direction:column;align-items:center;gap:3px;transition:color .2s,background .2s}
+nav button svg{width:22px;height:22px}
+nav button.on{color:var(--acc2);background:#1b2a14}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#e0a526"/></linearGradient>
+  <symbol id="knight" viewBox="0 0 24 24"><path fill="currentColor" d="M19 22H5v-2h14v2zM8.2 18.5c.5-2.6 2.2-4.3 3.7-5.6l-2.2.4c-1.2.2-2.3-.4-2.8-1.5l-.3-.6c-.3-.8 0-1.7.7-2.2l4.1-3.1.3-1.9 1.6 1.2c3.3.6 5.6 3.4 5.6 6.8v6.5H8.2zm4.3-10.3a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8z"/></symbol>
+  <symbol id="i-today" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></symbol>
+  <symbol id="i-queue" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-stats" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 7v6M12 17h.01"/><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 11v6M12 7h.01"/><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M16 4a4 4 0 0 1 0 8M22 21c0-3-1.5-5-4-5.7"/></g></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 20s-8-4.6-8-10.2A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.8C20 15.4 12 20 12 20z"/></symbol>
+  <symbol id="p-p" viewBox="0 0 24 24"><path d="M12 4a3 3 0 0 1 1.9 5.3C15.7 10.4 16 12.6 15 15h2.5l1 4.5h-13l1-4.5H9c-1-2.4-.7-4.6 1.1-5.7A3 3 0 0 1 12 4z"/></symbol>
+  <symbol id="p-r" viewBox="0 0 24 24"><path d="M6 3h3v2h2V3h2v2h2V3h3v5l-2 1.5V16l2 1v3.5H6V17l2-1V9.5L6 8z"/></symbol>
+  <symbol id="p-b" viewBox="0 0 24 24"><path d="M12 2.5a1.5 1.5 0 0 1 1.2 2.4C16 6.6 17.3 9.4 16 12c-.6 1.2-1.6 2-2.6 2.4L14 16h-4l.6-1.6C9.6 14 8.6 13.2 8 12c-1.3-2.6 0-5.4 2.8-7.1A1.5 1.5 0 0 1 12 2.5zM7 17h10l.8 3.5H6.2z"/></symbol>
+  <symbol id="p-q" viewBox="0 0 24 24"><path d="M3.5 7.5l4 4.5L12 4.5l4.5 7.5 4-4.5-2 9.5h-13zM5.8 18.2h12.4v2.6H5.8z"/></symbol>
+  <symbol id="p-k" viewBox="0 0 24 24"><path d="M11 2h2v2h2v2h-2v2.2c2.9.6 5 2.6 5 5.3 0 1.6-.8 2.7-1.5 3.5h-9C6.8 16.2 6 15.1 6 13.5c0-2.7 2.1-4.7 5-5.3V6H9V4h2zM6.5 18h11v2.5h-11z"/></symbol>
+  <symbol id="p-n" viewBox="0 0 24 24"><path d="M19 21H5.5v-2.4h13.5zM7.4 17.6c.5-2.6 2.2-4.3 3.7-5.6l-2.2.4c-1.2.2-2.3-.4-2.8-1.5l-.3-.6c-.3-.8 0-1.7.7-2.2l4.1-3.1.3-1.9 1.6 1.2c3.3.6 5.6 3.4 5.6 6.8v6.5z"/></symbol>
+</defs></svg>
+
+<div id="ptr"><svg><use href="#i-refresh"/></svg></div>
+<main>
+  <section class="sec on" id="today"></section>
+  <section class="sec" id="queue"></section>
+  <section class="sec" id="stats"></section>
+  <section class="sec" id="snap"></section>
+</main>
+<nav>
+  <button class="on" data-s="today"><svg><use href="#i-today"/></svg>Today</button>
+  <button data-s="queue"><svg><use href="#i-queue"/></svg>Queue</button>
+  <button data-s="stats"><svg><use href="#i-stats"/></svg>Stats</button>
+  <button data-s="snap"><svg><use href="#i-trophy"/></svg>Goal</button>
+</nav>
+<script>
+window.onerror = (m, src, line) => { const t = document.getElementById('today');
+  if (t && !t.querySelector('.hero')) t.innerHTML = '<div class="card empty">Something went wrong: ' + String(m).replace(/</g,'&lt;') + ' (line ' + line + ')</div>'; };
+const SRC = new URLSearchParams(location.search).get('src') || 'https://chesspuzzles501-ai.github.io/status.json';
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const n = v => v == null || isNaN(v) ? '–' : Number(v).toLocaleString('en-IN');
+const compact = v => v == null ? '–' : v >= 1e7 ? (v / 1e7).toFixed(1) + 'Cr' : v >= 1e5 ? (v / 1e5).toFixed(v >= 1e6 ? 1 : 2) + 'L' : v >= 1e3 ? (v / 1e3).toFixed(1) + 'K' : String(v);
+const valid = iso => iso && !isNaN(new Date(iso));
+const ago = iso => { if (!valid(iso)) return 'never'; const m = Math.round((Date.now() - new Date(iso)) / 60000);
+  return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : m < 1440 ? Math.round(m / 60) + ' h ago' : Math.round(m / 1440) + ' d ago'; };
+const when = iso => valid(iso) ? new Date(iso).toLocaleString('en-IN', {timeZone:'Asia/Kolkata', weekday:'short', day:'numeric', month:'short', hour:'numeric', minute:'2-digit'}) : '';
+const IST = 330 * 60000;
+const istDay = t => new Date(t + IST).toISOString().slice(0, 10);
+const istAt = (day, hhmm) => Date.parse(day + 'T' + hhmm + ':00+05:30');
+const icon = (id, cls = '') => `<svg class="${cls}"><use href="#${id}"/></svg>`;
+
+let tab = 'today', navStack = [], current = null, firstPaint = true;
+
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => show(b.dataset.s));
+function show(s, push = true) {
+  if (s === tab) { scrollTo({top: 0, behavior: 'smooth'}); return; }
+  if (push) navStack.push(tab);
+  tab = s;
+  document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.s === s));
+  document.querySelectorAll('.sec').forEach(x => x.classList.toggle('on', x.id === s));
+  scrollTo(0, 0);
+}
+window.back = () => { if (!navStack.length) return false; show(navStack.pop(), false); return true; };
+
+let busy = false;
+async function refresh() {
+  if (busy) return; busy = true;
+  document.querySelectorAll('.iconbtn').forEach(b => b.classList.add('spin'));
+  try {
+    const r = await fetch(SRC + (SRC.includes('?') ? '&' : '?') + 't=' + Date.now(), {cache: 'no-store'});
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const s = await r.json();
+    render(s, false);
+    localStorage.setItem('status', JSON.stringify(s));
+  } catch (e) {
+    let c = null; try { c = JSON.parse(localStorage.getItem('status')); } catch (_) {}
+    if (c) { try { render(c, true); } catch (_) {} }
+    else $('today').innerHTML = `<div class="card empty">Can't reach the status page yet.<br><small>${esc(e.message)}</small></div>`;
+  } finally {
+    busy = false;
+    document.querySelectorAll('.iconbtn').forEach(b => b.classList.remove('spin'));
+    $('ptr').classList.remove('go'); $('ptr').style.transform = '';
+  }
+}
+window.refresh = refresh;
+
+/* ---------- helpers ---------- */
+function milestone(v) {
+  const steps = [100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000, 250000, 500000, 1e6];
+  const next = steps.find(x => x > v) || v * 2, prev = [...steps].reverse().find(x => x <= v) || 0;
+  return {next, prev, pct: Math.max(0, Math.min(1, (v - prev) / (next - prev)))};
+}
+function board(fen) {
+  if (!fen) return `<div class="ph">${icon('knight')}</div>`;
+  const [pos, side] = fen.split(' '), rows = pos.split('/'), flip = side === 'b';
+  let sq = '', pc = '';
+  for (let r = 0; r < 8; r++) {
+    let c = 0;
+    for (const ch of rows[r] || '') {
+      if (/\d/.test(ch)) { c += +ch; continue; }
+      const x = flip ? 7 - c : c, y = flip ? 7 - r : r, white = ch === ch.toUpperCase();
+      pc += `<use href="#p-${ch.toLowerCase()}" x="${x * 10 + .5}" y="${y * 10 + .5}" width="9" height="9" fill="${white ? '#fafafa' : '#1c1c1c'}" stroke="${white ? '#1c1c1c' : '#000'}" stroke-width="1.5" stroke-linejoin="round"/>`;
+      c++;
+    }
+  }
+  for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++) if ((x + y) % 2) sq += `<rect x="${x * 10}" y="${y * 10}" width="10" height="10"/>`;
+  return `<svg class="board" viewBox="0 0 80 80"><rect width="80" height="80" fill="#ebecd0"/><g fill="#739552">${sq}</g>${pc}</svg>`;
+}
+function countUp(root) {
+  root.querySelectorAll('[data-count]').forEach(el => {
+    const end = +el.dataset.count, fmt = el.dataset.fmt === 'c' ? compact : n;
+    if (!firstPaint || !end) { el.textContent = fmt(end); return; }
+    const t0 = performance.now(), d = 1100;
+    const step = t => { const p = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = fmt(Math.round(end * e)); if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  });
+}
+const pad = v => String(v).padStart(2, '0');
+
+/* ---------- goal ---------- */
+function goalCalc(s) {
+  const G = s.goal, ch = s.channel;
+  if (!G) return null;
+  const tiers = (G.targets && G.targets.tiers) || [];
+  const subs = ch?.subscribers ?? G.now.subs;
+  const v90 = Math.max(0, G.d90.views), win = G.d90.days;
+  const perDay = G.d7.days >= 1 ? G.d7.views / G.d7.days : null;
+  const subsPerDay = G.d28.days >= 3 ? G.d28.subs / G.d28.days : null;
+  const tier = tiers.find(t => subs < t.subs || v90 < t.shorts_views_90d) || tiers[tiers.length - 1];
+  return {G, tiers, tier, subs, v90, win, perDay, subsPerDay};
+}
+const pct = (a, b) => Math.max(0, Math.min(100, a / b * 100));
+const days = d => d < 1 ? 'today' : d < 60 ? Math.ceil(d) + ' days' : d < 730 ? Math.round(d / 30) + ' months' : Math.round(d / 365) + ' years';
+function progBars(g, t) {
+  const sEta = g.subs >= t.subs ? '✓ reached' : g.subsPerDay > 0 ? '~' + days((t.subs - g.subs) / g.subsPerDay) + ' at current pace' : `${n(t.subs - g.subs)} to go`;
+  const need = t.shorts_views_90d / 90;
+  return `<div class="prog"><div class="l"><b>Subscribers</b><span>${n(g.subs)} / ${n(t.subs)}</span></div><div class="tr"><i class="g" style="width:${pct(g.subs, t.subs)}%"></i></div><div class="l" style="margin-top:4px"><span></span><span style="font-size:11.5px">${sEta}</span></div></div>
+    <div class="prog"><div class="l"><b>Shorts views, 90 days</b><span>${compact(g.v90)} / ${compact(t.shorts_views_90d)}</span></div><div class="tr"><i style="width:${Math.max(.5, pct(g.v90, t.shorts_views_90d))}%"></i></div>
+    <div class="l" style="margin-top:4px"><span style="font-size:11.5px">${g.win < 89 ? 'tracked ' + days(g.win) + ' so far' : ''}</span><span style="font-size:11.5px">needs ~${compact(Math.round(need))}/day</span></div></div>`;
+}
+
+/* ---------- render ---------- */
+function render(s, offline) {
+  current = s;
+  const run = s.last_run || {}, todos = s.todos || [], q = s.queue || [], ch = s.channel, sn = s.snapshot || {};
+  const K = (sn.kpis || [])[0] || {};
+  const acts = todos.filter(t => t.level !== 'info'), bad = todos.some(t => t.level === 'error');
+  const chip = offline ? '<span class="chip"><i></i>Offline</span>'
+    : bad ? '<span class="chip bad"><i></i>Needs attention</span>'
+    : acts.length ? `<span class="chip act"><i></i>${acts.length} to do</span>`
+    : '<span class="chip ok"><i></i>All systems go</span>';
+  const now = Date.now();
+  const sched = q.filter(i => i.status === 'scheduled' && valid(i.publish_at));
+  const upcoming = sched.filter(i => new Date(i.publish_at) > now).sort((a, b) => a.publish_at.localeCompare(b.publish_at));
+  const subs = ch?.subscribers ?? K.subscribers, ms = milestone(subs || 0);
+  const C = 2 * Math.PI * 38;
+
+  // today's slots
+  const day = istDay(now), sc = s.schedule || {regular: ['10:00', '19:30'], daily: ['15:00']};
+  const slots = [...(sc.regular || []).map(t => ({t, k: 'Puzzle'})), ...(sc.daily || []).map(t => ({t, k: 'Daily'}))].sort((a, b) => a.t.localeCompare(b.t));
+  let nowMarked = false;
+  const slotHtml = slots.map(sl => {
+    const at = istAt(day, sl.t), hit = sched.find(i => Math.abs(new Date(i.publish_at) - at) < 60000);
+    let cls, st;
+    if (hit && at <= now) { cls = 'done'; st = 'Published'; }
+    else if (hit) { cls = 'sched'; st = 'Scheduled'; }
+    else if (at <= now) { cls = 'miss'; st = 'No video'; }
+    else { cls = 'wait'; st = 'Pending'; }
+    if (!nowMarked && at > now) { cls += ' now'; nowMarked = true; }
+    return `<div class="slot ${cls}"><div class="t">${sl.t}</div><div class="k">${sl.k}</div><div class="st"><i></i>${st}</div></div>`;
+  }).join('');
+
+  // next event for the countdown
+  let target, what;
+  if (upcoming.length) { target = new Date(upcoming[0].publish_at).getTime(); what = 'Next video: ' + esc(upcoming[0].title); }
+  else {
+    const runToday = valid(run.at) && istDay(new Date(run.at).getTime()) === day, due = istAt(day, '06:00');
+    if (now >= due && !runToday) { target = now; what = "Today's run is due. GitHub sometimes starts scheduled runs an hour or two late."; }
+    else { target = due <= now ? due + 864e5 : due; what = 'Next daily run makes 3 new puzzle videos'; }
+  }
+
+  const todoHtml = todos.length ? todos.map(t => `
+      <div class="todo ${esc(t.level)}"><div class="ti">${icon(t.level === 'error' ? 'i-alert' : t.level === 'action' ? 'i-alert' : 'i-info')}</div>
+      <div>${esc(t.text)}${t.link ? `<br><a href="${esc(t.link)}">Open →</a>` : ''}</div></div>`).join('')
+    : `<div class="allclear"><div class="ti">${icon('i-check')}</div><div><b>All clear</b><br><small style="color:var(--mut)">Nothing needs you. The bot has it covered.</small></div></div>`;
+
+  const ranOk = valid(run.at);
+  const runHtml = ranOk ? `
+      <div class="big" style="font-weight:700">${(run.errors || []).length ? '⚠️ Finished with problems' : '✅ Ran smoothly'}</div>
+      <div class="stats3"><div><b>${(run.made || []).length}</b><span>Videos made</span></div><div><b>${(run.uploaded || []).length}</b><span>Scheduled</span></div><div><b style="color:${(run.errors || []).length ? 'var(--err)' : 'inherit'}">${(run.errors || []).length}</b><span>Errors</span></div></div>
+      ${(run.errors || []).length ? `<ul class="lines">${run.errors.map(e => `<li style="color:var(--err);white-space:normal">${esc(e)}</li>`).join('')}</ul>` : ''}`
+    : `<div class="empty" style="padding:4px 0">The first automatic run happens at 6:00 AM IST.</div>`;
+
+  $('today').innerHTML = `
+    <div class="top anim"><h1>Owner dashboard</h1>${chip}<button class="iconbtn" onclick="refresh()" aria-label="Refresh">${icon('i-refresh')}</button></div>
+    <div id="upd">${updHtml()}</div>
+    ${offline ? '<div class="banner anim">You\'re offline – showing the last saved status.</div>' : ''}
+    <div class="hero anim">
+      <div class="brand"><div class="logo"><svg style="color:#fff"><use href="#knight"/></svg></div><div><b>${esc(ch?.title || 'Chess Quest')}</b><small>Daily chess puzzle Shorts</small></div></div>
+      <div class="main">
+        <div><div class="big" data-count="${subs || 0}">0</div><div class="lbl">subscribers</div></div>
+        <div class="ring"><svg viewBox="0 0 92 92"><circle class="bgc" cx="46" cy="46" r="38"/><circle class="fgc" cx="46" cy="46" r="38" stroke-dasharray="${C}" stroke-dashoffset="${firstPaint ? C : C * (1 - ms.pct)}" data-off="${C * (1 - ms.pct)}"/></svg>
+          <div><b>${Math.round(ms.pct * 100)}%</b><small>to ${n(ms.next)}</small></div></div>
+      </div>
+      <div class="row3">
+        <div class="mini"><b data-count="${ch?.views ?? 0}" data-fmt="c">0</b><span>views</span></div>
+        <div class="mini"><b data-count="${ch?.videos ?? 0}">0</b><span>videos</span></div>
+        <div class="mini"><b>${upcoming.length}</b><span>queued</span></div>
+      </div>
+    </div>
+    ${(() => { const g = goalCalc(s); if (!g || !g.tier) return ''; return `
+    <div class="card anim" onclick="show('snap')"><h2>${icon('i-trophy')} Road to earning <em>details →</em></h2>
+      <div class="tiertag">NEXT: ${esc(g.tier.name.toUpperCase())}</div>
+      ${progBars(g, g.tier)}</div>`; })()}
+    <div class="card anim"><h2>${icon('i-queue')} Countdown</h2>
+      <div class="next"><div><div class="clock" id="clock" data-t="${target}">--</div><div class="what">${what}</div></div></div></div>
+    <div class="card anim"><h2>Today's uploads <em>IST</em></h2><div class="tl">${slotHtml}</div></div>
+    <div class="card anim"><h2>Needs you</h2>${todoHtml}</div>
+    <div class="card anim"><h2>Last daily run <em>${esc(ranOk ? ago(run.at) : 'not yet')}</em></h2>${runHtml}</div>
+    <p class="foot anim">Updated ${esc(ago(s.generated_at))}${APP ? ` · App v${APP.version()}${APP.offline() ? ' (offline copy)' : ''}` : ''}</p>`;
+
+  // QUEUE
+  const pill = i => i.status === 'scheduled' ? (new Date(i.publish_at) < now ? '<span class="pill pub">Publish time passed</span>' : '<span class="pill ok">Scheduled</span>')
+                  : i.status === 'ready' ? '<span class="pill wait">Waiting to upload</span>' : `<span class="pill">${esc(i.status)}</span>`;
+  const hist = (s.history || []).slice(-30);
+  $('queue').innerHTML = `
+    <div class="top anim"><h1>Video queue</h1><span class="chip">${q.length} item${q.length === 1 ? '' : 's'}</span></div>
+    <div class="card anim"><h2>Up next</h2>${[...q].sort((a, b) => (a.publish_at || '9') .localeCompare(b.publish_at || '9')).filter(i => !valid(i.publish_at) || new Date(i.publish_at) > now - 864e5).slice(0, 30).map(i => `
+      <a class="pz" ${i.video_id ? `href="https://youtube.com/shorts/${esc(i.video_id)}"` : ''}>${board(i.fen)}
+        <div class="t"><div>${esc(i.title)}</div>
+        <small>${esc(i.publish_at ? when(i.publish_at) : 'Not uploaded yet')}${i.rating ? ' · ★ ' + esc(i.rating) : ''}</small>${pill(i)}</div></a>`).join('')
+      || `<div class="empty"><svg style="width:46px;height:46px;color:var(--dim)"><use href="#knight"/></svg><br>The queue is empty.<br><small>Tomorrow's run at 6:00 AM IST fills it with 3 new puzzles.</small></div>`}</div>
+    <div class="card anim"><h2>Daily slots <em>IST</em></h2>
+      <div class="tl">${slots.map(sl => `<div class="slot"><div class="t">${sl.t}</div><div class="k">${sl.k === 'Daily' ? 'chess.com Daily' : 'Lichess puzzle'}</div></div>`).join('')}</div></div>
+    <div class="card anim"><h2>Run streak <em>last ${hist.length || 0}</em></h2>
+      ${hist.length ? `<div class="streak">${hist.map(h => `<i class="${h.ok ? 'ok' : 'bad'}" title="${esc(when(h.at))}"></i>`).join('')}</div>
+      <ul class="lines">${[...hist].reverse().slice(0, 5).map(h => `<li>${h.ok ? '✅' : '⚠️'} ${esc(when(h.at))} · ${(h.uploaded || []).length} scheduled</li>`).join('')}</ul>`
+      : '<div class="empty">No runs yet – the streak starts tomorrow.</div>'}</div>`;
+
+  // STATS
+  const rec = ch?.recent || [], pubd = rec.filter(v => v.privacy === 'public');
+  const chrono = [...pubd].reverse(), maxV = Math.max(1, ...pubd.map(v => v.views));
+  const best = pubd.reduce((a, v) => !a || v.views > a.views ? v : a, null);
+  const avg = pubd.length ? Math.round(pubd.reduce((a, v) => a + v.views, 0) / pubd.length) : null;
+  const likes = pubd.reduce((a, v) => a + (v.likes || 0), 0), views = pubd.reduce((a, v) => a + v.views, 0);
+  const tile = (ic, col, bg, val, lbl, fmt) => `<div class="tile"><div class="ic" style="color:${col};background:${bg}">${icon(ic)}</div><b ${val != null ? `data-count="${val}"${fmt ? ` data-fmt="${fmt}"` : ''}` : ''}>${val == null ? '–' : 0}</b><span>${lbl}</span></div>`;
+  $('stats').innerHTML = ch ? `
+    <div class="top anim"><h1>Live stats</h1><span class="chip">${esc(ago(s.generated_at))}</span></div>
+    <div class="grid2 anim">
+      ${tile('i-users', '#a6d97a', '#1b2a14', ch.subscribers, 'Subscribers')}
+      ${tile('i-eye', '#8ec0ff', '#162638', ch.views, 'Total views', 'c')}
+      ${tile('i-play', '#f6c977', '#33270f', avg, `Avg views · last ${pubd.length}`)}
+      <div class="tile"><div class="ic" style="color:#ff9b94;background:#3a1817">${icon('i-heart')}</div><b>${views ? (likes / views * 100).toFixed(1) + '%' : '–'}</b><span>Like rate</span></div>
+    </div>
+    <div class="card anim"><h2>Views, last ${chrono.length} Shorts</h2>
+      <div class="chart">${chrono.map((v, i) => `<div class="${v === best ? 'best' : ''}" style="height:${Math.max(2, v.views / maxV * 100)}%;animation-delay:${i * 18}ms"></div>`).join('')}</div>
+      <div class="axis"><span>older</span><span>newest</span></div></div>
+    ${best ? `<a class="card anim best-card" href="https://youtube.com/shorts/${esc(best.id)}"><div class="medal">${icon('i-trophy')}</div>
+      <div style="min-width:0"><small style="color:var(--gold);font-weight:700;letter-spacing:.06em">TOP RECENT SHORT</small>
+      <div style="font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(best.title)}</div>
+      <small style="color:var(--mut)">${n(best.views)} views · 👍 ${n(best.likes)} · 💬 ${n(best.comments)}</small></div></a>` : ''}
+    <div class="card anim"><h2>Latest videos</h2>${rec.map(v => `
+      <a class="vrow" href="https://youtube.com/shorts/${esc(v.id)}"><div class="t"><div>${esc(v.title)}</div>
+      <small>${esc(when(v.publish_at || v.published))} · 👍 ${n(v.likes)} · 💬 ${n(v.comments)}</small>
+      ${v.privacy === 'public' ? `<div class="bar"><i style="width:${Math.round(v.views / maxV * 100)}%"></i></div>` : ''}</div>
+      ${v.privacy === 'public' ? `<b>${compact(v.views)}</b>` : `<span class="pill wait">${esc(v.privacy)}</span>`}</a>`).join('')}</div>`
+    : '<div class="card empty">Live stats unavailable – check the to-dos on Today.</div>';
+
+  // INSIGHTS (snapshot)
+  const top = sn.top_shorts || [];
+  const hb = (rows, label, val, fmt = n, cls = '') => { const m = Math.max(1, ...rows.map(r => r[val])); return rows.map(r => `
+    <div class="hbar ${cls}"><span>${esc(r[label])}</span><div><i style="width:${Math.max(2, r[val] / m * 100)}%"></i></div><em>${fmt(r[val])}</em></div>`).join(''); };
+  const pod = (t, c) => t ? `<div class="${c}"><b>${compact(t.views)}</b><small>${esc(String(t.title).replace(/\s*\|.*$/, ''))}</small><div class="blk">${t.rank}</div></div>` : '<div></div>';
+  const g = goalCalc(s);
+  const goalHtml = g ? `
+    <div class="top anim"><h1>Goal: earn from YouTube</h1><span class="chip">${n(g.subs)} subs</span></div>
+    ${g.tiers.map((t, i) => `<div class="card anim"><div class="goalhead"><div class="medal" style="${i ? '' : 'background:linear-gradient(145deg,#c9f08e,#5f9433);color:#10200a'}">${icon(i ? 'i-trophy' : 'i-heart')}</div>
+      <div><div class="tiertag" style="${i ? '' : 'color:var(--acc2)'}">TIER ${i + 1}</div><b>${esc(t.name)}</b><br><small style="color:var(--mut)">${esc(t.what)}</small></div></div>
+      ${progBars(g, t)}<p class="hint">Or ${n(t.watch_hours_12m)} watch hours in 12 months from long videos (check YouTube Studio → Earn).</p></div>`).join('')}
+    <div class="card anim"><h2>${icon('i-stats')} Pace</h2>
+      <div class="pace"><div><b>${g.perDay == null ? '–' : compact(Math.round(g.perDay))}</b><span>views / day</span></div>
+      <div><b>${g.G.d7.subs >= 0 ? '+' : ''}${n(g.G.d7.subs)}</b><span>subs, 7 days</span></div>
+      <div><b>${compact(Math.round(g.tier.shorts_views_90d / 90))}</b><span>needed / day</span></div></div>
+      <p class="hint">${g.perDay == null ? 'Daily pace shows after a day of tracking.' : g.perDay >= g.tier.shorts_views_90d / 90 ? '🔥 You are on pace for ' + esc(g.tier.name) + '.' : 'You need ' + Math.ceil(g.tier.shorts_views_90d / 90 / Math.max(1, g.perDay)) + '× the current views per day. More hits like your top formats are the fastest way there.'}</p></div>
+    <div class="card anim"><h2>${icon('i-check')} Growth plan</h2>${(g.G.plan || []).map(p => `<div class="check ${p.done ? 'done' : ''}"><i>${p.done ? icon('i-check') : ''}</i><span>${esc(p.text)}</span></div>`).join('')}</div>
+    ${g.G.targets.note ? `<div class="banner anim">${esc(g.G.targets.note)}</div>` : ''}` : '';
+  $('snap').innerHTML = goalHtml + `
+    <div class="top anim" style="margin-top:10px"><h1>What works on your channel</h1><span class="chip">Snapshot · 9 Dec</span></div>
+    <div class="grid2 anim">
+      ${tile('i-play', '#a6d97a', '#1b2a14', K.shorts, 'Shorts analysed')}
+      ${tile('i-eye', '#8ec0ff', '#162638', K.shorts_views, 'Shorts views', 'c')}
+      ${tile('i-stats', '#f6c977', '#33270f', K.avg_views, 'Average views')}
+      ${tile('i-trophy', '#ffd76a', '#3a3110', K.shorts_5k_plus, 'Shorts over 5K')}
+    </div>
+    ${top.length ? `<div class="card anim"><h2>Hall of fame</h2><div class="podium">${pod(top[1], 'p2')}${pod(top[0], 'p1')}${pod(top[2], 'p3')}</div>
+      <ul class="lines">${top.slice(3, 10).map(t => `<li><b style="color:var(--mut);margin-right:8px">${esc(t.rank)}</b>${esc(t.title)} <span style="float:right;font-weight:700">${compact(t.views)}</span></li>`).join('')}</ul></div>` : ''}
+    <div class="card anim"><h2>Average views by format</h2>${hb(sn.by_format || [], 'format', 'avg_views', compact, 'stack')}</div>
+    <div class="card anim"><h2>How Shorts perform</h2>${hb(sn.buckets || [], 'range', 'shorts')}</div>
+    <div class="card anim"><h2>Uploads by month</h2>${hb(sn.by_month || [], 'month', 'uploads')}</div>
+    <div class="card anim"><h2>Never uploaded <em>${(sn.backlog || []).length}</em></h2>${(sn.backlog || []).map(b => `
+      <div class="vrow"><div class="t"><div>${esc(b.video)}</div><small>${esc(b.location)}</small></div><span class="pill ${b.confidence === 'Confirmed' ? 'wait' : ''}">${esc(b.confidence)}</span></div>`).join('')}</div>`;
+
+  document.querySelectorAll('.sec').forEach(countUp);
+  if (firstPaint) requestAnimationFrame(() => requestAnimationFrame(() => document.querySelectorAll('.fgc').forEach(c => c.style.strokeDashoffset = c.dataset.off)));
+  firstPaint = false;
+  tick();
+}
+
+/* in-app updates */
+const APP = window.ChessQuestApp || null;
+let upd = {latest: 0, state: '', arg: null};
+function updHtml() {
+  if (!APP || !(upd.latest > APP.version())) return '';
+  const st = upd.state, a = upd.arg;
+  const msg = st === 'download' ? `Downloading… ${a >= 0 ? a + '%' : ''}`
+    : st === 'installing' ? 'Installing…'
+    : st === 'confirm' ? 'Tap Update on the Android screen to finish.'
+    : st === 'permission' ? 'Allow “Install unknown apps” for Chess Quest, come back, then tap Update again.'
+    : st === 'error' ? 'Update failed: ' + esc(a) + '. Try again.'
+    : `Version ${upd.latest} is ready (you have ${APP.version()}).`;
+  const busy = st === 'download' || st === 'installing';
+  return `<div class="upd"><div class="ti">${icon('i-refresh')}</div><div class="t"><b>App update</b>${msg}
+    ${st === 'download' ? `<div class="bar"><i style="width:${Math.max(3, a)}%"></i></div>` : ''}</div>
+    <button onclick="upd.state='download';upd.arg=0;paintUpd();APP.update()" ${busy ? 'disabled' : ''}>Update</button></div>`;
+}
+function paintUpd() { const el = $('upd'); if (el) el.innerHTML = updHtml(); }
+window.onUpdateState = (state, arg) => { upd.state = state; upd.arg = arg; paintUpd(); };
+async function checkUpdate() {
+  if (!APP) return;
+  try { const r = await fetch('https://chesspuzzles501-ai.github.io/app/version.json?t=' + Date.now(), {cache: 'no-store'});
+    upd.latest = (await r.json()).version || 0; paintUpd(); } catch (_) {}
+}
+
+/* live countdown */
+function tick() {
+  const el = $('clock'); if (!el) return;
+  let d = Math.max(0, +el.dataset.t - Date.now()) / 1000;
+  const h = Math.floor(d / 3600), m = Math.floor(d % 3600 / 60), sec = Math.floor(d % 60);
+  el.innerHTML = d <= 0 ? 'Due now' : `${h}<small>h</small>${pad(m)}<small>m</small>${pad(sec)}<small>s</small>`;
+}
+setInterval(tick, 1000);
+
+/* pull to refresh */
+let y0 = null, pulled = 0;
+addEventListener('touchstart', e => { y0 = scrollY <= 0 ? e.touches[0].clientY : null; }, {passive: true});
+addEventListener('touchmove', e => { if (y0 == null) return; pulled = Math.max(0, Math.min(120, e.touches[0].clientY - y0));
+  $('ptr').style.transition = 'none'; $('ptr').style.transform = `translateY(${pulled - 70}px) rotate(${pulled * 3}deg)`; }, {passive: true});
+addEventListener('touchend', () => { if (y0 == null) return; $('ptr').style.transition = '';
+  if (pulled > 75) { $('ptr').classList.add('go'); $('ptr').style.transform = 'translateY(10px)'; refresh(); } else $('ptr').style.transform = '';
+  y0 = null; pulled = 0; });
+
+/* start */
+try { const c = JSON.parse(localStorage.getItem('status')); if (c) render(c, false); } catch (_) {}
+if (!current) $('today').innerHTML = '<div class="sk" style="height:60px"></div><div class="sk" style="height:230px"></div><div class="sk"></div><div class="sk"></div>';
+refresh();
+checkUpdate();
+setInterval(refresh, 5 * 60 * 1000);
+setInterval(checkUpdate, 30 * 60 * 1000);
+</script>
+</body>
+</html>
