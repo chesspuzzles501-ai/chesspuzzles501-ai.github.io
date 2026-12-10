@@ -1,12 +1,36 @@
 {
- "generated_at": "2026-12-09T21:33:45+00:00",
+ "generated_at": "2026-12-10T04:14:03+00:00",
  "last_run": {
-  "at": "test",
-  "made": [],
-  "uploaded": [],
+  "at": "2026-12-10T04:13:09+00:00",
+  "made": [
+   "No Escape | Puzzle 169 | Chess Quest",
+   "Pure Magic | Puzzle 170 | Chess Quest",
+   "End It Now | Daily Puzzle 09-12-2026 | Chess Quest"
+  ],
+  "uploaded": [
+   "No Escape | Puzzle 169 | Chess Quest → 2026-12-10T19:30:00+05:30",
+   "Pure Magic | Puzzle 170 | Chess Quest → 2026-12-11T10:00:00+05:30",
+   "End It Now | Daily Puzzle 09-12-2026 | Chess Quest → 2026-12-10T15:00:00+05:30"
+  ],
   "errors": []
  },
- "history": [],
+ "history": [
+  {
+   "at": "2026-12-10T04:13:09+00:00",
+   "ok": true,
+   "made": [
+    "No Escape | Puzzle 169 | Chess Quest",
+    "Pure Magic | Puzzle 170 | Chess Quest",
+    "End It Now | Daily Puzzle 09-12-2026 | Chess Quest"
+   ],
+   "uploaded": [
+    "No Escape | Puzzle 169 | Chess Quest → 2026-12-10T19:30:00+05:30",
+    "Pure Magic | Puzzle 170 | Chess Quest → 2026-12-11T10:00:00+05:30",
+    "End It Now | Daily Puzzle 09-12-2026 | Chess Quest → 2026-12-10T15:00:00+05:30"
+   ],
+   "errors": []
+  }
+ ],
  "todos": [
   {
    "level": "info",
@@ -14,7 +38,32 @@
    "link": "https://studio.youtube.com/"
   }
  ],
- "queue": [],
+ "queue": [
+  {
+   "kind": "puzzle",
+   "title": "No Escape | Puzzle 169 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-10T19:30:00+05:30",
+   "video_id": "o4C13yXJV5c",
+   "created": "2026-12-10T04:13:24.840431+00:00"
+  },
+  {
+   "kind": "puzzle",
+   "title": "Pure Magic | Puzzle 170 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-11T10:00:00+05:30",
+   "video_id": "21GdNJMue30",
+   "created": "2026-12-10T04:13:38.429307+00:00"
+  },
+  {
+   "kind": "daily",
+   "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-10T15:00:00+05:30",
+   "video_id": "UhMBsiZdmB4",
+   "created": "2026-12-10T04:13:56.038589+00:00"
+  }
+ ],
  "channel": {
   "title": "Chess Quest",
   "subscribers": 386,
@@ -589,7 +638,7 @@
    }
   ]
  },
- "next_puzzle_number": null,
+ "next_puzzle_number": 171,
  "schedule": {
   "regular": [
    "10:00",
