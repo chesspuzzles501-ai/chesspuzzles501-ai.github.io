@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T04:42:59+00:00",
+ "generated_at": "2026-12-10T10:24:00+00:00",
  "last_run": {
   "at": "2026-12-10T04:40:21+00:00",
   "made": [
@@ -276,8 +276,68 @@
   "title": "Chess Quest",
   "subscribers": 386,
   "views": 504353,
-  "videos": 250,
+  "videos": 251,
   "recent": [
+   {
+    "id": "UhMBsiZdmB4",
+    "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
+    "published": "2026-12-10T09:30:27Z",
+    "views": 47,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "nCWcHyOJqIc",
+    "title": "Masterplan | Puzzle 182 | Chess Quest",
+    "published": "2026-12-10T04:42:56Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-17T04:30:00Z"
+   },
+   {
+    "id": "gUePpkJcZPc",
+    "title": "Nowhere to Run | Puzzle 181 | Chess Quest",
+    "published": "2026-12-10T04:42:55Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-16T14:00:00Z"
+   },
+   {
+    "id": "_ica4SA9YsA",
+    "title": "Hidden Gem | Puzzle 180 | Chess Quest",
+    "published": "2026-12-10T04:42:53Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-16T04:30:00Z"
+   },
+   {
+    "id": "aNUl5_2fKR8",
+    "title": "Blink and Win | Puzzle 179 | Chess Quest",
+    "published": "2026-12-10T04:42:51Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-15T14:00:00Z"
+   },
+   {
+    "id": "0bL-spY1cSI",
+    "title": "Outsmart Them | Puzzle 178 | Chess Quest",
+    "published": "2026-12-10T04:42:49Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-15T04:30:00Z"
+   },
    {
     "id": "IWn0rlIgQ74",
     "title": "The Long Road | Puzzle 177 | Chess Quest",
@@ -347,16 +407,6 @@
     "comments": 0,
     "privacy": "private",
     "publish_at": "2026-12-11T14:00:00Z"
-   },
-   {
-    "id": "UhMBsiZdmB4",
-    "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
-    "published": "2026-12-10T04:14:01Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "privacy": "private",
-    "publish_at": "2026-12-10T09:30:00Z"
    },
    {
     "id": "21GdNJMue30",
@@ -527,86 +577,36 @@
     "comments": 2,
     "privacy": "public",
     "publish_at": null
-   },
-   {
-    "id": "_lvzMB1vhEM",
-    "title": "Ding's Showstopper | Daily Puzzle 27-04-2023 | Chess Quest",
-    "published": "2023-04-27T17:00:15Z",
-    "views": 95,
-    "likes": 1,
-    "comments": 0,
-    "privacy": "public",
-    "publish_at": null
-   },
-   {
-    "id": "UM27TOdcV3U",
-    "title": "Oops | Puzzle 151 | Chess Quest",
-    "published": "2023-04-27T13:00:22Z",
-    "views": 1351,
-    "likes": 22,
-    "comments": 0,
-    "privacy": "public",
-    "publish_at": null
-   },
-   {
-    "id": "YqHTt_HcFdM",
-    "title": "Nowhere to Run | Puzzle 150 | Chess Quest",
-    "published": "2023-04-27T09:00:21Z",
-    "views": 2066,
-    "likes": 48,
-    "comments": 0,
-    "privacy": "public",
-    "publish_at": null
-   },
-   {
-    "id": "jSkZ72los9U",
-    "title": "Mate in 5 with Nepo | Daily Puzzle 26-04-2023 | Chess Quest",
-    "published": "2023-04-27T07:00:23Z",
-    "views": 1298,
-    "likes": 26,
-    "comments": 0,
-    "privacy": "public",
-    "publish_at": null
-   },
-   {
-    "id": "tpMRdwTqZ3o",
-    "title": "Forcing Moves | Puzzle 149 | Chess Quest",
-    "published": "2023-04-26T15:00:50Z",
-    "views": 1242,
-    "likes": 19,
-    "comments": 0,
-    "privacy": "public",
-    "publish_at": null
    }
   ]
  },
  "goal": {
   "now": {
-   "t": "2026-12-10T04:42+00:00",
+   "t": "2026-12-10T10:24+00:00",
    "subs": 386,
    "views": 504353,
-   "videos": 250
+   "videos": 251
   },
-  "tracked_days": 0.7,
+  "tracked_days": 0.94,
   "d1": {
    "views": 20,
    "subs": 1,
-   "days": 0.7
+   "days": 0.94
   },
   "d7": {
    "views": 20,
    "subs": 1,
-   "days": 0.7
+   "days": 0.94
   },
   "d28": {
    "views": 20,
    "subs": 1,
-   "days": 0.7
+   "days": 0.94
   },
   "d90": {
    "views": 20,
    "subs": 1,
-   "days": 0.7
+   "days": 0.94
   },
   "series": [
    {
