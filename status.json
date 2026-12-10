@@ -1,39 +1,28 @@
 {
- "generated_at": "2026-12-10T10:24:00+00:00",
+ "generated_at": "2026-12-10T13:24:48+00:00",
  "last_run": {
-  "at": "2026-12-10T04:40:21+00:00",
+  "at": "2026-12-10T13:23:35+00:00",
   "made": [
-   "The Final Blow | Puzzle 171 | Chess Quest",
-   "Ice Cold Endgame | Puzzle 172 | Chess Quest",
-   "Plan the Attack | Puzzle 173 | Chess Quest",
-   "Can You See It? | Puzzle 174 | Chess Quest",
-   "Precision Needed | Puzzle 175 | Chess Quest",
-   "Strike Now | Puzzle 176 | Chess Quest",
-   "The Long Road | Puzzle 177 | Chess Quest",
-   "Outsmart Them | Puzzle 178 | Chess Quest",
-   "Blink and Win | Puzzle 179 | Chess Quest",
-   "Hidden Gem | Puzzle 180 | Chess Quest",
-   "Nowhere to Run | Puzzle 181 | Chess Quest",
-   "Masterplan | Puzzle 182 | Chess Quest"
+   "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest"
   ],
   "uploaded": [
-   "The Final Blow | Puzzle 171 | Chess Quest → 2026-12-11T19:30:00+05:30",
-   "Ice Cold Endgame | Puzzle 172 | Chess Quest → 2026-12-12T10:00:00+05:30",
-   "Plan the Attack | Puzzle 173 | Chess Quest → 2026-12-12T19:30:00+05:30",
-   "Can You See It? | Puzzle 174 | Chess Quest → 2026-12-13T10:00:00+05:30",
-   "Precision Needed | Puzzle 175 | Chess Quest → 2026-12-13T19:30:00+05:30",
-   "Strike Now | Puzzle 176 | Chess Quest → 2026-12-14T10:00:00+05:30",
-   "The Long Road | Puzzle 177 | Chess Quest → 2026-12-14T19:30:00+05:30",
-   "Outsmart Them | Puzzle 178 | Chess Quest → 2026-12-15T10:00:00+05:30",
-   "Blink and Win | Puzzle 179 | Chess Quest → 2026-12-15T19:30:00+05:30",
-   "Hidden Gem | Puzzle 180 | Chess Quest → 2026-12-16T10:00:00+05:30",
-   "Nowhere to Run | Puzzle 181 | Chess Quest → 2026-12-16T19:30:00+05:30",
-   "Masterplan | Puzzle 182 | Chess Quest → 2026-12-17T10:00:00+05:30"
+   "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest → 2026-12-11T15:00:00+05:30"
   ],
   "errors": [],
-  "runway_days": 7.0
+  "runway_days": 6.6
  },
  "history": [
+  {
+   "at": "2026-12-10T13:23:35+00:00",
+   "ok": true,
+   "made": [
+    "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest"
+   ],
+   "uploaded": [
+    "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest → 2026-12-11T15:00:00+05:30"
+   ],
+   "errors": []
+  },
   {
    "at": "2026-12-10T04:40:21+00:00",
    "ok": true,
@@ -270,6 +259,18 @@
    "hook": "Masterplan",
    "fen": "5Q2/2p1n3/2pkP3/8/N1KPb3/1P4r1/P2b4/8 w - - 0 1",
    "rating": 1445
+  },
+  {
+   "kind": "daily",
+   "title": "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-11T15:00:00+05:30",
+   "video_id": "7EL3tBY7rDI",
+   "created": "2026-12-10T13:23:54.673328+00:00",
+   "number": null,
+   "hook": "Gotcha!",
+   "fen": "1r3rk1/5pb1/bq1p2p1/n1pP2Np/4QP1P/1P4P1/P5B1/1R1NR1K1 b - - 0 1",
+   "rating": null
   }
  ],
  "channel": {
@@ -279,12 +280,22 @@
   "videos": 251,
   "recent": [
    {
+    "id": "7EL3tBY7rDI",
+    "title": "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest",
+    "published": "2026-12-10T13:23:55Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-11T09:30:00Z"
+   },
+   {
     "id": "UhMBsiZdmB4",
     "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
     "published": "2026-12-10T09:30:27Z",
-    "views": 47,
-    "likes": 0,
-    "comments": 0,
+    "views": 1197,
+    "likes": 7,
+    "comments": 2,
     "privacy": "public",
     "publish_at": null
    },
@@ -567,52 +578,47 @@
     "comments": 0,
     "privacy": "public",
     "publish_at": null
-   },
-   {
-    "id": "u814CpV4s0k",
-    "title": "Take my Queen | Puzzle 152 | Chess Quest",
-    "published": "2023-04-28T06:00:14Z",
-    "views": 1485,
-    "likes": 39,
-    "comments": 2,
-    "privacy": "public",
-    "publish_at": null
    }
   ]
  },
  "goal": {
   "now": {
-   "t": "2026-12-10T10:24+00:00",
+   "t": "2026-12-10T13:24+00:00",
    "subs": 386,
    "views": 504353,
    "videos": 251
   },
-  "tracked_days": 0.94,
+  "tracked_days": 1.06,
   "d1": {
    "views": 20,
-   "subs": 1,
-   "days": 0.94
+   "subs": 0,
+   "days": 0.66
   },
   "d7": {
    "views": 20,
    "subs": 1,
-   "days": 0.94
+   "days": 1.06
   },
   "d28": {
    "views": 20,
    "subs": 1,
-   "days": 0.94
+   "days": 1.06
   },
   "d90": {
    "views": 20,
    "subs": 1,
-   "days": 0.94
+   "days": 1.06
   },
   "series": [
    {
     "t": "2026-12-09",
     "subs": 385,
     "views": 504333
+   },
+   {
+    "t": "2026-12-10",
+    "subs": 386,
+    "views": 504353
    }
   ],
   "targets": {
