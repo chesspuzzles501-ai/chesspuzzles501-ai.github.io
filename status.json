@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:57:01+00:00",
+ "generated_at": "2026-12-11T21:33:55+00:00",
  "last_run": {
   "at": "2026-12-11T02:16:31+00:00",
   "made": [
@@ -298,16 +298,16 @@
  ],
  "channel": {
   "title": "Chess Quest",
-  "subscribers": 387,
-  "views": 508019,
-  "videos": 255,
+  "subscribers": 388,
+  "views": 509867,
+  "videos": 254,
   "recent": [
    {
     "id": "IOhxFeA1pR8",
     "title": "The Final Blow | Puzzle 171 | Chess Quest",
     "published": "2026-12-11T14:00:26Z",
-    "views": 797,
-    "likes": 4,
+    "views": 1555,
+    "likes": 5,
     "comments": 0,
     "privacy": "public",
     "publish_at": null
@@ -316,8 +316,8 @@
     "id": "7EL3tBY7rDI",
     "title": "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest",
     "published": "2026-12-11T09:30:34Z",
-    "views": 1474,
-    "likes": 6,
+    "views": 1505,
+    "likes": 7,
     "comments": 1,
     "privacy": "public",
     "publish_at": null
@@ -326,7 +326,7 @@
     "id": "21GdNJMue30",
     "title": "Pure Magic | Puzzle 170 | Chess Quest",
     "published": "2026-12-11T04:30:25Z",
-    "views": 1763,
+    "views": 1780,
     "likes": 6,
     "comments": 1,
     "privacy": "public",
@@ -346,7 +346,7 @@
     "id": "o4C13yXJV5c",
     "title": "No Escape | Puzzle 169 | Chess Quest",
     "published": "2026-12-10T14:00:17Z",
-    "views": 1848,
+    "views": 1863,
     "likes": 10,
     "comments": 0,
     "privacy": "public",
@@ -356,7 +356,7 @@
     "id": "UhMBsiZdmB4",
     "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
     "published": "2026-12-10T09:30:27Z",
-    "views": 1964,
+    "views": 1991,
     "likes": 7,
     "comments": 2,
     "privacy": "public",
@@ -496,7 +496,7 @@
     "id": "XCiVTBXO28Q",
     "title": "YOUNGEST WORLD CHAMPION!!!!",
     "published": "2024-12-12T13:56:43Z",
-    "views": 5065,
+    "views": 5066,
     "likes": 56,
     "comments": 4,
     "privacy": "public",
@@ -606,31 +606,31 @@
  },
  "goal": {
   "now": {
-   "t": "2026-12-11T15:57+00:00",
-   "subs": 387,
-   "views": 508019,
-   "videos": 255
+   "t": "2026-12-11T21:33+00:00",
+   "subs": 388,
+   "views": 509867,
+   "videos": 254
   },
-  "tracked_days": 2.17,
+  "tracked_days": 2.4,
   "d1": {
-   "views": 3666,
-   "subs": 1,
+   "views": 5514,
+   "subs": 2,
    "days": 0.99
   },
   "d7": {
-   "views": 3686,
-   "subs": 2,
-   "days": 2.17
+   "views": 5534,
+   "subs": 3,
+   "days": 2.4
   },
   "d28": {
-   "views": 3686,
-   "subs": 2,
-   "days": 2.17
+   "views": 5534,
+   "subs": 3,
+   "days": 2.4
   },
   "d90": {
-   "views": 3686,
-   "subs": 2,
-   "days": 2.17
+   "views": 5534,
+   "subs": 3,
+   "days": 2.4
   },
   "series": [
    {
