@@ -1,17 +1,28 @@
 {
- "generated_at": "2026-12-10T21:45:04+00:00",
+ "generated_at": "2026-12-11T02:16:55+00:00",
  "last_run": {
-  "at": "2026-12-10T13:23:35+00:00",
+  "at": "2026-12-11T02:16:31+00:00",
   "made": [
-   "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest"
+   "No Fear | Puzzle 183 | Chess Quest"
   ],
   "uploaded": [
-   "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest → 2026-12-11T15:00:00+05:30"
+   "No Fear | Puzzle 183 | Chess Quest → 2026-12-17T19:30:00+05:30"
   ],
   "errors": [],
-  "runway_days": 6.6
+  "runway_days": 6.5
  },
  "history": [
+  {
+   "at": "2026-12-11T02:16:31+00:00",
+   "ok": true,
+   "made": [
+    "No Fear | Puzzle 183 | Chess Quest"
+   ],
+   "uploaded": [
+    "No Fear | Puzzle 183 | Chess Quest → 2026-12-17T19:30:00+05:30"
+   ],
+   "errors": []
+  },
   {
    "at": "2026-12-10T13:23:35+00:00",
    "ok": true,
@@ -271,6 +282,18 @@
    "hook": "Gotcha!",
    "fen": "1r3rk1/5pb1/bq1p2p1/n1pP2Np/4QP1P/1P4P1/P5B1/1R1NR1K1 b - - 0 1",
    "rating": null
+  },
+  {
+   "kind": "puzzle",
+   "title": "No Fear | Puzzle 183 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-17T19:30:00+05:30",
+   "video_id": "cL4AACUp0OM",
+   "created": "2026-12-11T02:16:46.858344+00:00",
+   "number": 183,
+   "hook": "No Fear",
+   "fen": "r4k1r/ppp5/1b2RpQ1/8/8/2N5/PP3qPP/R6K b - - 1 1",
+   "rating": 1298
   }
  ],
  "channel": {
@@ -283,7 +306,7 @@
     "id": "o4C13yXJV5c",
     "title": "No Escape | Puzzle 169 | Chess Quest",
     "published": "2026-12-10T14:00:17Z",
-    "views": 1609,
+    "views": 1741,
     "likes": 9,
     "comments": 0,
     "privacy": "public",
@@ -303,7 +326,7 @@
     "id": "UhMBsiZdmB4",
     "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
     "published": "2026-12-10T09:30:27Z",
-    "views": 1868,
+    "views": 1926,
     "likes": 6,
     "comments": 2,
     "privacy": "public",
@@ -463,7 +486,7 @@
     "id": "XCiVTBXO28Q",
     "title": "YOUNGEST WORLD CHAMPION!!!!",
     "published": "2024-12-12T13:56:43Z",
-    "views": 5059,
+    "views": 5061,
     "likes": 56,
     "comments": 4,
     "privacy": "public",
@@ -583,31 +606,31 @@
  },
  "goal": {
   "now": {
-   "t": "2026-12-10T21:45+00:00",
+   "t": "2026-12-11T02:16+00:00",
    "subs": 386,
    "views": 504353,
    "videos": 252
   },
-  "tracked_days": 1.41,
+  "tracked_days": 1.6,
   "d1": {
    "views": 0,
    "subs": 0,
-   "days": 0.71
+   "days": 0.9
   },
   "d7": {
    "views": 20,
    "subs": 1,
-   "days": 1.41
+   "days": 1.6
   },
   "d28": {
    "views": 20,
    "subs": 1,
-   "days": 1.41
+   "days": 1.6
   },
   "d90": {
    "views": 20,
    "subs": 1,
-   "days": 1.41
+   "days": 1.6
   },
   "series": [
    {
@@ -942,7 +965,7 @@
    }
   ]
  },
- "next_puzzle_number": 183,
+ "next_puzzle_number": 184,
  "schedule": {
   "regular": [
    "10:00",
