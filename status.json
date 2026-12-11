@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T02:16:55+00:00",
+ "generated_at": "2026-12-11T10:11:21+00:00",
  "last_run": {
   "at": "2026-12-11T02:16:31+00:00",
   "made": [
@@ -298,36 +298,56 @@
  ],
  "channel": {
   "title": "Chess Quest",
-  "subscribers": 386,
-  "views": 504353,
-  "videos": 252,
+  "subscribers": 387,
+  "views": 508019,
+  "videos": 254,
   "recent": [
+   {
+    "id": "7EL3tBY7rDI",
+    "title": "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest",
+    "published": "2026-12-11T09:30:34Z",
+    "views": 37,
+    "likes": 1,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "21GdNJMue30",
+    "title": "Pure Magic | Puzzle 170 | Chess Quest",
+    "published": "2026-12-11T04:30:25Z",
+    "views": 1697,
+    "likes": 5,
+    "comments": 1,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "cL4AACUp0OM",
+    "title": "No Fear | Puzzle 183 | Chess Quest",
+    "published": "2026-12-11T02:16:48Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-17T14:00:00Z"
+   },
    {
     "id": "o4C13yXJV5c",
     "title": "No Escape | Puzzle 169 | Chess Quest",
     "published": "2026-12-10T14:00:17Z",
-    "views": 1741,
+    "views": 1821,
     "likes": 9,
     "comments": 0,
     "privacy": "public",
     "publish_at": null
    },
    {
-    "id": "7EL3tBY7rDI",
-    "title": "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest",
-    "published": "2026-12-10T13:23:55Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "privacy": "private",
-    "publish_at": "2026-12-11T09:30:00Z"
-   },
-   {
     "id": "UhMBsiZdmB4",
     "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
     "published": "2026-12-10T09:30:27Z",
-    "views": 1926,
-    "likes": 6,
+    "views": 1956,
+    "likes": 7,
     "comments": 2,
     "privacy": "public",
     "publish_at": null
@@ -453,16 +473,6 @@
     "publish_at": "2026-12-11T14:00:00Z"
    },
    {
-    "id": "21GdNJMue30",
-    "title": "Pure Magic | Puzzle 170 | Chess Quest",
-    "published": "2026-12-10T04:13:59Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "privacy": "private",
-    "publish_at": "2026-12-11T04:30:00Z"
-   },
-   {
     "id": "SGiXTfNhS8c",
     "title": "Brilliancy!! | Puzzle 164 | Chess Quest",
     "published": "2024-12-16T01:00:17Z",
@@ -486,7 +496,7 @@
     "id": "XCiVTBXO28Q",
     "title": "YOUNGEST WORLD CHAMPION!!!!",
     "published": "2024-12-12T13:56:43Z",
-    "views": 5061,
+    "views": 5065,
     "likes": 56,
     "comments": 4,
     "privacy": "public",
@@ -591,46 +601,36 @@
     "comments": 0,
     "privacy": "public",
     "publish_at": null
-   },
-   {
-    "id": "ixYfCgknySk",
-    "title": "King far Away | Puzzle 153 | Chess Quest",
-    "published": "2023-04-28T10:00:36Z",
-    "views": 1393,
-    "likes": 18,
-    "comments": 0,
-    "privacy": "public",
-    "publish_at": null
    }
   ]
  },
  "goal": {
   "now": {
-   "t": "2026-12-11T02:16+00:00",
-   "subs": 386,
-   "views": 504353,
-   "videos": 252
+   "t": "2026-12-11T10:11+00:00",
+   "subs": 387,
+   "views": 508019,
+   "videos": 254
   },
-  "tracked_days": 1.6,
+  "tracked_days": 1.93,
   "d1": {
-   "views": 0,
-   "subs": 0,
-   "days": 0.9
+   "views": 3666,
+   "subs": 1,
+   "days": 0.99
   },
   "d7": {
-   "views": 20,
-   "subs": 1,
-   "days": 1.6
+   "views": 3686,
+   "subs": 2,
+   "days": 1.93
   },
   "d28": {
-   "views": 20,
-   "subs": 1,
-   "days": 1.6
+   "views": 3686,
+   "subs": 2,
+   "days": 1.93
   },
   "d90": {
-   "views": 20,
-   "subs": 1,
-   "days": 1.6
+   "views": 3686,
+   "subs": 2,
+   "days": 1.93
   },
   "series": [
    {
@@ -642,6 +642,11 @@
     "t": "2026-12-10",
     "subs": 386,
     "views": 504353
+   },
+   {
+    "t": "2026-12-11",
+    "subs": 387,
+    "views": 508019
    }
   ],
   "targets": {
