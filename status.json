@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T10:11:21+00:00",
+ "generated_at": "2026-12-11T15:57:01+00:00",
  "last_run": {
   "at": "2026-12-11T02:16:31+00:00",
   "made": [
@@ -300,15 +300,25 @@
   "title": "Chess Quest",
   "subscribers": 387,
   "views": 508019,
-  "videos": 254,
+  "videos": 255,
   "recent": [
+   {
+    "id": "IOhxFeA1pR8",
+    "title": "The Final Blow | Puzzle 171 | Chess Quest",
+    "published": "2026-12-11T14:00:26Z",
+    "views": 797,
+    "likes": 4,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
    {
     "id": "7EL3tBY7rDI",
     "title": "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest",
     "published": "2026-12-11T09:30:34Z",
-    "views": 37,
-    "likes": 1,
-    "comments": 0,
+    "views": 1474,
+    "likes": 6,
+    "comments": 1,
     "privacy": "public",
     "publish_at": null
    },
@@ -316,8 +326,8 @@
     "id": "21GdNJMue30",
     "title": "Pure Magic | Puzzle 170 | Chess Quest",
     "published": "2026-12-11T04:30:25Z",
-    "views": 1697,
-    "likes": 5,
+    "views": 1763,
+    "likes": 6,
     "comments": 1,
     "privacy": "public",
     "publish_at": null
@@ -336,8 +346,8 @@
     "id": "o4C13yXJV5c",
     "title": "No Escape | Puzzle 169 | Chess Quest",
     "published": "2026-12-10T14:00:17Z",
-    "views": 1821,
-    "likes": 9,
+    "views": 1848,
+    "likes": 10,
     "comments": 0,
     "privacy": "public",
     "publish_at": null
@@ -346,7 +356,7 @@
     "id": "UhMBsiZdmB4",
     "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
     "published": "2026-12-10T09:30:27Z",
-    "views": 1956,
+    "views": 1964,
     "likes": 7,
     "comments": 2,
     "privacy": "public",
@@ -461,16 +471,6 @@
     "comments": 0,
     "privacy": "private",
     "publish_at": "2026-12-12T04:30:00Z"
-   },
-   {
-    "id": "IOhxFeA1pR8",
-    "title": "The Final Blow | Puzzle 171 | Chess Quest",
-    "published": "2026-12-10T04:42:37Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "privacy": "private",
-    "publish_at": "2026-12-11T14:00:00Z"
    },
    {
     "id": "SGiXTfNhS8c",
@@ -606,12 +606,12 @@
  },
  "goal": {
   "now": {
-   "t": "2026-12-11T10:11+00:00",
+   "t": "2026-12-11T15:57+00:00",
    "subs": 387,
    "views": 508019,
-   "videos": 254
+   "videos": 255
   },
-  "tracked_days": 1.93,
+  "tracked_days": 2.17,
   "d1": {
    "views": 3666,
    "subs": 1,
@@ -620,17 +620,17 @@
   "d7": {
    "views": 3686,
    "subs": 2,
-   "days": 1.93
+   "days": 2.17
   },
   "d28": {
    "views": 3686,
    "subs": 2,
-   "days": 1.93
+   "days": 2.17
   },
   "d90": {
    "views": 3686,
    "subs": 2,
-   "days": 1.93
+   "days": 2.17
   },
   "series": [
    {
