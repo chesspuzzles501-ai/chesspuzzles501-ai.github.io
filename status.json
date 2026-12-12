@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:51:25+00:00",
+ "generated_at": "2026-12-12T15:33:37+00:00",
  "last_run": {
   "at": "2026-12-12T02:16:19+00:00",
   "made": [
@@ -353,17 +353,27 @@
  ],
  "channel": {
   "title": "Chess Quest",
-  "subscribers": 388,
+  "subscribers": 390,
   "views": 513077,
-  "videos": 256,
+  "videos": 257,
   "recent": [
+   {
+    "id": "Y1rpManVMV0",
+    "title": "Plan the Attack | Puzzle 173 | Chess Quest",
+    "published": "2026-12-12T14:00:25Z",
+    "views": 985,
+    "likes": 7,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
    {
     "id": "J1JUi24rWrA",
     "title": "Deep Calculation | Daily Puzzle 11-12-2026 | Chess Quest",
     "published": "2026-12-12T09:30:16Z",
-    "views": 147,
-    "likes": 1,
-    "comments": 0,
+    "views": 1430,
+    "likes": 6,
+    "comments": 1,
     "privacy": "public",
     "publish_at": null
    },
@@ -371,8 +381,8 @@
     "id": "Y5wbCmV_ijE",
     "title": "Ice Cold Endgame | Puzzle 172 | Chess Quest",
     "published": "2026-12-12T04:30:26Z",
-    "views": 1589,
-    "likes": 4,
+    "views": 1689,
+    "likes": 5,
     "comments": 0,
     "privacy": "public",
     "publish_at": null
@@ -401,7 +411,7 @@
     "id": "IOhxFeA1pR8",
     "title": "The Final Blow | Puzzle 171 | Chess Quest",
     "published": "2026-12-11T14:00:26Z",
-    "views": 1626,
+    "views": 1639,
     "likes": 5,
     "comments": 0,
     "privacy": "public",
@@ -411,7 +421,7 @@
     "id": "7EL3tBY7rDI",
     "title": "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest",
     "published": "2026-12-11T09:30:34Z",
-    "views": 1556,
+    "views": 1569,
     "likes": 7,
     "comments": 1,
     "privacy": "public",
@@ -421,7 +431,7 @@
     "id": "21GdNJMue30",
     "title": "Pure Magic | Puzzle 170 | Chess Quest",
     "published": "2026-12-11T04:30:25Z",
-    "views": 1778,
+    "views": 1781,
     "likes": 6,
     "comments": 1,
     "privacy": "public",
@@ -441,7 +451,7 @@
     "id": "o4C13yXJV5c",
     "title": "No Escape | Puzzle 169 | Chess Quest",
     "published": "2026-12-10T14:00:17Z",
-    "views": 1869,
+    "views": 1872,
     "likes": 10,
     "comments": 0,
     "privacy": "public",
@@ -451,7 +461,7 @@
     "id": "UhMBsiZdmB4",
     "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
     "published": "2026-12-10T09:30:27Z",
-    "views": 2012,
+    "views": 2027,
     "likes": 7,
     "comments": 2,
     "privacy": "public",
@@ -548,16 +558,6 @@
     "publish_at": "2026-12-13T04:30:00Z"
    },
    {
-    "id": "Y1rpManVMV0",
-    "title": "Plan the Attack | Puzzle 173 | Chess Quest",
-    "published": "2026-12-10T04:42:40Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "privacy": "private",
-    "publish_at": "2026-12-12T14:00:00Z"
-   },
-   {
     "id": "SGiXTfNhS8c",
     "title": "Brilliancy!! | Puzzle 164 | Chess Quest",
     "published": "2024-12-16T01:00:17Z",
@@ -581,7 +581,7 @@
     "id": "XCiVTBXO28Q",
     "title": "YOUNGEST WORLD CHAMPION!!!!",
     "published": "2024-12-12T13:56:43Z",
-    "views": 5066,
+    "views": 5067,
     "likes": 56,
     "comments": 4,
     "privacy": "public",
@@ -661,31 +661,31 @@
  },
  "goal": {
   "now": {
-   "t": "2026-12-12T09:51+00:00",
-   "subs": 388,
+   "t": "2026-12-12T15:33+00:00",
+   "subs": 390,
    "views": 513077,
-   "videos": 256
+   "videos": 257
   },
-  "tracked_days": 2.91,
+  "tracked_days": 3.15,
   "d1": {
    "views": 5058,
-   "subs": 1,
-   "days": 0.99
+   "subs": 3,
+   "days": 0.98
   },
   "d7": {
    "views": 8744,
-   "subs": 3,
-   "days": 2.91
+   "subs": 5,
+   "days": 3.15
   },
   "d28": {
    "views": 8744,
-   "subs": 3,
-   "days": 2.91
+   "subs": 5,
+   "days": 3.15
   },
   "d90": {
    "views": 8744,
-   "subs": 3,
-   "days": 2.91
+   "subs": 5,
+   "days": 3.15
   },
   "series": [
    {
