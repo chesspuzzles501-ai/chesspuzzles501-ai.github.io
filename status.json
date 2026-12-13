@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T02:19:32+00:00",
+ "generated_at": "2026-12-13T10:00:54+00:00",
  "last_run": {
   "at": "2026-12-13T02:18:34+00:00",
   "made": [
@@ -405,9 +405,29 @@
  "channel": {
   "title": "Chess Quest",
   "subscribers": 389,
-  "views": 514869,
-  "videos": 257,
+  "views": 517879,
+  "videos": 259,
   "recent": [
+   {
+    "id": "2ZHsbfzfSD0",
+    "title": "Think Ahead | Daily Puzzle 12-12-2026 | Chess Quest",
+    "published": "2026-12-13T09:30:30Z",
+    "views": 236,
+    "likes": 1,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "uMoNVp2lUxw",
+    "title": "Can You See It? | Puzzle 174 | Chess Quest",
+    "published": "2026-12-13T04:30:38Z",
+    "views": 469,
+    "likes": 0,
+    "comments": 1,
+    "privacy": "public",
+    "publish_at": null
+   },
    {
     "id": "AAh54cEoEjk",
     "title": "King in Danger | Puzzle 187 | Chess Quest",
@@ -432,7 +452,7 @@
     "id": "Y1rpManVMV0",
     "title": "Plan the Attack | Puzzle 173 | Chess Quest",
     "published": "2026-12-12T14:00:25Z",
-    "views": 1332,
+    "views": 1339,
     "likes": 5,
     "comments": 0,
     "privacy": "public",
@@ -442,7 +462,7 @@
     "id": "J1JUi24rWrA",
     "title": "Deep Calculation | Daily Puzzle 11-12-2026 | Chess Quest",
     "published": "2026-12-12T09:30:16Z",
-    "views": 1558,
+    "views": 1571,
     "likes": 7,
     "comments": 1,
     "privacy": "public",
@@ -452,7 +472,7 @@
     "id": "Y5wbCmV_ijE",
     "title": "Ice Cold Endgame | Puzzle 172 | Chess Quest",
     "published": "2026-12-12T04:30:26Z",
-    "views": 1739,
+    "views": 1740,
     "likes": 6,
     "comments": 0,
     "privacy": "public",
@@ -482,7 +502,7 @@
     "id": "IOhxFeA1pR8",
     "title": "The Final Blow | Puzzle 171 | Chess Quest",
     "published": "2026-12-11T14:00:26Z",
-    "views": 1642,
+    "views": 1644,
     "likes": 5,
     "comments": 0,
     "privacy": "public",
@@ -492,7 +512,7 @@
     "id": "7EL3tBY7rDI",
     "title": "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest",
     "published": "2026-12-11T09:30:34Z",
-    "views": 1568,
+    "views": 1577,
     "likes": 7,
     "comments": 1,
     "privacy": "public",
@@ -522,7 +542,7 @@
     "id": "o4C13yXJV5c",
     "title": "No Escape | Puzzle 169 | Chess Quest",
     "published": "2026-12-10T14:00:17Z",
-    "views": 1878,
+    "views": 1879,
     "likes": 10,
     "comments": 0,
     "privacy": "public",
@@ -532,7 +552,7 @@
     "id": "UhMBsiZdmB4",
     "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
     "published": "2026-12-10T09:30:27Z",
-    "views": 2033,
+    "views": 2041,
     "likes": 7,
     "comments": 2,
     "privacy": "public",
@@ -619,16 +639,6 @@
     "publish_at": "2026-12-13T14:00:00Z"
    },
    {
-    "id": "uMoNVp2lUxw",
-    "title": "Can You See It? | Puzzle 174 | Chess Quest",
-    "published": "2026-12-10T04:42:42Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "privacy": "private",
-    "publish_at": "2026-12-13T04:30:00Z"
-   },
-   {
     "id": "SGiXTfNhS8c",
     "title": "Brilliancy!! | Puzzle 164 | Chess Quest",
     "published": "2024-12-16T01:00:17Z",
@@ -697,46 +707,36 @@
     "comments": 0,
     "privacy": "public",
     "publish_at": null
-   },
-   {
-    "id": "4FSz-mlpbjg",
-    "title": "Hunt Him Down | Puzzle 158 | Chess Quest",
-    "published": "2023-05-03T13:00:04Z",
-    "views": 51,
-    "likes": 1,
-    "comments": 0,
-    "privacy": "public",
-    "publish_at": null
    }
   ]
  },
  "goal": {
   "now": {
-   "t": "2026-12-13T02:19+00:00",
+   "t": "2026-12-13T10:00+00:00",
    "subs": 389,
-   "views": 514869,
-   "videos": 257
+   "views": 517879,
+   "videos": 259
   },
-  "tracked_days": 3.6,
+  "tracked_days": 3.92,
   "d1": {
-   "views": 1792,
-   "subs": 1,
-   "days": 0.69
+   "views": 4802,
+   "subs": -1,
+   "days": 0.77
   },
   "d7": {
-   "views": 10536,
+   "views": 13546,
    "subs": 4,
-   "days": 3.6
+   "days": 3.92
   },
   "d28": {
-   "views": 10536,
+   "views": 13546,
    "subs": 4,
-   "days": 3.6
+   "days": 3.92
   },
   "d90": {
-   "views": 10536,
+   "views": 13546,
    "subs": 4,
-   "days": 3.6
+   "days": 3.92
   },
   "series": [
    {
@@ -758,6 +758,11 @@
     "t": "2026-12-12",
     "subs": 388,
     "views": 513077
+   },
+   {
+    "t": "2026-12-13",
+    "subs": 389,
+    "views": 517879
    }
   ],
   "targets": {
