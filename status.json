@@ -1,21 +1,36 @@
 {
- "generated_at": "2026-12-12T21:37:17+00:00",
+ "generated_at": "2026-12-13T02:19:32+00:00",
  "last_run": {
-  "at": "2026-12-12T02:16:19+00:00",
+  "at": "2026-12-13T02:18:34+00:00",
   "made": [
-   "Winning Blow | Puzzle 184 | Chess Quest",
-   "Look Deeper | Puzzle 185 | Chess Quest",
-   "Deep Calculation | Daily Puzzle 11-12-2026 | Chess Quest"
+   "Checkmate Hunt | Puzzle 186 | Chess Quest",
+   "King in Danger | Puzzle 187 | Chess Quest",
+   "Think Ahead | Daily Puzzle 12-12-2026 | Chess Quest"
   ],
   "uploaded": [
-   "Winning Blow | Puzzle 184 | Chess Quest → 2026-12-18T10:00:00+05:30",
-   "Look Deeper | Puzzle 185 | Chess Quest → 2026-12-18T19:30:00+05:30",
-   "Deep Calculation | Daily Puzzle 11-12-2026 | Chess Quest → 2026-12-12T15:00:00+05:30"
+   "Checkmate Hunt | Puzzle 186 | Chess Quest → 2026-12-19T10:00:00+05:30",
+   "King in Danger | Puzzle 187 | Chess Quest → 2026-12-19T19:30:00+05:30",
+   "Think Ahead | Daily Puzzle 12-12-2026 | Chess Quest → 2026-12-13T15:00:00+05:30"
   ],
   "errors": [],
   "runway_days": 6.5
  },
  "history": [
+  {
+   "at": "2026-12-13T02:18:34+00:00",
+   "ok": true,
+   "made": [
+    "Checkmate Hunt | Puzzle 186 | Chess Quest",
+    "King in Danger | Puzzle 187 | Chess Quest",
+    "Think Ahead | Daily Puzzle 12-12-2026 | Chess Quest"
+   ],
+   "uploaded": [
+    "Checkmate Hunt | Puzzle 186 | Chess Quest → 2026-12-19T10:00:00+05:30",
+    "King in Danger | Puzzle 187 | Chess Quest → 2026-12-19T19:30:00+05:30",
+    "Think Ahead | Daily Puzzle 12-12-2026 | Chess Quest → 2026-12-13T15:00:00+05:30"
+   ],
+   "errors": []
+  },
   {
    "at": "2026-12-12T02:16:19+00:00",
    "ok": true,
@@ -349,6 +364,42 @@
    "hook": "Deep Calculation",
    "fen": "3k4/5pb1/2P5/pN5P/1p6/1P3p2/1P6/3K4 w - - 0 1",
    "rating": null
+  },
+  {
+   "kind": "puzzle",
+   "title": "Checkmate Hunt | Puzzle 186 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-19T10:00:00+05:30",
+   "video_id": "49W4NrmZXA4",
+   "created": "2026-12-13T02:18:48.173705+00:00",
+   "number": 186,
+   "hook": "Checkmate Hunt",
+   "fen": "3Rr1k1/p1B2pbp/1p4p1/1Pp5/N5n1/PQ4P1/2P2nNP/6K1 b - - 1 1",
+   "rating": 1655
+  },
+  {
+   "kind": "puzzle",
+   "title": "King in Danger | Puzzle 187 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-19T19:30:00+05:30",
+   "video_id": "AAh54cEoEjk",
+   "created": "2026-12-13T02:18:56.432632+00:00",
+   "number": 187,
+   "hook": "King in Danger",
+   "fen": "5k1r/pp6/2p3pr/2b1p3/2P3B1/4PPB1/PQ4P1/2R2RK1 b - - 0 1",
+   "rating": 1579
+  },
+  {
+   "kind": "daily",
+   "title": "Think Ahead | Daily Puzzle 12-12-2026 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-13T15:00:00+05:30",
+   "video_id": "2ZHsbfzfSD0",
+   "created": "2026-12-13T02:19:10.955426+00:00",
+   "number": null,
+   "hook": "Think Ahead",
+   "fen": "5r2/p4b2/nbp4p/5Bpk/1R6/B3P1P1/P4K2/8 w - - 0 1",
+   "rating": null
   }
  ],
  "channel": {
@@ -358,10 +409,30 @@
   "videos": 257,
   "recent": [
    {
+    "id": "AAh54cEoEjk",
+    "title": "King in Danger | Puzzle 187 | Chess Quest",
+    "published": "2026-12-13T02:19:18Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-19T14:00:00Z"
+   },
+   {
+    "id": "49W4NrmZXA4",
+    "title": "Checkmate Hunt | Puzzle 186 | Chess Quest",
+    "published": "2026-12-13T02:19:11Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-19T04:30:00Z"
+   },
+   {
     "id": "Y1rpManVMV0",
     "title": "Plan the Attack | Puzzle 173 | Chess Quest",
     "published": "2026-12-12T14:00:25Z",
-    "views": 1320,
+    "views": 1332,
     "likes": 5,
     "comments": 0,
     "privacy": "public",
@@ -371,7 +442,7 @@
     "id": "J1JUi24rWrA",
     "title": "Deep Calculation | Daily Puzzle 11-12-2026 | Chess Quest",
     "published": "2026-12-12T09:30:16Z",
-    "views": 1514,
+    "views": 1558,
     "likes": 7,
     "comments": 1,
     "privacy": "public",
@@ -381,7 +452,7 @@
     "id": "Y5wbCmV_ijE",
     "title": "Ice Cold Endgame | Puzzle 172 | Chess Quest",
     "published": "2026-12-12T04:30:26Z",
-    "views": 1734,
+    "views": 1739,
     "likes": 6,
     "comments": 0,
     "privacy": "public",
@@ -411,7 +482,7 @@
     "id": "IOhxFeA1pR8",
     "title": "The Final Blow | Puzzle 171 | Chess Quest",
     "published": "2026-12-11T14:00:26Z",
-    "views": 1638,
+    "views": 1642,
     "likes": 5,
     "comments": 0,
     "privacy": "public",
@@ -421,7 +492,7 @@
     "id": "7EL3tBY7rDI",
     "title": "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest",
     "published": "2026-12-11T09:30:34Z",
-    "views": 1567,
+    "views": 1568,
     "likes": 7,
     "comments": 1,
     "privacy": "public",
@@ -461,7 +532,7 @@
     "id": "UhMBsiZdmB4",
     "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
     "published": "2026-12-10T09:30:27Z",
-    "views": 2030,
+    "views": 2033,
     "likes": 7,
     "comments": 2,
     "privacy": "public",
@@ -636,56 +707,36 @@
     "comments": 0,
     "privacy": "public",
     "publish_at": null
-   },
-   {
-    "id": "sYmNT57jOII",
-    "title": "Grab All You Can | Puzzle 157 | Chess Quest",
-    "published": "2023-05-03T11:00:46Z",
-    "views": 8095,
-    "likes": 111,
-    "comments": 15,
-    "privacy": "public",
-    "publish_at": null
-   },
-   {
-    "id": "6ezE-HqwKOg",
-    "title": "Puzzle 156 | Chess Quest",
-    "published": "2023-04-30T06:00:02Z",
-    "views": 1470,
-    "likes": 28,
-    "comments": 1,
-    "privacy": "public",
-    "publish_at": null
    }
   ]
  },
  "goal": {
   "now": {
-   "t": "2026-12-12T21:37+00:00",
+   "t": "2026-12-13T02:19+00:00",
    "subs": 389,
    "views": 514869,
    "videos": 257
   },
-  "tracked_days": 3.4,
+  "tracked_days": 3.6,
   "d1": {
-   "views": 5002,
+   "views": 1792,
    "subs": 1,
-   "days": 0.81
+   "days": 0.69
   },
   "d7": {
    "views": 10536,
    "subs": 4,
-   "days": 3.4
+   "days": 3.6
   },
   "d28": {
    "views": 10536,
    "subs": 4,
-   "days": 3.4
+   "days": 3.6
   },
   "d90": {
    "views": 10536,
    "subs": 4,
-   "days": 3.4
+   "days": 3.6
   },
   "series": [
    {
@@ -1030,7 +1081,7 @@
    }
   ]
  },
- "next_puzzle_number": 186,
+ "next_puzzle_number": 188,
  "schedule": {
   "regular": [
    "10:00",
