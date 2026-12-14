@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T10:35:55+00:00",
+ "generated_at": "2026-12-14T16:11:26+00:00",
  "last_run": {
   "at": "2026-12-14T02:24:13+00:00",
   "made": [
@@ -457,14 +457,24 @@
   "title": "Chess Quest",
   "subscribers": 389,
   "views": 519627,
-  "videos": 262,
+  "videos": 263,
   "recent": [
+   {
+    "id": "IWn0rlIgQ74",
+    "title": "The Long Road | Puzzle 177 | Chess Quest",
+    "published": "2026-12-14T14:00:36Z",
+    "views": 1103,
+    "likes": 9,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
    {
     "id": "voEyTQx7Zb8",
     "title": "See It Coming? | Daily Puzzle 13-12-2026 | Chess Quest",
     "published": "2026-12-14T09:30:03Z",
-    "views": 151,
-    "likes": 1,
+    "views": 1516,
+    "likes": 5,
     "comments": 0,
     "privacy": "public",
     "publish_at": null
@@ -473,7 +483,7 @@
     "id": "3onn6tDRzrc",
     "title": "Strike Now | Puzzle 176 | Chess Quest",
     "published": "2026-12-14T04:30:25Z",
-    "views": 416,
+    "views": 489,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -503,7 +513,7 @@
     "id": "E7Ex7XY9etA",
     "title": "Precision Needed | Puzzle 175 | Chess Quest",
     "published": "2026-12-13T14:00:26Z",
-    "views": 470,
+    "views": 471,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -513,7 +523,7 @@
     "id": "2ZHsbfzfSD0",
     "title": "Think Ahead | Daily Puzzle 12-12-2026 | Chess Quest",
     "published": "2026-12-13T09:30:30Z",
-    "views": 568,
+    "views": 563,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -523,7 +533,7 @@
     "id": "uMoNVp2lUxw",
     "title": "Can You See It? | Puzzle 174 | Chess Quest",
     "published": "2026-12-13T04:30:38Z",
-    "views": 622,
+    "views": 651,
     "likes": 2,
     "comments": 1,
     "privacy": "public",
@@ -653,7 +663,7 @@
     "id": "UhMBsiZdmB4",
     "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
     "published": "2026-12-10T09:30:27Z",
-    "views": 2054,
+    "views": 2055,
     "likes": 7,
     "comments": 2,
     "privacy": "public",
@@ -710,16 +720,6 @@
     "publish_at": "2026-12-15T04:30:00Z"
    },
    {
-    "id": "IWn0rlIgQ74",
-    "title": "The Long Road | Puzzle 177 | Chess Quest",
-    "published": "2026-12-10T04:42:47Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "privacy": "private",
-    "publish_at": "2026-12-14T14:00:00Z"
-   },
-   {
     "id": "SGiXTfNhS8c",
     "title": "Brilliancy!! | Puzzle 164 | Chess Quest",
     "published": "2024-12-16T01:00:17Z",
@@ -763,31 +763,31 @@
  },
  "goal": {
   "now": {
-   "t": "2026-12-14T10:35+00:00",
+   "t": "2026-12-14T16:11+00:00",
    "subs": 389,
    "views": 519627,
-   "videos": 262
+   "videos": 263
   },
-  "tracked_days": 4.94,
+  "tracked_days": 5.18,
   "d1": {
-   "views": 1748,
+   "views": 1119,
    "subs": 0,
-   "days": 0.79
+   "days": 0.78
   },
   "d7": {
    "views": 15294,
    "subs": 4,
-   "days": 4.94
+   "days": 5.18
   },
   "d28": {
    "views": 15294,
    "subs": 4,
-   "days": 4.94
+   "days": 5.18
   },
   "d90": {
    "views": 15294,
    "subs": 4,
-   "days": 4.94
+   "days": 5.18
   },
   "series": [
    {
