@@ -1,21 +1,36 @@
 {
- "generated_at": "2026-12-13T21:29:38+00:00",
+ "generated_at": "2026-12-14T02:25:19+00:00",
  "last_run": {
-  "at": "2026-12-13T02:18:34+00:00",
+  "at": "2026-12-14T02:24:13+00:00",
   "made": [
-   "Checkmate Hunt | Puzzle 186 | Chess Quest",
-   "King in Danger | Puzzle 187 | Chess Quest",
-   "Think Ahead | Daily Puzzle 12-12-2026 | Chess Quest"
+   "Unstoppable | Puzzle 188 | Chess Quest",
+   "Finish Him | Puzzle 189 | Chess Quest",
+   "See It Coming? | Daily Puzzle 13-12-2026 | Chess Quest"
   ],
   "uploaded": [
-   "Checkmate Hunt | Puzzle 186 | Chess Quest → 2026-12-19T10:00:00+05:30",
-   "King in Danger | Puzzle 187 | Chess Quest → 2026-12-19T19:30:00+05:30",
-   "Think Ahead | Daily Puzzle 12-12-2026 | Chess Quest → 2026-12-13T15:00:00+05:30"
+   "Unstoppable | Puzzle 188 | Chess Quest → 2026-12-20T10:00:00+05:30",
+   "Finish Him | Puzzle 189 | Chess Quest → 2026-12-20T19:30:00+05:30",
+   "See It Coming? | Daily Puzzle 13-12-2026 | Chess Quest → 2026-12-14T15:00:00+05:30"
   ],
   "errors": [],
   "runway_days": 6.5
  },
  "history": [
+  {
+   "at": "2026-12-14T02:24:13+00:00",
+   "ok": true,
+   "made": [
+    "Unstoppable | Puzzle 188 | Chess Quest",
+    "Finish Him | Puzzle 189 | Chess Quest",
+    "See It Coming? | Daily Puzzle 13-12-2026 | Chess Quest"
+   ],
+   "uploaded": [
+    "Unstoppable | Puzzle 188 | Chess Quest → 2026-12-20T10:00:00+05:30",
+    "Finish Him | Puzzle 189 | Chess Quest → 2026-12-20T19:30:00+05:30",
+    "See It Coming? | Daily Puzzle 13-12-2026 | Chess Quest → 2026-12-14T15:00:00+05:30"
+   ],
+   "errors": []
+  },
   {
    "at": "2026-12-13T02:18:34+00:00",
    "ok": true,
@@ -400,6 +415,42 @@
    "hook": "Think Ahead",
    "fen": "5r2/p4b2/nbp4p/5Bpk/1R6/B3P1P1/P4K2/8 w - - 0 1",
    "rating": null
+  },
+  {
+   "kind": "puzzle",
+   "title": "Unstoppable | Puzzle 188 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-20T10:00:00+05:30",
+   "video_id": "J5C2g5znLJg",
+   "created": "2026-12-14T02:24:29.635433+00:00",
+   "number": 188,
+   "hook": "Unstoppable",
+   "fen": "1k1r4/1p1b1p2/2p2R2/4p3/PP2P3/2PQ2pP/q1B3K1/6N1 b - - 0 1",
+   "rating": 1323
+  },
+  {
+   "kind": "puzzle",
+   "title": "Finish Him | Puzzle 189 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-20T19:30:00+05:30",
+   "video_id": "aE26wLKICtM",
+   "created": "2026-12-14T02:24:45.408896+00:00",
+   "number": 189,
+   "hook": "Finish Him",
+   "fen": "5rk1/pb1Q3p/1p6/2ppN3/4nr1q/2P5/PP2B1PP/R4RK1 b - - 1 1",
+   "rating": 1394
+  },
+  {
+   "kind": "daily",
+   "title": "See It Coming? | Daily Puzzle 13-12-2026 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-14T15:00:00+05:30",
+   "video_id": "voEyTQx7Zb8",
+   "created": "2026-12-14T02:25:03.986864+00:00",
+   "number": null,
+   "hook": "See It Coming?",
+   "fen": "1k6/pb6/1p6/N4q2/3Q1pr1/2p5/6PP/3R3K w - - 0 1",
+   "rating": null
   }
  ],
  "channel": {
@@ -409,10 +460,20 @@
   "videos": 260,
   "recent": [
    {
+    "id": "J5C2g5znLJg",
+    "title": "Unstoppable | Puzzle 188 | Chess Quest",
+    "published": "2026-12-14T02:25:04Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-20T04:30:00Z"
+   },
+   {
     "id": "E7Ex7XY9etA",
     "title": "Precision Needed | Puzzle 175 | Chess Quest",
     "published": "2026-12-13T14:00:26Z",
-    "views": 458,
+    "views": 465,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -422,7 +483,7 @@
     "id": "2ZHsbfzfSD0",
     "title": "Think Ahead | Daily Puzzle 12-12-2026 | Chess Quest",
     "published": "2026-12-13T09:30:30Z",
-    "views": 558,
+    "views": 564,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -432,7 +493,7 @@
     "id": "uMoNVp2lUxw",
     "title": "Can You See It? | Puzzle 174 | Chess Quest",
     "published": "2026-12-13T04:30:38Z",
-    "views": 612,
+    "views": 613,
     "likes": 1,
     "comments": 1,
     "privacy": "public",
@@ -472,7 +533,7 @@
     "id": "J1JUi24rWrA",
     "title": "Deep Calculation | Daily Puzzle 11-12-2026 | Chess Quest",
     "published": "2026-12-12T09:30:16Z",
-    "views": 1585,
+    "views": 1586,
     "likes": 7,
     "comments": 1,
     "privacy": "public",
@@ -522,7 +583,7 @@
     "id": "7EL3tBY7rDI",
     "title": "Gotcha! | Daily Puzzle 10-12-2026 | Chess Quest",
     "published": "2026-12-11T09:30:34Z",
-    "views": 1585,
+    "views": 1586,
     "likes": 7,
     "comments": 1,
     "privacy": "public",
@@ -552,7 +613,7 @@
     "id": "o4C13yXJV5c",
     "title": "No Escape | Puzzle 169 | Chess Quest",
     "published": "2026-12-10T14:00:17Z",
-    "views": 1884,
+    "views": 1885,
     "likes": 10,
     "comments": 0,
     "privacy": "public",
@@ -697,46 +758,36 @@
     "comments": 0,
     "privacy": "public",
     "publish_at": null
-   },
-   {
-    "id": "SpZvQFRBZHs",
-    "title": "What if? | Puzzle 159 | Chess Quest",
-    "published": "2023-05-03T15:00:26Z",
-    "views": 403,
-    "likes": 9,
-    "comments": 0,
-    "privacy": "public",
-    "publish_at": null
    }
   ]
  },
  "goal": {
   "now": {
-   "t": "2026-12-13T21:29+00:00",
+   "t": "2026-12-14T02:25+00:00",
    "subs": 389,
    "views": 518508,
    "videos": 260
   },
-  "tracked_days": 4.4,
+  "tracked_days": 4.6,
   "d1": {
-   "views": 3639,
+   "views": 629,
    "subs": 0,
-   "days": 0.99
+   "days": 0.68
   },
   "d7": {
    "views": 14175,
    "subs": 4,
-   "days": 4.4
+   "days": 4.6
   },
   "d28": {
    "views": 14175,
    "subs": 4,
-   "days": 4.4
+   "days": 4.6
   },
   "d90": {
    "views": 14175,
    "subs": 4,
-   "days": 4.4
+   "days": 4.6
   },
   "series": [
    {
@@ -1086,7 +1137,7 @@
    }
   ]
  },
- "next_puzzle_number": 188,
+ "next_puzzle_number": 190,
  "schedule": {
   "regular": [
    "10:00",
