@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T02:15:18+00:00",
+ "generated_at": "2026-12-15T10:18:08+00:00",
  "last_run": {
   "at": "2026-12-15T02:14:26+00:00",
   "made": [
@@ -507,9 +507,39 @@
  "channel": {
   "title": "Chess Quest",
   "subscribers": 389,
-  "views": 520155,
-  "videos": 263,
+  "views": 523920,
+  "videos": 265,
   "recent": [
+   {
+    "id": "8K7vukXS690",
+    "title": "One Way Out? | Daily Puzzle 14-12-2026 | Chess Quest",
+    "published": "2026-12-15T09:30:35Z",
+    "views": 71,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "0bL-spY1cSI",
+    "title": "Outsmart Them | Puzzle 178 | Chess Quest",
+    "published": "2026-12-15T04:30:15Z",
+    "views": 1591,
+    "likes": 4,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null
+   },
+   {
+    "id": "h_q0BvZgf-o",
+    "title": "Cornered King | Puzzle 191 | Chess Quest",
+    "published": "2026-12-15T02:15:08Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-21T14:00:00Z"
+   },
    {
     "id": "OzTArcQ_qQ8",
     "title": "The Trap | Puzzle 190 | Chess Quest",
@@ -524,9 +554,9 @@
     "id": "IWn0rlIgQ74",
     "title": "The Long Road | Puzzle 177 | Chess Quest",
     "published": "2026-12-14T14:00:36Z",
-    "views": 2119,
+    "views": 2600,
     "likes": 11,
-    "comments": 0,
+    "comments": 1,
     "privacy": "public",
     "publish_at": null
    },
@@ -534,7 +564,7 @@
     "id": "voEyTQx7Zb8",
     "title": "See It Coming? | Daily Puzzle 13-12-2026 | Chess Quest",
     "published": "2026-12-14T09:30:03Z",
-    "views": 1717,
+    "views": 1780,
     "likes": 5,
     "comments": 0,
     "privacy": "public",
@@ -544,7 +574,7 @@
     "id": "3onn6tDRzrc",
     "title": "Strike Now | Puzzle 176 | Chess Quest",
     "published": "2026-12-14T04:30:25Z",
-    "views": 498,
+    "views": 506,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -574,7 +604,7 @@
     "id": "E7Ex7XY9etA",
     "title": "Precision Needed | Puzzle 175 | Chess Quest",
     "published": "2026-12-13T14:00:26Z",
-    "views": 471,
+    "views": 473,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -594,7 +624,7 @@
     "id": "uMoNVp2lUxw",
     "title": "Can You See It? | Puzzle 174 | Chess Quest",
     "published": "2026-12-13T04:30:38Z",
-    "views": 671,
+    "views": 683,
     "likes": 2,
     "comments": 1,
     "privacy": "public",
@@ -674,7 +704,7 @@
     "id": "IOhxFeA1pR8",
     "title": "The Final Blow | Puzzle 171 | Chess Quest",
     "published": "2026-12-11T14:00:26Z",
-    "views": 1654,
+    "views": 1655,
     "likes": 5,
     "comments": 0,
     "privacy": "public",
@@ -694,7 +724,7 @@
     "id": "21GdNJMue30",
     "title": "Pure Magic | Puzzle 170 | Chess Quest",
     "published": "2026-12-11T04:30:25Z",
-    "views": 1803,
+    "views": 1808,
     "likes": 6,
     "comments": 1,
     "privacy": "public",
@@ -724,7 +754,7 @@
     "id": "UhMBsiZdmB4",
     "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
     "published": "2026-12-10T09:30:27Z",
-    "views": 2055,
+    "views": 2056,
     "likes": 7,
     "comments": 2,
     "privacy": "public",
@@ -771,42 +801,12 @@
     "publish_at": "2026-12-15T14:00:00Z"
    },
    {
-    "id": "0bL-spY1cSI",
-    "title": "Outsmart Them | Puzzle 178 | Chess Quest",
-    "published": "2026-12-10T04:42:49Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "privacy": "private",
-    "publish_at": "2026-12-15T04:30:00Z"
-   },
-   {
     "id": "SGiXTfNhS8c",
     "title": "Brilliancy!! | Puzzle 164 | Chess Quest",
     "published": "2024-12-16T01:00:17Z",
-    "views": 6086,
+    "views": 6087,
     "likes": 168,
     "comments": 6,
-    "privacy": "public",
-    "publish_at": null
-   },
-   {
-    "id": "rIammEJsHfY",
-    "title": "Suffocate | Puzzle 163 | Chess Quest",
-    "published": "2024-12-15T17:30:06Z",
-    "views": 2171,
-    "likes": 21,
-    "comments": 0,
-    "privacy": "public",
-    "publish_at": null
-   },
-   {
-    "id": "XCiVTBXO28Q",
-    "title": "YOUNGEST WORLD CHAMPION!!!!",
-    "published": "2024-12-12T13:56:43Z",
-    "views": 5067,
-    "likes": 56,
-    "comments": 4,
     "privacy": "public",
     "publish_at": null
    }
@@ -814,31 +814,31 @@
  },
  "goal": {
   "now": {
-   "t": "2026-12-15T02:15+00:00",
+   "t": "2026-12-15T10:18+00:00",
    "subs": 389,
-   "views": 520155,
-   "videos": 263
+   "views": 523920,
+   "videos": 265
   },
-  "tracked_days": 5.6,
+  "tracked_days": 5.93,
   "d1": {
-   "views": 1647,
+   "views": 4293,
    "subs": 0,
    "days": 0.99
   },
   "d7": {
-   "views": 15822,
+   "views": 19587,
    "subs": 4,
-   "days": 5.6
+   "days": 5.93
   },
   "d28": {
-   "views": 15822,
+   "views": 19587,
    "subs": 4,
-   "days": 5.6
+   "days": 5.93
   },
   "d90": {
-   "views": 15822,
+   "views": 19587,
    "subs": 4,
-   "days": 5.6
+   "days": 5.93
   },
   "series": [
    {
@@ -870,6 +870,11 @@
     "t": "2026-12-14",
     "subs": 389,
     "views": 519627
+   },
+   {
+    "t": "2026-12-15",
+    "subs": 389,
+    "views": 523920
    }
   ],
   "targets": {
