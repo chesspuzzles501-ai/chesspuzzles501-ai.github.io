@@ -1,21 +1,36 @@
 {
- "generated_at": "2026-12-14T21:32:30+00:00",
+ "generated_at": "2026-12-15T02:15:18+00:00",
  "last_run": {
-  "at": "2026-12-14T02:24:13+00:00",
+  "at": "2026-12-15T02:14:26+00:00",
   "made": [
-   "Unstoppable | Puzzle 188 | Chess Quest",
-   "Finish Him | Puzzle 189 | Chess Quest",
-   "See It Coming? | Daily Puzzle 13-12-2026 | Chess Quest"
+   "The Trap | Puzzle 190 | Chess Quest",
+   "Cornered King | Puzzle 191 | Chess Quest",
+   "One Way Out? | Daily Puzzle 14-12-2026 | Chess Quest"
   ],
   "uploaded": [
-   "Unstoppable | Puzzle 188 | Chess Quest → 2026-12-20T10:00:00+05:30",
-   "Finish Him | Puzzle 189 | Chess Quest → 2026-12-20T19:30:00+05:30",
-   "See It Coming? | Daily Puzzle 13-12-2026 | Chess Quest → 2026-12-14T15:00:00+05:30"
+   "The Trap | Puzzle 190 | Chess Quest → 2026-12-21T10:00:00+05:30",
+   "Cornered King | Puzzle 191 | Chess Quest → 2026-12-21T19:30:00+05:30",
+   "One Way Out? | Daily Puzzle 14-12-2026 | Chess Quest → 2026-12-15T15:00:00+05:30"
   ],
   "errors": [],
   "runway_days": 6.5
  },
  "history": [
+  {
+   "at": "2026-12-15T02:14:26+00:00",
+   "ok": true,
+   "made": [
+    "The Trap | Puzzle 190 | Chess Quest",
+    "Cornered King | Puzzle 191 | Chess Quest",
+    "One Way Out? | Daily Puzzle 14-12-2026 | Chess Quest"
+   ],
+   "uploaded": [
+    "The Trap | Puzzle 190 | Chess Quest → 2026-12-21T10:00:00+05:30",
+    "Cornered King | Puzzle 191 | Chess Quest → 2026-12-21T19:30:00+05:30",
+    "One Way Out? | Daily Puzzle 14-12-2026 | Chess Quest → 2026-12-15T15:00:00+05:30"
+   ],
+   "errors": []
+  },
   {
    "at": "2026-12-14T02:24:13+00:00",
    "ok": true,
@@ -451,6 +466,42 @@
    "hook": "See It Coming?",
    "fen": "1k6/pb6/1p6/N4q2/3Q1pr1/2p5/6PP/3R3K w - - 0 1",
    "rating": null
+  },
+  {
+   "kind": "puzzle",
+   "title": "The Trap | Puzzle 190 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-21T10:00:00+05:30",
+   "video_id": "OzTArcQ_qQ8",
+   "created": "2026-12-15T02:14:42.476998+00:00",
+   "number": 190,
+   "hook": "The Trap",
+   "fen": "r3b3/pp3p1k/1q4pp/3p4/3n1Q2/1P1B4/P4PPP/4R1K1 w - - 0 1",
+   "rating": 1511
+  },
+  {
+   "kind": "puzzle",
+   "title": "Cornered King | Puzzle 191 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-21T19:30:00+05:30",
+   "video_id": "h_q0BvZgf-o",
+   "created": "2026-12-15T02:14:50.702905+00:00",
+   "number": 191,
+   "hook": "Cornered King",
+   "fen": "8/pQpknp1p/3p4/4p3/q2nP3/3B1P2/1PPB2PP/1NKR3R b - - 1 1",
+   "rating": 1676
+  },
+  {
+   "kind": "daily",
+   "title": "One Way Out? | Daily Puzzle 14-12-2026 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-15T15:00:00+05:30",
+   "video_id": "8K7vukXS690",
+   "created": "2026-12-15T02:15:03.232068+00:00",
+   "number": null,
+   "hook": "One Way Out?",
+   "fen": "1r3rk1/4n3/b2bp2p/p2P2n1/3Q3p/P1N4B/1P1R2RP/6K1 b - - 0 1",
+   "rating": null
   }
  ],
  "channel": {
@@ -460,10 +511,20 @@
   "videos": 263,
   "recent": [
    {
+    "id": "OzTArcQ_qQ8",
+    "title": "The Trap | Puzzle 190 | Chess Quest",
+    "published": "2026-12-15T02:15:03Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-21T04:30:00Z"
+   },
+   {
     "id": "IWn0rlIgQ74",
     "title": "The Long Road | Puzzle 177 | Chess Quest",
     "published": "2026-12-14T14:00:36Z",
-    "views": 1889,
+    "views": 2119,
     "likes": 11,
     "comments": 0,
     "privacy": "public",
@@ -473,7 +534,7 @@
     "id": "voEyTQx7Zb8",
     "title": "See It Coming? | Daily Puzzle 13-12-2026 | Chess Quest",
     "published": "2026-12-14T09:30:03Z",
-    "views": 1663,
+    "views": 1717,
     "likes": 5,
     "comments": 0,
     "privacy": "public",
@@ -483,7 +544,7 @@
     "id": "3onn6tDRzrc",
     "title": "Strike Now | Puzzle 176 | Chess Quest",
     "published": "2026-12-14T04:30:25Z",
-    "views": 488,
+    "views": 498,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -513,7 +574,7 @@
     "id": "E7Ex7XY9etA",
     "title": "Precision Needed | Puzzle 175 | Chess Quest",
     "published": "2026-12-13T14:00:26Z",
-    "views": 469,
+    "views": 471,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -523,7 +584,7 @@
     "id": "2ZHsbfzfSD0",
     "title": "Think Ahead | Daily Puzzle 12-12-2026 | Chess Quest",
     "published": "2026-12-13T09:30:30Z",
-    "views": 566,
+    "views": 568,
     "likes": 2,
     "comments": 0,
     "privacy": "public",
@@ -533,7 +594,7 @@
     "id": "uMoNVp2lUxw",
     "title": "Can You See It? | Puzzle 174 | Chess Quest",
     "published": "2026-12-13T04:30:38Z",
-    "views": 665,
+    "views": 671,
     "likes": 2,
     "comments": 1,
     "privacy": "public",
@@ -573,7 +634,7 @@
     "id": "J1JUi24rWrA",
     "title": "Deep Calculation | Daily Puzzle 11-12-2026 | Chess Quest",
     "published": "2026-12-12T09:30:16Z",
-    "views": 1597,
+    "views": 1598,
     "likes": 7,
     "comments": 1,
     "privacy": "public",
@@ -583,7 +644,7 @@
     "id": "Y5wbCmV_ijE",
     "title": "Ice Cold Endgame | Puzzle 172 | Chess Quest",
     "published": "2026-12-12T04:30:26Z",
-    "views": 1743,
+    "views": 1741,
     "likes": 6,
     "comments": 0,
     "privacy": "public",
@@ -633,7 +694,7 @@
     "id": "21GdNJMue30",
     "title": "Pure Magic | Puzzle 170 | Chess Quest",
     "published": "2026-12-11T04:30:25Z",
-    "views": 1796,
+    "views": 1803,
     "likes": 6,
     "comments": 1,
     "privacy": "public",
@@ -653,7 +714,7 @@
     "id": "o4C13yXJV5c",
     "title": "No Escape | Puzzle 169 | Chess Quest",
     "published": "2026-12-10T14:00:17Z",
-    "views": 1885,
+    "views": 1887,
     "likes": 10,
     "comments": 0,
     "privacy": "public",
@@ -748,46 +809,36 @@
     "comments": 4,
     "privacy": "public",
     "publish_at": null
-   },
-   {
-    "id": "6YWSCqGLQhw",
-    "title": "Make Space | Puzzle 162 | Chess Quest",
-    "published": "2023-05-04T01:00:02Z",
-    "views": 1355,
-    "likes": 30,
-    "comments": 3,
-    "privacy": "public",
-    "publish_at": null
    }
   ]
  },
  "goal": {
   "now": {
-   "t": "2026-12-14T21:32+00:00",
+   "t": "2026-12-15T02:15+00:00",
    "subs": 389,
    "views": 520155,
    "videos": 263
   },
-  "tracked_days": 5.4,
+  "tracked_days": 5.6,
   "d1": {
    "views": 1647,
    "subs": 0,
-   "days": 0.8
+   "days": 0.99
   },
   "d7": {
    "views": 15822,
    "subs": 4,
-   "days": 5.4
+   "days": 5.6
   },
   "d28": {
    "views": 15822,
    "subs": 4,
-   "days": 5.4
+   "days": 5.6
   },
   "d90": {
    "views": 15822,
    "subs": 4,
-   "days": 5.4
+   "days": 5.6
   },
   "series": [
    {
@@ -1142,7 +1193,7 @@
    }
   ]
  },
- "next_puzzle_number": 190,
+ "next_puzzle_number": 192,
  "schedule": {
   "regular": [
    "10:00",
