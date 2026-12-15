@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:59:22+00:00",
+ "generated_at": "2026-12-15T21:40:12+00:00",
  "last_run": {
   "at": "2026-12-15T02:14:26+00:00",
   "made": [
@@ -507,15 +507,15 @@
  "channel": {
   "title": "Chess Quest",
   "subscribers": 389,
-  "views": 523920,
+  "views": 526732,
   "videos": 266,
   "recent": [
    {
     "id": "aNUl5_2fKR8",
     "title": "Blink and Win | Puzzle 179 | Chess Quest",
     "published": "2026-12-15T14:00:09Z",
-    "views": 465,
-    "likes": 3,
+    "views": 611,
+    "likes": 2,
     "comments": 1,
     "privacy": "public",
     "publish_at": null
@@ -524,7 +524,7 @@
     "id": "8K7vukXS690",
     "title": "One Way Out? | Daily Puzzle 14-12-2026 | Chess Quest",
     "published": "2026-12-15T09:30:35Z",
-    "views": 663,
+    "views": 692,
     "likes": 4,
     "comments": 1,
     "privacy": "public",
@@ -534,7 +534,7 @@
     "id": "0bL-spY1cSI",
     "title": "Outsmart Them | Puzzle 178 | Chess Quest",
     "published": "2026-12-15T04:30:15Z",
-    "views": 1805,
+    "views": 1899,
     "likes": 4,
     "comments": 0,
     "privacy": "public",
@@ -564,7 +564,7 @@
     "id": "IWn0rlIgQ74",
     "title": "The Long Road | Puzzle 177 | Chess Quest",
     "published": "2026-12-14T14:00:36Z",
-    "views": 3046,
+    "views": 3284,
     "likes": 12,
     "comments": 1,
     "privacy": "public",
@@ -574,7 +574,7 @@
     "id": "voEyTQx7Zb8",
     "title": "See It Coming? | Daily Puzzle 13-12-2026 | Chess Quest",
     "published": "2026-12-14T09:30:03Z",
-    "views": 1817,
+    "views": 1846,
     "likes": 5,
     "comments": 0,
     "privacy": "public",
@@ -584,7 +584,7 @@
     "id": "3onn6tDRzrc",
     "title": "Strike Now | Puzzle 176 | Chess Quest",
     "published": "2026-12-14T04:30:25Z",
-    "views": 507,
+    "views": 510,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -634,7 +634,7 @@
     "id": "uMoNVp2lUxw",
     "title": "Can You See It? | Puzzle 174 | Chess Quest",
     "published": "2026-12-13T04:30:38Z",
-    "views": 683,
+    "views": 685,
     "likes": 2,
     "comments": 1,
     "privacy": "public",
@@ -674,7 +674,7 @@
     "id": "J1JUi24rWrA",
     "title": "Deep Calculation | Daily Puzzle 11-12-2026 | Chess Quest",
     "published": "2026-12-12T09:30:16Z",
-    "views": 1598,
+    "views": 1599,
     "likes": 7,
     "comments": 1,
     "privacy": "public",
@@ -684,7 +684,7 @@
     "id": "Y5wbCmV_ijE",
     "title": "Ice Cold Endgame | Puzzle 172 | Chess Quest",
     "published": "2026-12-12T04:30:26Z",
-    "views": 1741,
+    "views": 1747,
     "likes": 6,
     "comments": 0,
     "privacy": "public",
@@ -714,7 +714,7 @@
     "id": "IOhxFeA1pR8",
     "title": "The Final Blow | Puzzle 171 | Chess Quest",
     "published": "2026-12-11T14:00:26Z",
-    "views": 1655,
+    "views": 1656,
     "likes": 5,
     "comments": 0,
     "privacy": "public",
@@ -814,31 +814,31 @@
  },
  "goal": {
   "now": {
-   "t": "2026-12-15T15:59+00:00",
+   "t": "2026-12-15T21:40+00:00",
    "subs": 389,
-   "views": 523920,
+   "views": 526732,
    "videos": 266
   },
-  "tracked_days": 6.17,
+  "tracked_days": 6.41,
   "d1": {
-   "views": 4293,
+   "views": 6577,
    "subs": 0,
-   "days": 0.99
+   "days": 0.81
   },
   "d7": {
-   "views": 19587,
+   "views": 22399,
    "subs": 4,
-   "days": 6.17
+   "days": 6.41
   },
   "d28": {
-   "views": 19587,
+   "views": 22399,
    "subs": 4,
-   "days": 6.17
+   "days": 6.41
   },
   "d90": {
-   "views": 19587,
+   "views": 22399,
    "subs": 4,
-   "days": 6.17
+   "days": 6.41
   },
   "series": [
    {
