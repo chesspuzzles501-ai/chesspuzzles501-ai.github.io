@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:18:08+00:00",
+ "generated_at": "2026-12-15T15:59:22+00:00",
  "last_run": {
   "at": "2026-12-15T02:14:26+00:00",
   "made": [
@@ -508,15 +508,25 @@
   "title": "Chess Quest",
   "subscribers": 389,
   "views": 523920,
-  "videos": 265,
+  "videos": 266,
   "recent": [
+   {
+    "id": "aNUl5_2fKR8",
+    "title": "Blink and Win | Puzzle 179 | Chess Quest",
+    "published": "2026-12-15T14:00:09Z",
+    "views": 465,
+    "likes": 3,
+    "comments": 1,
+    "privacy": "public",
+    "publish_at": null
+   },
    {
     "id": "8K7vukXS690",
     "title": "One Way Out? | Daily Puzzle 14-12-2026 | Chess Quest",
     "published": "2026-12-15T09:30:35Z",
-    "views": 71,
-    "likes": 0,
-    "comments": 0,
+    "views": 663,
+    "likes": 4,
+    "comments": 1,
     "privacy": "public",
     "publish_at": null
    },
@@ -524,7 +534,7 @@
     "id": "0bL-spY1cSI",
     "title": "Outsmart Them | Puzzle 178 | Chess Quest",
     "published": "2026-12-15T04:30:15Z",
-    "views": 1591,
+    "views": 1805,
     "likes": 4,
     "comments": 0,
     "privacy": "public",
@@ -554,8 +564,8 @@
     "id": "IWn0rlIgQ74",
     "title": "The Long Road | Puzzle 177 | Chess Quest",
     "published": "2026-12-14T14:00:36Z",
-    "views": 2600,
-    "likes": 11,
+    "views": 3046,
+    "likes": 12,
     "comments": 1,
     "privacy": "public",
     "publish_at": null
@@ -564,7 +574,7 @@
     "id": "voEyTQx7Zb8",
     "title": "See It Coming? | Daily Puzzle 13-12-2026 | Chess Quest",
     "published": "2026-12-14T09:30:03Z",
-    "views": 1780,
+    "views": 1817,
     "likes": 5,
     "comments": 0,
     "privacy": "public",
@@ -574,7 +584,7 @@
     "id": "3onn6tDRzrc",
     "title": "Strike Now | Puzzle 176 | Chess Quest",
     "published": "2026-12-14T04:30:25Z",
-    "views": 506,
+    "views": 507,
     "likes": 1,
     "comments": 0,
     "privacy": "public",
@@ -791,16 +801,6 @@
     "publish_at": "2026-12-16T04:30:00Z"
    },
    {
-    "id": "aNUl5_2fKR8",
-    "title": "Blink and Win | Puzzle 179 | Chess Quest",
-    "published": "2026-12-10T04:42:51Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "privacy": "private",
-    "publish_at": "2026-12-15T14:00:00Z"
-   },
-   {
     "id": "SGiXTfNhS8c",
     "title": "Brilliancy!! | Puzzle 164 | Chess Quest",
     "published": "2024-12-16T01:00:17Z",
@@ -814,12 +814,12 @@
  },
  "goal": {
   "now": {
-   "t": "2026-12-15T10:18+00:00",
+   "t": "2026-12-15T15:59+00:00",
    "subs": 389,
    "views": 523920,
-   "videos": 265
+   "videos": 266
   },
-  "tracked_days": 5.93,
+  "tracked_days": 6.17,
   "d1": {
    "views": 4293,
    "subs": 0,
@@ -828,17 +828,17 @@
   "d7": {
    "views": 19587,
    "subs": 4,
-   "days": 5.93
+   "days": 6.17
   },
   "d28": {
    "views": 19587,
    "subs": 4,
-   "days": 5.93
+   "days": 6.17
   },
   "d90": {
    "views": 19587,
    "subs": 4,
-   "days": 5.93
+   "days": 6.17
   },
   "series": [
    {
