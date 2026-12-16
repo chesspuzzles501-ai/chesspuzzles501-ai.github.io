@@ -1,21 +1,36 @@
 {
- "generated_at": "2026-12-15T21:40:12+00:00",
+ "generated_at": "2026-12-16T01:43:14+00:00",
  "last_run": {
-  "at": "2026-12-15T02:14:26+00:00",
+  "at": "2026-12-16T01:42:15+00:00",
   "made": [
-   "The Trap | Puzzle 190 | Chess Quest",
-   "Cornered King | Puzzle 191 | Chess Quest",
-   "One Way Out? | Daily Puzzle 14-12-2026 | Chess Quest"
+   "The Quiet Move | Puzzle 192 | Chess Quest",
+   "Bold Choice | Puzzle 193 | Chess Quest",
+   "Close the Net | Daily Puzzle 15-12-2026 | Chess Quest"
   ],
   "uploaded": [
-   "The Trap | Puzzle 190 | Chess Quest → 2026-12-21T10:00:00+05:30",
-   "Cornered King | Puzzle 191 | Chess Quest → 2026-12-21T19:30:00+05:30",
-   "One Way Out? | Daily Puzzle 14-12-2026 | Chess Quest → 2026-12-15T15:00:00+05:30"
+   "The Quiet Move | Puzzle 192 | Chess Quest → 2026-12-22T10:00:00+05:30",
+   "Bold Choice | Puzzle 193 | Chess Quest → 2026-12-22T19:30:00+05:30",
+   "Close the Net | Daily Puzzle 15-12-2026 | Chess Quest → 2026-12-16T15:00:00+05:30"
   ],
   "errors": [],
   "runway_days": 6.5
  },
  "history": [
+  {
+   "at": "2026-12-16T01:42:15+00:00",
+   "ok": true,
+   "made": [
+    "The Quiet Move | Puzzle 192 | Chess Quest",
+    "Bold Choice | Puzzle 193 | Chess Quest",
+    "Close the Net | Daily Puzzle 15-12-2026 | Chess Quest"
+   ],
+   "uploaded": [
+    "The Quiet Move | Puzzle 192 | Chess Quest → 2026-12-22T10:00:00+05:30",
+    "Bold Choice | Puzzle 193 | Chess Quest → 2026-12-22T19:30:00+05:30",
+    "Close the Net | Daily Puzzle 15-12-2026 | Chess Quest → 2026-12-16T15:00:00+05:30"
+   ],
+   "errors": []
+  },
   {
    "at": "2026-12-15T02:14:26+00:00",
    "ok": true,
@@ -502,6 +517,42 @@
    "hook": "One Way Out?",
    "fen": "1r3rk1/4n3/b2bp2p/p2P2n1/3Q3p/P1N4B/1P1R2RP/6K1 b - - 0 1",
    "rating": null
+  },
+  {
+   "kind": "puzzle",
+   "title": "The Quiet Move | Puzzle 192 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-22T10:00:00+05:30",
+   "video_id": "GyvUGKCzY7s",
+   "created": "2026-12-16T01:42:30.410359+00:00",
+   "number": 192,
+   "hook": "The Quiet Move",
+   "fen": "8/1pp5/p4p2/3PpP1p/P1P5/1k6/5K1P/8 w - - 0 1",
+   "rating": 1344
+  },
+  {
+   "kind": "puzzle",
+   "title": "Bold Choice | Puzzle 193 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-22T19:30:00+05:30",
+   "video_id": "0LDgOEI89QM",
+   "created": "2026-12-16T01:42:40.880889+00:00",
+   "number": 193,
+   "hook": "Bold Choice",
+   "fen": "2r2r1k/6pn/pn2B1p1/1p6/3Pp3/P7/1PP1K1P1/R6R w - - 1 1",
+   "rating": 1293
+  },
+  {
+   "kind": "daily",
+   "title": "Close the Net | Daily Puzzle 15-12-2026 | Chess Quest",
+   "status": "scheduled",
+   "publish_at": "2026-12-16T15:00:00+05:30",
+   "video_id": "fbNnAPGH280",
+   "created": "2026-12-16T01:42:56.625621+00:00",
+   "number": null,
+   "hook": "Close the Net",
+   "fen": "Q4bk1/3R2p1/5pNp/1p6/1P2PPKP/1q6/2n5/8 b - - 0 47",
+   "rating": null
   }
  ],
  "channel": {
@@ -511,10 +562,30 @@
   "videos": 266,
   "recent": [
    {
+    "id": "0LDgOEI89QM",
+    "title": "Bold Choice | Puzzle 193 | Chess Quest",
+    "published": "2026-12-16T01:43:02Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-22T14:00:00Z"
+   },
+   {
+    "id": "GyvUGKCzY7s",
+    "title": "The Quiet Move | Puzzle 192 | Chess Quest",
+    "published": "2026-12-16T01:42:57Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2026-12-22T04:30:00Z"
+   },
+   {
     "id": "aNUl5_2fKR8",
     "title": "Blink and Win | Puzzle 179 | Chess Quest",
     "published": "2026-12-15T14:00:09Z",
-    "views": 611,
+    "views": 638,
     "likes": 2,
     "comments": 1,
     "privacy": "public",
@@ -524,7 +595,7 @@
     "id": "8K7vukXS690",
     "title": "One Way Out? | Daily Puzzle 14-12-2026 | Chess Quest",
     "published": "2026-12-15T09:30:35Z",
-    "views": 692,
+    "views": 714,
     "likes": 4,
     "comments": 1,
     "privacy": "public",
@@ -534,7 +605,7 @@
     "id": "0bL-spY1cSI",
     "title": "Outsmart Them | Puzzle 178 | Chess Quest",
     "published": "2026-12-15T04:30:15Z",
-    "views": 1899,
+    "views": 1975,
     "likes": 4,
     "comments": 0,
     "privacy": "public",
@@ -564,7 +635,7 @@
     "id": "IWn0rlIgQ74",
     "title": "The Long Road | Puzzle 177 | Chess Quest",
     "published": "2026-12-14T14:00:36Z",
-    "views": 3284,
+    "views": 3332,
     "likes": 12,
     "comments": 1,
     "privacy": "public",
@@ -574,7 +645,7 @@
     "id": "voEyTQx7Zb8",
     "title": "See It Coming? | Daily Puzzle 13-12-2026 | Chess Quest",
     "published": "2026-12-14T09:30:03Z",
-    "views": 1846,
+    "views": 1853,
     "likes": 5,
     "comments": 0,
     "privacy": "public",
@@ -674,7 +745,7 @@
     "id": "J1JUi24rWrA",
     "title": "Deep Calculation | Daily Puzzle 11-12-2026 | Chess Quest",
     "published": "2026-12-12T09:30:16Z",
-    "views": 1599,
+    "views": 1601,
     "likes": 7,
     "comments": 1,
     "privacy": "public",
@@ -764,7 +835,7 @@
     "id": "UhMBsiZdmB4",
     "title": "End It Now | Daily Puzzle 09-12-2026 | Chess Quest",
     "published": "2026-12-10T09:30:27Z",
-    "views": 2056,
+    "views": 2057,
     "likes": 7,
     "comments": 2,
     "privacy": "public",
@@ -789,56 +860,36 @@
     "comments": 0,
     "privacy": "private",
     "publish_at": "2026-12-16T14:00:00Z"
-   },
-   {
-    "id": "_ica4SA9YsA",
-    "title": "Hidden Gem | Puzzle 180 | Chess Quest",
-    "published": "2026-12-10T04:42:53Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "privacy": "private",
-    "publish_at": "2026-12-16T04:30:00Z"
-   },
-   {
-    "id": "SGiXTfNhS8c",
-    "title": "Brilliancy!! | Puzzle 164 | Chess Quest",
-    "published": "2024-12-16T01:00:17Z",
-    "views": 6087,
-    "likes": 168,
-    "comments": 6,
-    "privacy": "public",
-    "publish_at": null
    }
   ]
  },
  "goal": {
   "now": {
-   "t": "2026-12-15T21:40+00:00",
+   "t": "2026-12-16T01:43+00:00",
    "subs": 389,
    "views": 526732,
    "videos": 266
   },
-  "tracked_days": 6.41,
+  "tracked_days": 6.58,
   "d1": {
    "views": 6577,
    "subs": 0,
-   "days": 0.81
+   "days": 0.98
   },
   "d7": {
    "views": 22399,
    "subs": 4,
-   "days": 6.41
+   "days": 6.58
   },
   "d28": {
    "views": 22399,
    "subs": 4,
-   "days": 6.41
+   "days": 6.58
   },
   "d90": {
    "views": 22399,
    "subs": 4,
-   "days": 6.41
+   "days": 6.58
   },
   "series": [
    {
@@ -1198,7 +1249,7 @@
    }
   ]
  },
- "next_puzzle_number": 192,
+ "next_puzzle_number": 194,
  "schedule": {
   "regular": [
    "10:00",
