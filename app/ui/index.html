@@ -203,13 +203,13 @@ function paintHome(offline) {
   const left = Math.max(0, goalSubs - subs);
   const d1 = g.d1 || {};
   const cm = S.comments || [];
-  const need = cm.filter(x => x.state === 'needs_you' || x.state === 'followup');
+  const need = cm.filter(x => ['needs_you', 'followup', 'unclear'].includes(x.state));
   const upcoming = (c.recent || []).filter(v => v.privacy !== 'public' && v.publish_at).sort((a, b) => a.publish_at.localeCompare(b.publish_at));
   const next = upcoming.find(v => new Date(v.publish_at) > Date.now());
   const latest = (c.recent || []).filter(v => v.privacy === 'public').sort((a, b) => b.published.localeCompare(a.published))[0];
   const alerts = [];
   (S.todos || []).filter(t => t.level !== 'info').forEach(t => alerts.push({cls: t.level === 'error' ? 'err' : 'act', ic: t.level === 'error' ? '⚠️' : '👉', title: t.level === 'error' ? 'Something went wrong' : 'Needs you', text: t.text, link: t.link}));
-  if (need.length) alerts.push({cls: 'act', ic: '💬', title: `${need.length} comment${need.length > 1 ? 's' : ''} for you to answer`, text: 'The bot left these for you: a viewer replied to the bot, or the comment is older than a week.', go: 'comments'});
+  if (need.length) alerts.push({cls: 'act', ic: '💬', title: `${need.length} comment${need.length > 1 ? 's' : ''} for you to answer`, text: 'The bot left these for you: it wasn\'t sure what the viewer meant, a viewer answered the bot, or the comment is over a week old.', go: 'comments'});
   const hour = +new Date(Date.now() + 330 * 60000).toISOString().slice(11, 13);
   $('home').innerHTML = `
     <div id="upd">${updHtml()}</div>
@@ -273,7 +273,7 @@ function paintVideos() {
 
 /* ---------- Comments ---------- */
 const CM = {
-  need: {label: 'Needs you', states: ['needs_you', 'followup']},
+  need: {label: 'Needs you', states: ['needs_you', 'followup', 'unclear']},
   bot: {label: 'Bot replied', states: ['bot']},
   wait: {label: 'Waiting', states: ['waiting']},
   you: {label: 'You replied', states: ['you']},
@@ -283,15 +283,17 @@ const CM = {
 function cmCard(x) {
   const pill = {needs_you: '<span class="pill need">Needs you</span>', followup: '<span class="pill need">Viewer replied to the bot</span>',
     bot: '<span class="pill bot">Bot replied</span>', you: '<span class="pill bot">You replied</span>', waiting: '<span class="pill wait">Bot will reply within the hour</span>',
-    skipped: `<span class="pill skip">Ignored: ${esc(x.skipped || 'spam')}</span>`, old: '<span class="pill wait">From before the bot</span>'}[x.state] || '';
+    skipped: `<span class="pill skip">Ignored: ${esc(x.skipped || 'spam')}</span>`, old: '<span class="pill wait">From before the bot</span>',
+    unclear: '<span class="pill need">Bot wasn\'t sure</span>'}[x.state] || '';
   return `<div class="card cm">
     <div class="who">${x.avatar ? `<img src="${esc(x.avatar)}" loading="lazy" alt="">` : '<img alt="">'}<div class="grow"><b>${esc(x.author)}</b> <span class="tiny muted">· ${ago(x.at)}</span>
       <div class="on-video">on ${esc(x.video_title || 'a video')}</div></div></div>
     <div class="txt">${esc(x.text)}</div>
+    ${x.state === 'unclear' ? `<div class="bubble other"><small>🤖 The bot didn't reply, because it wasn't sure what they meant</small>${esc(x.unclear)}</div>` : ''}
     ${x.reply ? `<div class="bubble"><small>${x.by_bot ? '🤖 Chess Quest (bot) replied' : 'You replied'}</small>${esc(x.reply)}</div>` : ''}
     ${(x.followup || []).map(f => `<div class="bubble other"><small>${esc(f.author)} answered</small>${esc(f.text)}</div>`).join('')}
     <div class="btns" style="align-items:center">${pill}<span class="grow"></span>
-      <a class="btn ${x.state === 'needs_you' || x.state === 'followup' ? 'pri' : ''}" href="${esc(x.link)}">${x.by_bot ? 'Change or delete' : x.reply ? 'Open' : 'Reply'} on YouTube</a></div>
+      <a class="btn ${['needs_you', 'followup', 'unclear'].includes(x.state) ? 'pri' : ''}" href="${esc(x.link)}">${x.by_bot ? 'Change or delete' : x.reply ? 'Open' : 'Reply'} on YouTube</a></div>
   </div>`;
 }
 function paintComments() {
