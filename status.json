@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:36:57+00:00",
+ "generated_at": "2026-12-19T18:45:32+00:00",
  "last_run": {
   "at": "2026-12-19T01:32:17+00:00",
   "made": [
@@ -677,71 +677,71 @@
   "title": "Chess Quest",
   "subscribers": 389,
   "views": 537733,
-  "videos": 273,
+  "videos": 274,
   "recent": [
+   {
+    "id": "fA4T3OUL8L8",
+    "title": "Clear Room for Mate in 5 | Daily Puzzle 18-12-2026 | Chess Quest",
+    "published": "2026-12-19T18:00:31Z",
+    "thumb": "https://i.ytimg.com/vi/fA4T3OUL8L8/mqdefault.jpg",
+    "views": 323,
+    "likes": 2,
+    "comments": 0,
+    "privacy": "public",
+    "publish_at": null,
+    "views_24h": 323,
+    "views_24h_hours": 16.8
+   },
    {
     "id": "Cht_GP_AleI",
     "title": "Calculate This | Puzzle 184 | Chess Quest",
     "published": "2026-12-19T16:00:09Z",
     "thumb": "https://i.ytimg.com/vi/Cht_GP_AleI/mqdefault.jpg",
-    "views": 910,
-    "likes": 8,
+    "views": 930,
+    "likes": 4,
     "comments": 0,
     "privacy": "public",
     "publish_at": null,
-    "views_24h": 910,
+    "views_24h": 930,
     "views_24h_hours": 23.9
-   },
-   {
-    "id": "fA4T3OUL8L8",
-    "title": "Clear Room for Mate in 5 | Daily Puzzle 18-12-2026 | Chess Quest",
-    "published": "2026-12-19T01:33:19Z",
-    "thumb": "https://i9.ytimg.com/vi/fA4T3OUL8L8/mqdefault.jpg?sqp=CMSAm9kG&rs=AOn4CLDWAztQwtYiim3y76xQRUebyBS99w",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "privacy": "private",
-    "publish_at": "2026-12-19T18:00:00Z",
-    "views_24h": 0,
-    "views_24h_hours": 15.7
    },
    {
     "id": "6zvoNRZmKbQ",
     "title": "All In | Puzzle 197 | Chess Quest",
     "published": "2026-12-19T01:33:10Z",
-    "thumb": "https://i9.ytimg.com/vi/6zvoNRZmKbQ/mqdefault.jpg?sqp=CMSAm9kG&rs=AOn4CLDwOktabcKLCLKvt_G0PKSLVzfKXA",
+    "thumb": "https://i9.ytimg.com/vi/6zvoNRZmKbQ/mqdefault.jpg?sqp=CKyhm9kG&rs=AOn4CLDVdoBFqdaKlYfnPAhlDMDsI_Tr9w",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2026-12-26T00:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 16.1
+    "views_24h_hours": 17.2
    },
    {
     "id": "tvrqCQbADWE",
     "title": "Insane Idea | Puzzle 196 | Chess Quest",
     "published": "2026-12-19T01:33:03Z",
-    "thumb": "https://i9.ytimg.com/vi/tvrqCQbADWE/mqdefault.jpg?sqp=CMSAm9kG&rs=AOn4CLD9UfDzqB7RK14qi4Syd3QiacJVXQ",
+    "thumb": "https://i9.ytimg.com/vi/tvrqCQbADWE/mqdefault.jpg?sqp=CKyhm9kG&rs=AOn4CLAngoWkEoDNM-7ZgVhfrOnMa4od0Q",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2026-12-25T16:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 16.1
+    "views_24h_hours": 17.2
    },
    {
     "id": "8ONwTjlHcKk",
     "title": "Seize the Moment | Puzzle 183 | Chess Quest",
     "published": "2026-12-19T00:00:30Z",
     "thumb": "https://i.ytimg.com/vi/8ONwTjlHcKk/mqdefault.jpg",
-    "views": 1414,
+    "views": 1409,
     "likes": 8,
     "comments": 0,
     "privacy": "public",
     "publish_at": null,
-    "views_24h": 1414,
+    "views_24h": 1409,
     "views_24h_hours": 23.9
    },
    {
@@ -749,12 +749,12 @@
     "title": "Mate in 4 is Coming to Town! | Daily Puzzle 17-12-2026 | Chess Quest",
     "published": "2026-12-18T18:00:25Z",
     "thumb": "https://i.ytimg.com/vi/zEgXvuTFTQI/mqdefault.jpg",
-    "views": 1034,
+    "views": 1032,
     "likes": 6,
     "comments": 3,
     "privacy": "public",
     "publish_at": null,
-    "views_24h": 1034,
+    "views_24h": 903,
     "views_24h_hours": 23.9
    },
    {
@@ -762,19 +762,19 @@
     "title": "Punish the Mistake | Puzzle 182 | Chess Quest",
     "published": "2026-12-18T16:00:22Z",
     "thumb": "https://i.ytimg.com/vi/3aR6G9zYU0Q/mqdefault.jpg",
-    "views": 1960,
+    "views": 1974,
     "likes": 6,
     "comments": 0,
     "privacy": "public",
     "publish_at": null,
-    "views_24h": 1305,
+    "views_24h": 1059,
     "views_24h_hours": 23.9
    },
    {
     "id": "G2OCsh5vtj4",
     "title": "Turn the Tables | Puzzle 195 | Chess Quest",
     "published": "2026-12-18T01:37:26Z",
-    "thumb": "https://i9.ytimg.com/vi/G2OCsh5vtj4/mqdefault.jpg?sqp=CMSAm9kG&rs=AOn4CLCz8FYwmpZR-oPrgYbMkStV6SwAww",
+    "thumb": "https://i9.ytimg.com/vi/G2OCsh5vtj4/mqdefault.jpg?sqp=CKyhm9kG&rs=AOn4CLBUwAPs8zRdnsbGAUcF8_6BAy7eIg",
     "views": 0,
     "likes": 0,
     "comments": 0,
@@ -787,7 +787,7 @@
     "id": "vK_HtAthzlg",
     "title": "Chain Reaction | Puzzle 194 | Chess Quest",
     "published": "2026-12-18T01:37:21Z",
-    "thumb": "https://i9.ytimg.com/vi/vK_HtAthzlg/mqdefault.jpg?sqp=CMSAm9kG&rs=AOn4CLCc-FE5iTiWVOCpdzOFog1x-q08Zw",
+    "thumb": "https://i9.ytimg.com/vi/vK_HtAthzlg/mqdefault.jpg?sqp=CKyhm9kG&rs=AOn4CLBbYYomYxbrAIwOix2wVn63dHsl_Q",
     "views": 0,
     "likes": 0,
     "comments": 0,
@@ -800,7 +800,7 @@
     "id": "6jC7WiW0w84",
     "title": "Endgame Mastery | Puzzle 193 | Chess Quest",
     "published": "2026-12-18T01:37:15Z",
-    "thumb": "https://i9.ytimg.com/vi/6jC7WiW0w84/mqdefault.jpg?sqp=CMSAm9kG&rs=AOn4CLCAy2k6PVaJ9lJi8c3UI3fqtpubZw",
+    "thumb": "https://i9.ytimg.com/vi/6jC7WiW0w84/mqdefault.jpg?sqp=CKyhm9kG&rs=AOn4CLClIkogFemWcn9thbNK_BXposbNcw",
     "views": 0,
     "likes": 0,
     "comments": 0,
@@ -813,7 +813,7 @@
     "id": "PY1EhdbZnEM",
     "title": "Only 1% Find This | Puzzle 192 | Chess Quest",
     "published": "2026-12-18T01:37:09Z",
-    "thumb": "https://i9.ytimg.com/vi/PY1EhdbZnEM/mqdefault.jpg?sqp=CMSAm9kG&rs=AOn4CLA7RBre6OKXSN1ucQUvQst3lwLJog",
+    "thumb": "https://i9.ytimg.com/vi/PY1EhdbZnEM/mqdefault.jpg?sqp=CKyhm9kG&rs=AOn4CLD7fBoFKrbgYps035SW_tRqFBYe7A",
     "views": 0,
     "likes": 0,
     "comments": 0,
@@ -826,7 +826,7 @@
     "id": "V9dlbCW2mLA",
     "title": "Total Domination | Puzzle 191 | Chess Quest",
     "published": "2026-12-18T01:37:05Z",
-    "thumb": "https://i9.ytimg.com/vi/V9dlbCW2mLA/mqdefault.jpg?sqp=CMSAm9kG&rs=AOn4CLCicTzRuqaihpcsqi9agO0G5JuIiw",
+    "thumb": "https://i9.ytimg.com/vi/V9dlbCW2mLA/mqdefault.jpg?sqp=CKyhm9kG&rs=AOn4CLDcJV0yeW4U86yIq3CXGmfkZF05Vw",
     "views": 0,
     "likes": 0,
     "comments": 0,
@@ -839,7 +839,7 @@
     "id": "kQ_TbGeHaVQ",
     "title": "Think Fast | Puzzle 190 | Chess Quest",
     "published": "2026-12-18T01:37:01Z",
-    "thumb": "https://i9.ytimg.com/vi/kQ_TbGeHaVQ/mqdefault.jpg?sqp=CMSAm9kG&rs=AOn4CLA8dYUin82xIHrlOlRkiY1iFAwGzg",
+    "thumb": "https://i9.ytimg.com/vi/kQ_TbGeHaVQ/mqdefault.jpg?sqp=CKyhm9kG&rs=AOn4CLAQBdyoJ-WYCfnFUHBCzLAGCD4fjQ",
     "views": 0,
     "likes": 0,
     "comments": 0,
@@ -852,7 +852,7 @@
     "id": "O57s99Zo6u0",
     "title": "Lights Out | Puzzle 189 | Chess Quest",
     "published": "2026-12-18T01:36:47Z",
-    "thumb": "https://i9.ytimg.com/vi/O57s99Zo6u0/mqdefault.jpg?sqp=CMSAm9kG&rs=AOn4CLCMg9P4K_W8SWvZvGtEo74rF9c_bg",
+    "thumb": "https://i9.ytimg.com/vi/O57s99Zo6u0/mqdefault.jpg?sqp=CKyhm9kG&rs=AOn4CLBbKbSOnIZjduxYrV-emq3nDKSD5Q",
     "views": 0,
     "likes": 0,
     "comments": 0,
@@ -865,7 +865,7 @@
     "id": "NRDxri0Wb1o",
     "title": "Crush Them | Puzzle 188 | Chess Quest",
     "published": "2026-12-18T01:36:35Z",
-    "thumb": "https://i9.ytimg.com/vi/NRDxri0Wb1o/mqdefault.jpg?sqp=CMSAm9kG&rs=AOn4CLDbbxRI-BhD0wXwtY7xekbM54TuGw",
+    "thumb": "https://i9.ytimg.com/vi/NRDxri0Wb1o/mqdefault.jpg?sqp=CKyhm9kG&rs=AOn4CLAsC_fQJ6CkFX9Ssd8PC95YVrbmog",
     "views": 0,
     "likes": 0,
     "comments": 0,
@@ -878,7 +878,7 @@
     "id": "gnl7dW7zdjM",
     "title": "Endgame Magic | Puzzle 187 | Chess Quest",
     "published": "2026-12-18T01:36:22Z",
-    "thumb": "https://i9.ytimg.com/vi/gnl7dW7zdjM/mqdefault.jpg?sqp=CMSAm9kG&rs=AOn4CLAbKhwq3KhSWG5cSvEMCkkSnJ-O6A",
+    "thumb": "https://i9.ytimg.com/vi/gnl7dW7zdjM/mqdefault.jpg?sqp=CKyhm9kG&rs=AOn4CLAZzAnHIE8QeEtUhChF8WBBg1tdRw",
     "views": 0,
     "likes": 0,
     "comments": 0,
@@ -891,7 +891,7 @@
     "id": "PubVtu9ohB4",
     "title": "Last Stand | Puzzle 186 | Chess Quest",
     "published": "2026-12-18T01:36:07Z",
-    "thumb": "https://i9.ytimg.com/vi/PubVtu9ohB4/mqdefault.jpg?sqp=CMSAm9kG&rs=AOn4CLClcG6BUFgDooRoMvX6WlMe3nJUJQ",
+    "thumb": "https://i9.ytimg.com/vi/PubVtu9ohB4/mqdefault.jpg?sqp=CKyhm9kG&rs=AOn4CLBAOMqauDv-eDEvp8_HbGGkupmN4A",
     "views": 0,
     "likes": 0,
     "comments": 0,
@@ -904,7 +904,7 @@
     "id": "WSqxm0_d7vk",
     "title": "What Would You Play? | Puzzle 185 | Chess Quest",
     "published": "2026-12-18T01:35:57Z",
-    "thumb": "https://i9.ytimg.com/vi/WSqxm0_d7vk/mqdefault.jpg?sqp=CMSAm9kG&rs=AOn4CLD8A8KGvDGM-3wZAD1vvdj9mnIcuQ",
+    "thumb": "https://i9.ytimg.com/vi/WSqxm0_d7vk/mqdefault.jpg?sqp=CKyhm9kG&rs=AOn4CLDXa6VOCYJYTffY-vAkBwy1wB84WQ",
     "views": 0,
     "likes": 0,
     "comments": 0,
@@ -923,7 +923,7 @@
     "comments": 0,
     "privacy": "public",
     "publish_at": null,
-    "views_24h": 15,
+    "views_24h": 11,
     "views_24h_hours": 23.9,
     "engaged": 129,
     "avg_pct": 128,
@@ -1008,7 +1008,7 @@
     "comments": 0,
     "privacy": "public",
     "publish_at": null,
-    "views_24h": 7,
+    "views_24h": 10,
     "views_24h_hours": 23.9,
     "engaged": 628,
     "avg_pct": 106,
@@ -1121,31 +1121,31 @@
  },
  "goal": {
   "now": {
-   "t": "2026-12-19T17:36+00:00",
+   "t": "2026-12-19T18:45+00:00",
    "subs": 389,
    "views": 537733,
-   "videos": 273
+   "videos": 274
   },
-  "tracked_days": 10.24,
+  "tracked_days": 10.28,
   "d1": {
    "views": 4292,
    "subs": 0,
-   "days": 1.0
+   "days": 0.99
   },
   "d7": {
    "views": 22864,
    "subs": 0,
-   "days": 6.83
+   "days": 6.88
   },
   "d28": {
    "views": 33400,
    "subs": 4,
-   "days": 10.24
+   "days": 10.28
   },
   "d90": {
    "views": 33400,
    "subs": 4,
-   "days": 10.24
+   "days": 10.28
   },
   "series": [
    {
@@ -1287,6 +1287,11 @@
     "t": "2026-12-19",
     "subs": 389,
     "views": 533494
+   },
+   {
+    "t": "2026-12-19",
+    "subs": 389,
+    "views": 537733
    }
   ],
   "targets": {
@@ -2706,6 +2711,12 @@
   {
    "d": "2026-12-19",
    "views": 4292,
+   "subs": 0,
+   "live": true
+  },
+  {
+   "d": "2026-12-20",
+   "views": 0,
    "subs": 0,
    "live": true
   }
