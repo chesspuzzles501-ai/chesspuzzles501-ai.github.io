@@ -195,6 +195,17 @@ function board(fen) {
 }
 const pct = (a, b) => b ? Math.round(100 * a / b) : null;
 
+/* ---------- Instagram and Facebook ---------- */
+function socialHtml() {
+  const a = S.social || [];
+  if (!a.length) return '';
+  return `<h3>Instagram and Facebook</h3>` + a.map(x => `<a class="card" style="display:block" href="${esc(x.url)}">
+    <div class="row"><div class="grow"><b>${esc(x.name)}</b><div class="small muted">${esc(x.handle)}</div></div>
+      <span class="pill ${x.connected ? 'live' : 'soon'}">${x.connected ? num(x.followers) + ' followers' : 'Not connected yet'}</span></div>
+    ${x.connected ? `<div class="bar-track"><i style="width:${Math.min(100, 100 * (x.followers || 0) / x.goal)}%"></i></div>` : ''}
+    <div class="small muted" style="margin-top:8px">${num(x.goal)} followers is the usual minimum for ${esc(x.unlocks)}${x.connected && x.at ? ` · updated ${ago(x.at)}` : ''}</div></a>`).join('');
+}
+
 /* ---------- Home ---------- */
 function paintHome(offline) {
   const c = S.channel || {}, g = S.goal || {};
@@ -235,6 +246,7 @@ function paintHome(offline) {
         <div class="grow"><span class="pill soon">Goes live ${when(next.publish_at)}</span><div class="vt" style="margin-top:8px">${esc(next.title)}</div>
         <div class="small muted" style="margin-top:6px">in <b id="clock" data-t="${Date.parse(next.publish_at)}"></b></div></div></a>` : ''}
     ${latest ? `<h3>Latest video</h3>${vidCard(latest)}` : ''}
+    ${socialHtml()}
   `;
   tick();
 }
@@ -347,13 +359,14 @@ function paintStats() {
     <h3>Videos posted in this period</h3>
     ${vids.length ? `<div class="card"><table><tr><th>Video</th><th>Views</th><th>Stayed</th><th>❤</th></tr>
       ${vids.map(v => `<tr onclick="location.href='${watchUrl(v.id)}'"><td>${esc(v.title.split(' | ')[0])}<div class="tiny muted">${dayName(v.published.slice(0, 10))}</div></td><td>${num(v.views)}</td><td>${v.stayed_pct != null ? v.stayed_pct + '%' : '–'}</td><td>${num(v.likes)}</td></tr>`).join('')}</table></div>`
-      : '<div class="card empty">No videos posted in these dates (only the latest 30 are listed).</div>'}
+      : '<div class="card empty">No videos posted in these dates (only the latest 50 are listed).</div>'}
     ${tier ? `<h3>Road to earning</h3><div class="card">
       <div class="row"><div class="grow"><b>${esc(tier.name)}</b><div class="small muted">${esc(tier.what)}</div></div></div>
       <div class="small" style="margin-top:12px">Subscribers: <b>${num(g.now?.subs)}</b> of ${num(tier.subs)}</div>
       <div class="bar-track"><i style="width:${Math.min(100, 100 * (g.now?.subs || 0) / tier.subs)}%"></i></div>
       <div class="small" style="margin-top:12px">Shorts views, last 90 days: <b>${short(g.d90?.views)}</b> of ${short(tier.shorts_views_90d)}</div>
       <div class="bar-track"><i style="width:${Math.min(100, 100 * (g.d90?.views || 0) / tier.shorts_views_90d)}%"></i></div>
+      ${tier.watch_hours_12m ? `<div class="small muted" style="margin-top:12px">Or ${num(tier.watch_hours_12m)} watch hours from long videos in 12 months. Shorts feed views don't count.</div>` : ''}
       ${g.d90 && g.d90.days < 89 ? `<div class="tiny muted" style="margin-top:6px">Counted over ${Math.round(g.d90.days)} days so far.</div>` : ''}</div>` : ''}`;
   drawChart(days);
 }
