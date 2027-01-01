@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T01:48:40+00:00",
+ "generated_at": "2027-01-01T02:56:12+00:00",
  "last_run": {
   "at": "2027-01-01T01:44:43+00:00",
   "made": [
@@ -1137,108 +1137,121 @@
   "videos": 309,
   "recent": [
    {
+    "id": "pJMf3IZrK6E",
+    "title": "Be Magnus. Find it! #chess #shorts",
+    "published": "2027-01-01T01:48:33Z",
+    "thumb": "https://i9.ytimg.com/vi/pJMf3IZrK6E/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLAZBHr2LeTsHEO1FJIXQWHROrmwfg",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "private",
+    "publish_at": "2027-01-07T18:00:00Z",
+    "views_24h": 0,
+    "views_24h_hours": 0.0
+   },
+   {
     "id": "-dkQU2Wj2DA",
     "title": "End It Now | Puzzle 219 | Chess Quest",
     "published": "2027-01-01T01:48:27Z",
-    "thumb": "https://i9.ytimg.com/vi/-dkQU2Wj2DA/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLABs62alN2HyNHNvplNGrpC25ZGEQ",
+    "thumb": "https://i9.ytimg.com/vi/-dkQU2Wj2DA/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLBfW5YYAVjdynXPGo5bHOnKJbYy5g",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-08T00:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 0.0
+    "views_24h_hours": 1.1
    },
    {
     "id": "XxclH9NzpOE",
     "title": "Tricky One | Puzzle 218 | Chess Quest",
     "published": "2027-01-01T01:48:21Z",
-    "thumb": "https://i9.ytimg.com/vi/XxclH9NzpOE/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLDJ67i-LBeHO6_PuZ3qgy_XaZcIcQ",
+    "thumb": "https://i9.ytimg.com/vi/XxclH9NzpOE/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLCSVJqTesui6XHEUF__AIVdCBbHfg",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-07T16:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 0.0
+    "views_24h_hours": 1.1
    },
    {
     "id": "suomZdOw5cI",
     "title": "Master Class | Puzzle 205 | Chess Quest",
     "published": "2027-01-01T00:00:21Z",
     "thumb": "https://i.ytimg.com/vi/suomZdOw5cI/mqdefault.jpg",
-    "views": 51,
-    "likes": 1,
+    "views": 108,
+    "likes": 2,
     "comments": 0,
     "privacy": "public",
     "publish_at": null,
-    "views_24h": 51,
-    "views_24h_hours": 23.8
+    "views_24h": 108,
+    "views_24h_hours": 22.8
    },
    {
     "id": "41ncjlpeaq8",
     "title": "Magnus missed something #chess #shorts",
     "published": "2026-12-31T18:00:25Z",
     "thumb": "https://i.ytimg.com/vi/41ncjlpeaq8/mqdefault.jpg",
-    "views": 777,
+    "views": 897,
     "likes": 5,
     "comments": 0,
     "privacy": "public",
     "publish_at": null,
-    "views_24h": 777,
-    "views_24h_hours": 23.8
+    "views_24h": 897,
+    "views_24h_hours": 22.8
    },
    {
     "id": "uSHtG67osOg",
     "title": "Mystery Move | Puzzle 204 | Chess Quest",
     "published": "2026-12-31T16:00:13Z",
     "thumb": "https://i.ytimg.com/vi/uSHtG67osOg/mqdefault.jpg",
-    "views": 913,
+    "views": 919,
     "likes": 6,
     "comments": 0,
     "privacy": "public",
     "publish_at": null,
-    "views_24h": 913,
-    "views_24h_hours": 23.8
+    "views_24h": 919,
+    "views_24h_hours": 22.8
    },
    {
     "id": "th4Dg4lWLw4",
     "title": "Magnus got this wrong #chess #shorts",
     "published": "2026-12-31T01:41:03Z",
-    "thumb": "https://i9.ytimg.com/vi/th4Dg4lWLw4/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLB3aJFbCHZhYCCiaA0Bw1QcojQDcQ",
+    "thumb": "https://i9.ytimg.com/vi/th4Dg4lWLw4/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLB4hwyMMA4qGSMh2Im2HeoPWxYgRg",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-06T18:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "R851AXVx5-Q",
     "title": "Brain Burner | Puzzle 217 | Chess Quest",
     "published": "2026-12-31T01:40:57Z",
-    "thumb": "https://i9.ytimg.com/vi/R851AXVx5-Q/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLDcQmbme7wyYXPeAIs8JMSUj1oztQ",
+    "thumb": "https://i9.ytimg.com/vi/R851AXVx5-Q/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLBgAzbX7VnIEGLd0qRrATy-pu3NAQ",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-07T00:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "d0iEcOnRmAE",
     "title": "Can You Solve It? | Puzzle 216 | Chess Quest",
     "published": "2026-12-31T01:40:52Z",
-    "thumb": "https://i9.ytimg.com/vi/d0iEcOnRmAE/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLBqd5czEmtDTM76VXupRWTvZGCepQ",
+    "thumb": "https://i9.ytimg.com/vi/d0iEcOnRmAE/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLAY8Hc0_a5cW13nStvY1RPeUcSNBA",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-06T16:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "twOkqMKm6ac",
@@ -1250,8 +1263,8 @@
     "comments": 0,
     "privacy": "public",
     "publish_at": null,
-    "views_24h": 512,
-    "views_24h_hours": 23.8
+    "views_24h": 255,
+    "views_24h_hours": 22.8
    },
    {
     "id": "T7rSrH3sq5c",
@@ -1264,7 +1277,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 172,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "ZFvRvoQ8CjU",
@@ -1277,46 +1290,46 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 19,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "KWExBTxtDpc",
     "title": "Magnus's turn. Your move. #chess #shorts",
     "published": "2026-12-30T01:40:39Z",
-    "thumb": "https://i9.ytimg.com/vi/KWExBTxtDpc/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLAGgxTFL1stLFSEP7lRITtdzyCYDg",
+    "thumb": "https://i9.ytimg.com/vi/KWExBTxtDpc/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLBrzfvdI_bMvfSyySolIhDfjFcYAQ",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-05T18:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "VffuKjPzXio",
     "title": "Steal the Game | Puzzle 215 | Chess Quest",
     "published": "2026-12-30T01:40:34Z",
-    "thumb": "https://i9.ytimg.com/vi/VffuKjPzXio/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLCyeL3wVkTsUeIDqxK2S5OjWt7QcQ",
+    "thumb": "https://i9.ytimg.com/vi/VffuKjPzXio/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLD1W8X00yD8IVEvdNhpjcUOpACxyA",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-06T00:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "5Mc7kxLlHmg",
     "title": "Big Win Ahead | Puzzle 214 | Chess Quest",
     "published": "2026-12-30T01:40:27Z",
-    "thumb": "https://i9.ytimg.com/vi/5Mc7kxLlHmg/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLAYHGiMDvUWcrLAW7DmaHAzqUI8lg",
+    "thumb": "https://i9.ytimg.com/vi/5Mc7kxLlHmg/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLA1jPNZxP8369JjhUYCGOO6mupYSQ",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-05T16:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "KVQpj4qJMig",
@@ -1328,8 +1341,8 @@
     "comments": 0,
     "privacy": "public",
     "publish_at": null,
-    "views_24h": 41,
-    "views_24h_hours": 23.8,
+    "views_24h": 40,
+    "views_24h_hours": 22.8,
     "engaged": 373,
     "avg_pct": 109,
     "subs": 0,
@@ -1340,13 +1353,13 @@
     "title": "Can you beat Magnus? #chess #shorts",
     "published": "2026-12-29T18:00:00Z",
     "thumb": "https://i.ytimg.com/vi/T2mjFqL_NKk/mqdefault.jpg",
-    "views": 1176,
+    "views": 1180,
     "likes": 4,
     "comments": 4,
     "privacy": "public",
     "publish_at": null,
-    "views_24h": 5,
-    "views_24h_hours": 23.8,
+    "views_24h": 9,
+    "views_24h_hours": 22.8,
     "engaged": 435,
     "avg_pct": 118,
     "subs": 1,
@@ -1362,8 +1375,8 @@
     "comments": 0,
     "privacy": "public",
     "publish_at": null,
-    "views_24h": 107,
-    "views_24h_hours": 23.8,
+    "views_24h": 105,
+    "views_24h_hours": 22.8,
     "engaged": 362,
     "avg_pct": 100,
     "subs": 0,
@@ -1373,40 +1386,40 @@
     "id": "HCdKkt3P-4Y",
     "title": "Magnus slipped. See it? #chess #shorts",
     "published": "2026-12-29T02:38:41Z",
-    "thumb": "https://i9.ytimg.com/vi/HCdKkt3P-4Y/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLBR0w-MhhN6_bTYZn_jwxYO5fPcYQ",
+    "thumb": "https://i9.ytimg.com/vi/HCdKkt3P-4Y/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLA_F18pfIwy4Pg9y4adf-SVWQ-Q8g",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-04T18:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "v8CgA3PaObU",
     "title": "Trust Your Gut | Puzzle 213 | Chess Quest",
     "published": "2026-12-29T02:38:35Z",
-    "thumb": "https://i9.ytimg.com/vi/v8CgA3PaObU/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLDIJxuGEKnLxFHQI2UL_q5qckohDA",
+    "thumb": "https://i9.ytimg.com/vi/v8CgA3PaObU/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLCVxfV1Is_NlYKltaaemNJSTFQTFA",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-05T00:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "7wqqPBZqCPU",
     "title": "Ruthless | Puzzle 212 | Chess Quest",
     "published": "2026-12-29T02:38:28Z",
-    "thumb": "https://i9.ytimg.com/vi/7wqqPBZqCPU/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLCI7Wvm4J9a7Y3M3tkh3C2n76MP4Q",
+    "thumb": "https://i9.ytimg.com/vi/7wqqPBZqCPU/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLDu2MhKuiAF0YS1aqE8MwQm0VxlXw",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-04T16:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "DHgfHzUwFE8",
@@ -1419,7 +1432,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 5,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 538,
     "avg_pct": 108,
     "subs": 1,
@@ -1436,7 +1449,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 4,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 514,
     "avg_pct": 191,
     "subs": 0,
@@ -1453,7 +1466,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": -1,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 540,
     "avg_pct": 89,
     "subs": 0,
@@ -1463,53 +1476,53 @@
     "id": "TiM3dDmc3i8",
     "title": "You are Magnus #chess #shorts",
     "published": "2026-12-28T01:52:46Z",
-    "thumb": "https://i9.ytimg.com/vi/TiM3dDmc3i8/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLDef_oyFRrH1cXBf_5DHV_IkmHRtA",
+    "thumb": "https://i9.ytimg.com/vi/TiM3dDmc3i8/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLA37U_CU9hAVAwTdlWpWuPAKZZilA",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-03T18:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "qtupQ7-fOE4",
     "title": "Unthinkable | Puzzle 211 | Chess Quest",
     "published": "2026-12-28T01:52:42Z",
-    "thumb": "https://i9.ytimg.com/vi/qtupQ7-fOE4/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLA6A037L0d7SXUc65WVPBhyujTj4w",
+    "thumb": "https://i9.ytimg.com/vi/qtupQ7-fOE4/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLDuHQkzbhXXH_0TC1nXuUS8TE91wg",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-04T00:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "DqWf6kJislA",
     "title": "Fearless Move | Puzzle 210 | Chess Quest",
     "published": "2026-12-28T01:52:38Z",
-    "thumb": "https://i9.ytimg.com/vi/DqWf6kJislA/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLCJHdnznWo628j1At2M5NHe103Uxw",
+    "thumb": "https://i9.ytimg.com/vi/DqWf6kJislA/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLAGwnx90QJFtN0eY_aqSOLhl2Zm4Q",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-03T16:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "U6IZVRpuIds",
     "title": "Find It! | Puzzle 209 | Chess Quest",
     "published": "2026-12-28T01:52:34Z",
-    "thumb": "https://i9.ytimg.com/vi/U6IZVRpuIds/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLBnZ8uOwQM7qe1vb1ITqXRCGnMkOA",
+    "thumb": "https://i9.ytimg.com/vi/U6IZVRpuIds/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLC6omJhjzFWSp_8WAxOqh6FvIkz6A",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-03T00:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "aVlje_aGYU8",
@@ -1522,7 +1535,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 1,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 507,
     "avg_pct": 123,
     "subs": 0,
@@ -1539,7 +1552,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 2,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 354,
     "avg_pct": 117,
     "subs": 0,
@@ -1556,7 +1569,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 0,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 480,
     "avg_pct": 121,
     "subs": 0,
@@ -1566,27 +1579,27 @@
     "id": "K_EWFMRZvvI",
     "title": "Even Magnus blunders #chess #shorts",
     "published": "2026-12-27T01:38:49Z",
-    "thumb": "https://i9.ytimg.com/vi/K_EWFMRZvvI/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLBJ_Az_TwQ5QfpaPMbMZjYtoRjJ5A",
+    "thumb": "https://i9.ytimg.com/vi/K_EWFMRZvvI/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLBZU4I1-HxiYsk2k3m9y-BR7INofA",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-02T18:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "8XspWYC-hRY",
     "title": "Royal Execution | Puzzle 208 | Chess Quest",
     "published": "2026-12-27T01:38:44Z",
-    "thumb": "https://i9.ytimg.com/vi/8XspWYC-hRY/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLD9N42NBjspTNsvb38IBtRY06shiw",
+    "thumb": "https://i9.ytimg.com/vi/8XspWYC-hRY/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLCnfsW9dXNJDe4IwV4v-WGgS57lPw",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-02T16:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "14eRNOfaYRw",
@@ -1599,7 +1612,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 0,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 483,
     "avg_pct": 109,
     "subs": 0,
@@ -1616,7 +1629,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 1,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 481,
     "avg_pct": 140,
     "subs": 0,
@@ -1633,7 +1646,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 0,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 577,
     "avg_pct": 102,
     "subs": 0,
@@ -1643,40 +1656,40 @@
     "id": "5uS4lUua2P4",
     "title": "Magnus can win here #chess #shorts",
     "published": "2026-12-26T01:36:18Z",
-    "thumb": "https://i9.ytimg.com/vi/5uS4lUua2P4/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLCWMYKhCA2tuUbvtjAQ-zppJe-OdQ",
+    "thumb": "https://i9.ytimg.com/vi/5uS4lUua2P4/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLD_1rdSkZCgkhMQkWChrg_dF8zpvg",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-01T18:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "v4NZHm4bg4U",
     "title": "The King Falls | Puzzle 207 | Chess Quest",
     "published": "2026-12-26T01:36:13Z",
-    "thumb": "https://i9.ytimg.com/vi/v4NZHm4bg4U/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLCxLdbLEzyV__-fLKzGMyLuzIDw8w",
+    "thumb": "https://i9.ytimg.com/vi/v4NZHm4bg4U/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLDES3Cseyw1eGhyDwonGvrBOQiBcQ",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-02T00:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "AHtjW3YUzBE",
     "title": "Expert Test | Puzzle 206 | Chess Quest",
     "published": "2026-12-26T01:36:08Z",
-    "thumb": "https://i9.ytimg.com/vi/AHtjW3YUzBE/mqdefault.jpg?sqp=CJyK3NkG&rs=AOn4CLCIEogntXHZnRb_oKGGgCZKIUYoqA",
+    "thumb": "https://i9.ytimg.com/vi/AHtjW3YUzBE/mqdefault.jpg?sqp=CISr3NkG&rs=AOn4CLDtEIUhHfez378Zw2LaFpcJzHq9cA",
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "private",
     "publish_at": "2027-01-01T16:00:00Z",
     "views_24h": 0,
-    "views_24h_hours": 23.8
+    "views_24h_hours": 22.8
    },
    {
     "id": "6zvoNRZmKbQ",
@@ -1689,7 +1702,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 0,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 490,
     "avg_pct": 110,
     "subs": 0,
@@ -1706,7 +1719,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 0,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 426,
     "avg_pct": 86,
     "subs": 0,
@@ -1723,7 +1736,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 0,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 445,
     "avg_pct": 140,
     "subs": 0,
@@ -1740,7 +1753,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 0,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 486,
     "avg_pct": 107,
     "subs": 0,
@@ -1757,7 +1770,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 0,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 507,
     "avg_pct": 72,
     "subs": 0,
@@ -1774,7 +1787,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 0,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 474,
     "avg_pct": 106,
     "subs": 1,
@@ -1791,7 +1804,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 0,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 464,
     "avg_pct": 101,
     "subs": 1,
@@ -1808,7 +1821,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 0,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 542,
     "avg_pct": 82,
     "subs": 1,
@@ -1825,7 +1838,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 0,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 496,
     "avg_pct": 97,
     "subs": 0,
@@ -1842,7 +1855,7 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 0,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 561,
     "avg_pct": 107,
     "subs": 0,
@@ -1859,26 +1872,9 @@
     "privacy": "public",
     "publish_at": null,
     "views_24h": 0,
-    "views_24h_hours": 23.8,
+    "views_24h_hours": 22.8,
     "engaged": 647,
     "avg_pct": 113,
-    "subs": 0,
-    "stayed_pct": 43
-   },
-   {
-    "id": "O57s99Zo6u0",
-    "title": "Lights Out | Puzzle 185 | Chess Quest",
-    "published": "2026-12-22T00:00:32Z",
-    "thumb": "https://i.ytimg.com/vi/O57s99Zo6u0/mqdefault.jpg",
-    "views": 1434,
-    "likes": 11,
-    "comments": 2,
-    "privacy": "public",
-    "publish_at": null,
-    "views_24h": 0,
-    "views_24h_hours": 23.8,
-    "engaged": 615,
-    "avg_pct": 123,
     "subs": 0,
     "stayed_pct": 43
    }
@@ -1886,31 +1882,31 @@
  },
  "goal": {
   "now": {
-   "t": "2027-01-01T01:48+00:00",
+   "t": "2027-01-01T02:56+00:00",
    "subs": 394,
    "views": 584861,
    "videos": 309
   },
-  "tracked_days": 22.58,
+  "tracked_days": 22.63,
   "d1": {
    "views": 3329,
    "subs": 0,
-   "days": 0.99
+   "days": 0.95
   },
   "d7": {
    "views": 23955,
    "subs": 2,
-   "days": 6.98
+   "days": 7.0
   },
   "d28": {
    "views": 80528,
    "subs": 9,
-   "days": 22.58
+   "days": 22.63
   },
   "d90": {
    "views": 80528,
    "subs": 9,
-   "days": 22.58
+   "days": 22.63
   },
   "series": [
    {
@@ -2694,7 +2690,7 @@
    "goal": 500,
    "unlocks": "Gifts on Reels",
    "followers": 99,
-   "at": "2027-01-01T01:11:02+00:00",
+   "at": "2027-01-01T02:56:09+00:00",
    "connected": true
   },
   {
@@ -2705,7 +2701,7 @@
    "goal": 500,
    "unlocks": "Stars",
    "followers": 4,
-   "at": "2027-01-01T01:11:02+00:00",
+   "at": "2027-01-01T02:56:09+00:00",
    "connected": true
   }
  ],
