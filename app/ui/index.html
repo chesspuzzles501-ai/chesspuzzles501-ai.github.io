@@ -77,6 +77,9 @@ h3{font-size:15px;margin:22px 2px 10px;color:var(--mut);font-weight:600}
 .chart{position:relative}
 .chart svg{display:block;width:100%;height:190px;overflow:visible}
 .tip{position:absolute;pointer-events:none;background:#f3f5f8;color:#111;border-radius:10px;padding:6px 10px;font-size:13px;font-weight:600;white-space:nowrap;transform:translate(-50%,-110%);display:none;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+.pick{display:flex;gap:12px}.pick img{width:96px;max-height:170px;object-fit:cover;border-radius:12px;background:#000;flex:none}
+.field{width:100%;background:var(--card2);color:var(--fg);border:1px solid var(--line);border-radius:12px;padding:10px;font:inherit;margin-top:8px}
+.mini{width:112px;flex:none;border-radius:10px;overflow:hidden}.mini svg{display:block;width:100%}
 .empty{text-align:center;color:var(--mut);padding:26px 10px}
 .sk{border-radius:20px;height:120px;margin-bottom:12px;background:linear-gradient(90deg,var(--card) 25%,var(--card2) 50%,var(--card) 75%) 0 0/200% 100%;animation:sh 1.2s infinite linear}
 @keyframes sh{to{background-position:-200% 0}}
@@ -103,6 +106,7 @@ nav button .dot{position:absolute;top:2px;left:calc(50% + 8px);min-width:18px;he
   <symbol id="i-vid" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9v6l5-3z" fill="currentColor"/></symbol>
   <symbol id="i-cm" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
   <symbol id="i-st" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5 20V11M12 20V4M19 20v-6"/></symbol>
+  <symbol id="i-add" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="i-ref" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></symbol>
 </svg>
@@ -110,12 +114,14 @@ nav button .dot{position:absolute;top:2px;left:calc(50% + 8px);min-width:18px;he
 <main>
   <section id="home" class="sec on"></section>
   <section id="videos" class="sec"></section>
+  <section id="add" class="sec"></section>
   <section id="comments" class="sec"></section>
   <section id="stats" class="sec"></section>
 </main>
 <nav>
   <button data-s="home" class="on"><svg><use href="#i-home"/></svg>Home</button>
   <button data-s="videos"><svg><use href="#i-vid"/></svg>Videos</button>
+  <button data-s="add"><svg><use href="#i-add"/></svg>Add</button>
   <button data-s="comments"><svg><use href="#i-cm"/></svg>Comments<span class="dot" id="cmdot" style="display:none"></span></button>
   <button data-s="stats"><svg><use href="#i-st"/></svg>Stats</button>
 </nav>
@@ -143,6 +149,7 @@ let vidMode = 'posted', cmFilter = null, range = {preset: 'restart', from: null,
 
 document.querySelectorAll('nav button').forEach(b => b.onclick = () => show(b.dataset.s));
 function show(s, push = true) {
+  if (s === 'add' && typeof loadMine === 'function') loadMine();
   if (s === tab) { scrollTo({top: 0, behavior: 'smooth'}); return; }
   if (push) navStack.push(tab);
   tab = s;
@@ -160,6 +167,7 @@ async function refresh() {
     const r = await fetch(SRC + (SRC.includes('?') ? '&' : '?') + 't=' + Date.now(), {cache: 'no-store'});
     if (!r.ok) throw new Error('HTTP ' + r.status);
     S = await r.json();
+    if (tab === 'add') loadMine();
     localStorage.setItem('status', JSON.stringify(S));
     paint(false);
   } catch (e) {
@@ -400,11 +408,101 @@ function drawChart(days) {
 }
 
 function paint(offline) {
-  paintHome(offline); paintVideos(); paintComments(); paintStats();
+  paintHome(offline); paintVideos(); paintAdd(true); paintComments(); paintStats();
+}
+
+/* ---------- Add: puzzle screenshots -> videos ---------- */
+const APP = window.ChessQuestApp || null;
+const REPO = 'https://api.github.com/repos/chesspuzzles501-ai/chess-quest';
+const TOO_BIG = 2400;
+let picks = [], sending = false, addMsg = null, mine = null, mineErr = '', keyForm = false, waiting = 0;
+const ghKey = () => { try { return APP && APP.key ? APP.key() : ''; } catch (_) { return ''; } };
+async function gh(path, opt = {}) {
+  const r = await fetch(REPO + path, {cache: 'no-store', ...opt, headers: {Authorization: 'Bearer ' + ghKey(), Accept: 'application/vnd.github+json', ...(opt.headers || {})}});
+  if (r.status === 404 && opt.none) return null;
+  if (!r.ok) { const e = new Error(r.status === 401 ? 'GitHub did not accept the key. It may have expired: add a new one.'
+    : r.status === 403 || r.status === 404 ? 'The key is not allowed to do this. It needs "Contents: Read and write" for chess-quest.' : 'GitHub answered with error ' + r.status + '. Try again.');
+    e.key = [401, 403, 404].includes(r.status); throw e; }
+  return opt.raw ? r.text() : r.json();
+}
+async function loadMine() {
+  if (!ghKey()) return;
+  try {
+    const [log, box] = await Promise.all([gh('/contents/data/owner_puzzles.json', {none: true, raw: true, headers: {Accept: 'application/vnd.github.raw+json'}}), gh('/contents/inbox', {none: true})]);
+    mine = log ? JSON.parse(log) : []; waiting = (box || []).filter(f => f.name.endsWith('.json')).length; mineErr = '';
+  } catch (e) { mineErr = e.message; }
+  paintAdd(true);
+}
+/* a picture as PNG, made smaller only if it is very large */
+function toPng(src) {
+  return new Promise((ok, bad) => { const im = new Image(); im.onerror = () => bad(new Error('This picture could not be opened.'));
+    im.onload = () => { const k = Math.min(1, TOO_BIG / Math.max(im.width, im.height)); const c = document.createElement('canvas');
+      c.width = Math.round(im.width * k); c.height = Math.round(im.height * k); c.getContext('2d').drawImage(im, 0, 0, c.width, c.height); ok(c.toDataURL('image/png')); };
+    im.src = src; });
+}
+async function addPics(urls) {
+  for (const u of urls) { try { picks.push({img: await toPng(u), side: '', title: ''}); addMsg = null; } catch (e) { addMsg = {bad: true, text: e.message}; } }
+  paintAdd();
+}
+async function picked(el) { const fs = [...el.files]; el.value = ''; const urls = fs.map(f => URL.createObjectURL(f)); await addPics(urls); urls.forEach(u => URL.revokeObjectURL(u)); }
+window.onShared = () => { let a = []; try { a = JSON.parse(APP.shared()); } catch (_) {} if (a.length) { if (tab !== 'add') show('add'); addPics(a.map(x => 'data:image/png;base64,' + x)); } };
+const putInbox = (name, body) => gh('/contents/inbox/' + name + '.json', {method: 'PUT',
+  body: JSON.stringify({message: 'Screenshot from the app', content: btoa(unescape(encodeURIComponent(JSON.stringify(body))))})});
+async function sendPics() {
+  if (sending || !picks.length) return;
+  sending = true; addMsg = null; paintAdd(); let n = 0;
+  try {
+    while (picks.length) { const p = picks[0];
+      await putInbox(new Date().toISOString().replace(/[^0-9]/g, '') + '-' + Math.random().toString(36).slice(2, 6), {image: p.img.split(',')[1], side: p.side, title: p.title.trim()});
+      picks.shift(); n++; paintAdd(); }
+    addMsg = {text: `${n} sent. Each one is checked in about 2 minutes; pull down to see the result.`};
+  } catch (e) { addMsg = {bad: true, text: (n ? n + ' sent, then: ' : '') + (e.message === 'Failed to fetch' ? 'No internet. Nothing is lost, tap Send again.' : e.message)}; if (e.key) keyForm = true; }
+  sending = false; paintAdd(); loadMine(); setTimeout(loadMine, 120000);
+}
+async function dropPuzzle(id) {
+  const e = mine.find(x => x.id === id); if (!e || e.going) return; e.going = true; paintAdd();
+  try { await putInbox('remove-' + Date.now(), {remove: id}); addMsg = {text: 'It will be taken out in about 2 minutes.'}; } catch (x) { e.going = false; addMsg = {bad: true, text: x.message}; }
+  paintAdd();
+}
+function saveKey() { const k = $('ghkey').value.trim(); if (!k) return; APP.setKey(k); keyForm = false; mine = null; addMsg = null; paintAdd(); loadMine(); }
+function mineState(e) {
+  const q = (S?.queue || []).find(v => e.fen && v.fen === e.fen);
+  if (q) return q.publish_at && new Date(q.publish_at) < Date.now() ? ['live', 'Posted'] : ['soon', q.publish_at ? 'Goes live ' + when(q.publish_at) : 'Video made'];
+  return {ready: ['bot', 'In line for a video'], used: ['skip', 'Already used'], refused: ['need', 'Not added']}[e.state];
+}
+function paintAdd(quiet) {
+  const el = $('add');
+  if (quiet && el.contains(document.activeElement) && /INPUT|SELECT/.test(document.activeElement.tagName)) return;   // don't wipe what is being typed
+  if (!APP || !APP.key) { el.innerHTML = `<h2>Add puzzles</h2><div class="card empty">${APP ? 'Update the app first: tap <b>Update</b> on the Home screen.' : 'Open this in the Chess Quest phone app.'}</div>`; return; }
+  const key = ghKey(), list = (mine || []).filter(e => e.state !== 'removed').slice().reverse();
+  const open = list.filter(e => mineState(e)[0] === 'bot').length;
+  const perDay = (S?.schedule?.regular || []).length || 2;
+  el.innerHTML = `<h2>Add puzzles</h2>
+    ${addMsg ? `<div class="alert ${addMsg.bad ? 'err' : 'ok'}"><div class="ic">${addMsg.bad ? '⚠️' : '✅'}</div><div>${esc(addMsg.text)}</div></div>` : ''}
+    ${!key || keyForm ? `<div class="card"><b>${key ? 'Change the key' : 'One-time setup'}</b>
+      <div class="small muted" style="margin-top:6px">The app needs a GitHub key to send pictures. On GitHub, signed in as chesspuzzles501-ai: choose <b>Only select repositories → chess-quest</b>, then <b>Permissions → Contents → Read and write</b>. Generate it, copy it, and paste it here. It is kept only in this app.</div>
+      <input class="field" id="ghkey" type="password" autocomplete="off" placeholder="github_pat_…">
+      <div class="btns"><button class="btn pri" onclick="saveKey()">Save key</button><a class="btn" href="https://github.com/settings/personal-access-tokens/new">Open GitHub</a>${key ? '<button class="btn" onclick="keyForm=false;paintAdd()">Cancel</button>' : ''}</div></div>` : ''}
+    <div class="card"><div class="small muted">Take the screenshot after the opponent's first move, with the whole green board showing and your side at the bottom. You can also use <b>Share → Chess Quest</b> from your gallery.</div>
+      <div class="btns"><label class="btn ${picks.length ? '' : 'pri'}">＋ Choose screenshots<input type="file" accept="image/*" multiple hidden onchange="picked(this)"></label></div></div>
+    ${picks.map((p, i) => `<div class="card pick"><img src="${p.img}" alt="Screenshot ${i + 1}"><div class="grow">
+      <label class="small muted">Who plays now?<select class="field" onchange="picks[${i}].side=this.value">${[['', 'Work it out'], ['white', 'White to move'], ['black', 'Black to move']].map(([v, l]) => `<option value="${v}" ${p.side === v ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+      <input class="field" maxlength="40" placeholder="Title (optional)" value="${esc(p.title)}" oninput="picks[${i}].title=this.value">
+      <div class="btns"><button class="btn" onclick="picks.splice(${i},1);paintAdd()" ${sending ? 'disabled' : ''}>Remove</button></div></div></div>`).join('')}
+    ${picks.length ? `<button class="btn pri" style="width:100%;padding:14px;margin-bottom:12px" onclick="sendPics()" ${sending || !key ? 'disabled' : ''}>${sending ? 'Sending…' : key ? `Send ${picks.length} puzzle${picks.length > 1 ? 's' : ''}` : 'Add the key first'}</button>` : ''}
+    ${key ? `<h3>Your puzzles</h3>
+      ${mineErr ? `<div class="alert err"><div class="ic">⚠️</div><div>${esc(mineErr)}</div></div>` : ''}
+      ${waiting ? `<div class="alert info"><div class="ic">⏳</div><div>${waiting} being checked</div></div>` : ''}
+      ${mine ? `<p class="small muted" style="margin:0 2px 12px"><b>${open}</b> in line, enough for about <b>${Math.floor(open / perDay)}</b> days at ${perDay} a day.</p>` : mineErr ? '' : '<div class="sk"></div>'}
+      ${list.slice(0, 60).map(e => { const [c, t] = mineState(e); return `<div class="card row" style="align-items:flex-start">${e.fen ? `<div class="mini">${board(e.fen).replace('-.5 0 9 16', '0 4 8 8')}</div>` : ''}<div class="grow">
+        <span class="pill ${c}">${t}</span>${e.title ? `<div class="vt" style="margin-top:6px">${esc(e.title)}</div>` : ''}
+        <div class="small ${e.state === 'ready' ? '' : 'muted'}" style="margin-top:6px">${esc(e.solution || e.why || '')}</div>
+        <div class="tiny muted" style="margin-top:4px">${e.from === 'screenshot' ? 'Sent ' + ago(e.at) : 'From your ' + esc(e.from)}</div>
+        ${c === 'bot' ? `<div class="btns"><button class="btn" onclick="dropPuzzle('${esc(e.id)}')" ${e.going ? 'disabled' : ''}>${e.going ? 'Removing…' : 'Board is wrong, remove'}</button></div>` : ''}</div></div>`; }).join('') || (mine ? '<div class="card empty">Nothing sent yet.</div>' : '')}
+      ${keyForm ? '' : '<div class="btns"><button class="btn" onclick="keyForm=true;paintAdd()">Change key</button></div>'}` : ''}`;
 }
 
 /* in-app updates (the Android app provides ChessQuestApp) */
-const APP = window.ChessQuestApp || null;
 let upd = {latest: 0, state: '', arg: null};
 function updHtml() {
   if (!APP || !(upd.latest > APP.version())) return '';
@@ -448,6 +546,7 @@ addEventListener('touchend', () => { if (y0 == null) return; $('ptr').style.tran
 /* start */
 try { S = JSON.parse(localStorage.getItem('status')); if (S && S.comments !== undefined) paint(false); else S = null; } catch (_) { S = null; }
 if (!S) $('home').innerHTML = '<div class="sk" style="height:60px"></div><div class="sk" style="height:170px"></div><div class="sk"></div>';
+paintAdd();
 refresh();
 checkUpdate();
 setInterval(refresh, 5 * 60 * 1000);
